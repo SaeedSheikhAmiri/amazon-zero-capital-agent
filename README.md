@@ -19,6 +19,7 @@
 | دیتاست نیچ‌ها و ماتریس تصمیم (۲۰ نیچ) | `research/DATA_LOG.md` · `research/data/niche-matrix.md` · `research/data/reddit-evidence.jsonl` |
 | تحلیل گلوگاه + مسیر واقع‌بینانه (بروکر محتوایی: دارایی + آژانس) | `docs/07-bottleneck-analysis-and-realistic-path.md` · `research/data/benchmarks-2026.json` |
 | اسکن کامل ۱۶ مسیر و ۴۱ نیچ + جمع‌بندی | `docs/08-full-scan-routes-and-niches.md` · `research/data/routes-dataset.json` |
+| اجرای مستقل پرامپت تحقیق (۳۰ دسامبر ۲۰۲۶): بازنگری کانال جذب، ۱۹ مسیر | `docs/09-independent-research-pass-2026-12-30.md` · `research/data/research-pass-2-2026-12-30.json` |
 | ایجنت (کد + تست) | `agent/` · `tests/` |
 | راهنمای عملیاتی برای ایجنت‌های AI | `AGENTS.md` |
 

@@ -8,7 +8,8 @@
       "backup": "viable cash-flow/bridge or add-on, not the primary engine",
       "exit": "endgame / exit option, not the primary engine",
       "reject": "does not fit zero-capital or realistic 18-30 month target"
-    }
+    },
+    "updated": "2026-12-30 — independent research pass (cold email benchmarks, CC supply data, Levanta/Wayward pricing, FBA broker & talent management fees); 3 routes added, scores recalibrated"
   },
   "routes": [
     {
@@ -25,23 +26,28 @@
         18
       ],
       "automation_level": "medium-high",
-      "bottleneck": "فروش و اعتماد (نه گوگل): جذب ۱۴–۲۳ برند با ایمیل شخصی‌سازی‌شده و تماس",
-      "evidence": "قیمت بازار: مدیریت CC از ۷۵۰$/ماه؛ آژانس‌های اینفلوئنسر ۲٬۰۰۰–۵٬۰۰۰$/ماه + ۱۵–۲۵٪ مارک‌آپ؛ خدمات اینفلوئنسر ۵۰۰–۱۵٬۰۰۰$/ماه؛ Brand Referral Bonus ~۱۰٪ (۶.۵–۱۱.۲٪) برای برند؛ کمپین CC حداقل ۵٬۰۰۰$ و بونوس ۱۰–۵۰٪؛ پست میکرو‑اینفلوئنسر ~۳۰$؛ UGC ~۱۵۰$/ویدیو",
+      "bottleneck": "جذب مشتری (ایمیل سرد ۰.۲–۰.۴٪ پاسخ علاقه‌مند؛ ۴۲۵–۷۰۰ ایمیل برای هر پاسخ) + تحویل نتیجهٔ واقعی (کریتورهای باکیفیت که واقعاً پست کنند)؛ کانال‌های گرم/پارتنری/محتوای خودی باید موتور اصلی باشند",
+      "evidence": "قیمت بازار: مدیریت CC از ۷۵۰$/ماه؛ آژانس‌های اینفلوئنسر ۲٬۰۰۰–۵٬۰۰۰$/ماه + ۱۵–۲۵٪ مارک‌آپ؛ خدمات اینفلوئنسر ۵۰۰–۱۵٬۰۰۰$/ماه؛ Brand Referral Bonus ~۱۰٪ (۶.۵–۱۱.۲٪) برای برند؛ کمپین CC حداقل ۵٬۰۰۰$ و بونوس ۱۰–۵۰٪؛ پست میکرو‑اینفلوئنسر ~۳۰$؛ UGC ~۱۵۰$/ویدیو · cold email 2026: human reply 0.69–0.70%, interested 0.20–0.24% per recipient (~425–700 emails per interested reply; Sales.co 1.2M emails) · LinkedIn interest 0.84% per send (3x email; devlo) · CC creator slots ~88–93% full by Sep 2026; brands report 370–800 creators accepted but only 1–4 posting (seller forums) → demand for vetted, performance-based creator recruitment · tools: Levanta $750/mo + 3.5%, Wayward 5% of sales · Levanta/white-label competitors exist (CommerceKind 10% referral)",
       "sources": [
         "research/data/benchmarks-2026.json",
         "https://eva.guru/services/amazon-creator-connections-management",
         "https://collabios.com/en/agencies/amazon-us",
-        "https://sellercentral.amazon.com/help/hub/reference/external/GL9HPJ34VBFP76HX"
+        "https://sellercentral.amazon.com/help/hub/reference/external/GL9HPJ34VBFP76HX",
+        "research/data/benchmarks-2026.json#cold_email_2026",
+        "research/data/benchmarks-2026.json#creator_connections_supply_2026",
+        "https://www.hivehq.ai/blog/amazon-creator-connections",
+        "https://next2market.com/guides/amazon-creator-connections-is-it-worth-it-for-brands",
+        "https://levanta.io/pricing"
       ],
       "scores": {
         "capital_fit": 5,
         "automation": 4,
-        "speed": 4,
-        "probability": 4
+        "speed": 3,
+        "probability": 3
       },
       "verdict": "shortlist",
-      "note": "موتور اصلی مسیر پیشنهادی «بروکر محتوایی»؛ درآمد از ماه ۳–۴ شروع می‌شود و به گوگل وابسته نیست.",
-      "overall": 4.25
+      "note": "موتور اصلی پیشنهادی، اما با اصلاح: (۱) فروش از طریق پارتنر/وایت‌لیبل آژانس‌های آمازون + ورودی از دارایی محتوایی + لینکدین؛ ایمیل سرد فقط مکمل. (۲) پیشنهاد باید «جذب کریتور تأییدشده + نتیجهٔ عملکردی» باشد نه «راه‌اندازی کمپین». (۳) زمان واقع‌بینانه: اولین پایلوت ۲–۴ ماه، ۸–۱۲ مشتری تا ماه ۱۲–۱۸، ۱۵–۲۰ مشتری تا ماه ۱۸–۳۰.",
+      "overall": 3.75
     },
     {
       "id": "high_ticket_affiliate_non_amazon",
@@ -68,11 +74,11 @@
         "capital_fit": 5,
         "automation": 4,
         "speed": 4,
-        "probability": 3
+        "probability": 2
       },
       "verdict": "shortlist",
       "note": "قابل افزودن به دارایی محتوایی (مثلاً اشتراک قهوه/برندهای مستقیم اسپرسو)؛ ولی موضوع پروژه آمازون است.",
-      "overall": 4.0
+      "overall": 3.75
     },
     {
       "id": "associates_content_site",
@@ -349,6 +355,68 @@
       "overall": 3.25
     },
     {
+      "id": "creator_talent_management",
+      "name_fa": "مدیریت استعداد سازندگان آمازون (سمت کریتور)",
+      "group": "brokerage",
+      "how": "نمایندگی سازندگان/اینفلوئنسرهای آمازون در معاملات برند؛ کمیسیون ۱۵–۲۰٪ از هر قرارداد (مدیر ۱۵–۲۰٪، ایجنت/آژانس ۱۰–۲۰٪؛ گاهی ۲۰–۳۰٪)",
+      "first_income_months": [
+        2,
+        4
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "medium",
+      "bottleneck": "جذب سازندگان + جریان معاملات برند (همان مشکل فروش/اوت‌ریچ)؛ برای ۳۵k$/ماه با ۲۰٪ باید ~۱۷۳ هزار دلار قرارداد سازنده در ماه بسته شود (~۲۰ سازنده × ۸.۶k$ یا ۳۰ × ۵.۸k$)",
+      "evidence": "مدیر ۱۵–۲۰٪ ارزش قرارداد؛ ایجنت/آژانس ۱۰–۲۰٪؛ ۲۰٪ استاندارد رایج؛ ANA: به‌طور میانگین ۳۰٪ بودجهٔ اینفلوئنسر مارکتینگ برندها به آژانس‌ها می‌رسد",
+      "sources": [
+        "https://www.makeinfluence.com/en/academy/how-talent-managers-and-agents-take-a-cut-of-an-influencers-brand-deals",
+        "https://www.mediapost.com/publications/article/412917",
+        "https://www.johannavoss.com/how-do-influencer-agencies-make-money"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "به‌عنوان موتور دوم روی همان بازار (سازندگان آمازون) قابل افزودن است؛ هم‌افزا با آژانس سمت برند.",
+      "overall": 3.25
+    },
+    {
+      "id": "sponsorship_sales_for_creators",
+      "name_fa": "فروش اسپانسرشیپ برای سازندگان و خبرنامه‌ها (پورسانت)",
+      "group": "brokerage",
+      "how": "فروش جایگاه اسپانسر برای سازندگان/خبرنامه‌های نیچ و گرفتن ۱۵–۲۰٪ کمیسیون",
+      "first_income_months": [
+        2,
+        5
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "medium",
+      "bottleneck": "دسترسی به سازندگان با مخاطب واقعی + فروش به برندها (اوت‌ریچ)؛ برای ۳۵k$/ماه با ۲۰٪ باید ~۱۷۳ هزار دلار اسپانسرشیپ در ماه فروخته شود",
+      "evidence": "کمیسیون مدیریت استعداد ۱۵–۲۰٪؛ CPM خبرنامه ۱۵–۳۵$ لایف‌استایل و ۴۰–۱۲۰$ B2B؛ میانگین سهم آژانس‌ها ۳۰٪ از هزینهٔ اینفلوئنسر برندها",
+      "sources": [
+        "https://www.makeinfluence.com/en/academy/how-talent-managers-and-agents-take-a-cut-of-an-influencers-brand-deals",
+        "https://sponsorships.ai/blog/newsletter-sponsorship-rates",
+        "https://www.mediapost.com/publications/article/412917"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "مکمل آژانس؛ نیازمند رستر سازنده و فروش.",
+      "overall": 3.25
+    },
+    {
       "id": "local_lead_gen_rank_rent",
       "name_fa": "تولید لید محلی (Rank & Rent)",
       "group": "non_amazon",
@@ -409,6 +477,37 @@
       },
       "verdict": "backup",
       "note": "به‌عنوان لایهٔ درآمدی روی دارایی محتوایی (خبرنامهٔ اسپرسو) عالی است؛ به‌تنهایی کند.",
+      "overall": 3.0
+    },
+    {
+      "id": "fba_business_broker",
+      "name_fa": "واسطهٔ خرید و فروش کسب‌وکارهای آمازون (FBA M&A)",
+      "group": "brokerage",
+      "how": "واسطه‌گری فروش برندهای آمازون؛ حق موفقیت ۸–۱۵٪ ارزش معامله (معمول ۱۰–۱۵٪ برای معاملات کوچک‌تر، پله‌ای نزولی برای بزرگ‌ترها)",
+      "first_income_months": [
+        6,
+        12
+      ],
+      "target_months": [
+        18,
+        36
+      ],
+      "automation_level": "medium",
+      "bottleneck": "جریان معامله (فروشنده/خریدار) و اعتماد؛ برای ۳۵k$/ماه با ۱۰٪ باید ~۳۵۰ هزار دلار فروش کسب‌وکار در ماه بسته شود (~۳ معاملهٔ ۱۲۰ هزار دلاری در ماه) — solo تازه‌کار سخت است",
+      "evidence": "حق موفقیت ۸–۱۵٪؛ Quiet Light ~۱۰٪ پله‌ای؛ Empire Flippers ۱۵٪ تا ۷۰۰k و حداقل سود ۲۴k$/سال و ۱۲ ماه سابقه؛ بیشتر بروکرها فقط موفقیت‌محور",
+      "sources": [
+        "https://fbastores.com/page/best-amazon-fba-business-brokers",
+        "https://sellingfromthebeach.com/where-to-sell-amazon-fba-business",
+        "https://empireflippers.com/commission-calculator/"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 2,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "درآمد به‌ازای معامله بالا، ولی چرخهٔ فروش طولانی و نیازمند اعتبار/شبکه؛ گزینهٔ فاز ۳ (بعد از داشتن نمونه‌کار و شبکه).",
       "overall": 3.0
     },
     {

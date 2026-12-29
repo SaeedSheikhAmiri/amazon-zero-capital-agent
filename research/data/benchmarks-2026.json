@@ -3,8 +3,14 @@
   "purpose": "Real-world benchmarks used to calibrate the bottleneck model (docs/07). Numbers are third-party estimates; treat as ranges, not promises.",
   "funnel": {
     "content_to_amazon_ctr": {
-      "generic_affiliate_links_pct": [0.7, 1.2],
-      "buyer_intent_review_pages_pct": [3, 8],
+      "generic_affiliate_links_pct": [
+        0.7,
+        1.2
+      ],
+      "buyer_intent_review_pages_pct": [
+        3,
+        8
+      ],
       "anecdotal_optimized_high_pct": 17,
       "warm_audience_pct": "~15 (funn.to corrected first-party number, tiny sample, not a benchmark)",
       "source": "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026 (updated 15 Sep 2026)"
@@ -12,18 +18,36 @@
     "amazon_click_to_order": {
       "Geniuslink_aggregate_pct": 11.1,
       "geniuslink_sample": "400,000+ clicks, ~$40,000 commissions, Q1 2022, 40+ programs",
-      "amazon_onsite_conversion_estimate_pct": [9.5, 9.9],
-      "affiliate_click_to_sale_range_pct": [3, 10],
+      "amazon_onsite_conversion_estimate_pct": [
+        9.5,
+        9.9
+      ],
+      "affiliate_click_to_sale_range_pct": [
+        3,
+        10
+      ],
       "cheap_consumables_example_pct": 14.6,
       "electronics_example_pct": 6.4,
       "calibrated_base_case_pct": 7.0,
       "source": "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026"
     },
     "amazon_epc_usd": {
-      "blended_general_review_site": [0.42, 0.68],
-      "home_goods_vertical": [0.14, 0.22],
-      "most_product_review_verticals": [0.08, 0.18],
-      "mid_range_electronics_desktop": [0.18, 0.32],
+      "blended_general_review_site": [
+        0.42,
+        0.68
+      ],
+      "home_goods_vertical": [
+        0.14,
+        0.22
+      ],
+      "most_product_review_verticals": [
+        0.08,
+        0.18
+      ],
+      "mid_range_electronics_desktop": [
+        0.18,
+        0.32
+      ],
       "geniuslink_amazon_epc": 0.096,
       "sources": [
         "https://affiliate-times.com/amazon-associates-vs-ebay-partner-network-in-2026-which-pays-more-13",
@@ -50,9 +74,18 @@
     ]
   },
   "seo_timeline": {
-    "first_impressions_months": [1, 3],
-    "meaningful_traffic_months": [4, 8],
-    "competitive_keywords_months": [6, 12],
+    "first_impressions_months": [
+      1,
+      3
+    ],
+    "meaningful_traffic_months": [
+      4,
+      8
+    ],
+    "competitive_keywords_months": [
+      6,
+      12
+    ],
     "sources": [
       "https://reddit.com/r/Agentic_SEO/comments/1sgk1jw/how_long_does_it_usually_take_to_rank_on_google",
       "https://rctrl.com/blog/how-long-does-seo-take"
@@ -63,8 +96,14 @@
     "10k_to_50k_per_year_pct": 16.21,
     "50k_to_100k_per_year_pct": 5.15,
     "under_1k_per_month_pct": 41,
-    "reach_10k_per_month_pct": [1, 6],
-    "avg_time_to_pay_off_months": [18, 24],
+    "reach_10k_per_month_pct": [
+      1,
+      6
+    ],
+    "avg_time_to_pay_off_months": [
+      18,
+      24
+    ],
     "top_earners_hybrid_model_pct": 70,
     "top_earners_focus_high_ticket_500plus_pct": 45,
     "notes": "Influencer Marketing Hub 2022 benchmark via aliencpa; EarnifyHub / affiliatemarketingforsuccess / irev 2026 summaries; affiliatewp.",
@@ -76,16 +115,34 @@
     ]
   },
   "agency_brokerage_pricing_2026": {
-    "amazon_influencer_marketing_services_per_month_usd": [500, 15000],
-    "small_influencer_agency_retainer_per_month_usd": [2000, 5000],
-    "creator_fee_markup_pct": [15, 25],
-    "amazon_agency_general_per_month_usd": [1500, 25000],
+    "amazon_influencer_marketing_services_per_month_usd": [
+      500,
+      15000
+    ],
+    "small_influencer_agency_retainer_per_month_usd": [
+      2000,
+      5000
+    ],
+    "creator_fee_markup_pct": [
+      15,
+      25
+    ],
+    "amazon_agency_general_per_month_usd": [
+      1500,
+      25000
+    ],
     "creator_connections_management_entry_per_month_usd": 750,
     "micro_influencer_post_cost_usd": 30,
     "brand_referral_bonus_avg_pct": 10,
-    "brand_referral_bonus_range_pct": [6.5, 11.2],
+    "brand_referral_bonus_range_pct": [
+      6.5,
+      11.2
+    ],
     "creator_connections_min_campaign_budget_usd": 5000,
-    "creator_connections_bonus_range_pct": [10, 50],
+    "creator_connections_bonus_range_pct": [
+      10,
+      50
+    ],
     "sources": [
       "https://yourselleragency.com/blog/amazon-influencer-marketing-services-cost",
       "https://collabios.com/en/agencies/amazon-us",
@@ -94,6 +151,110 @@
       "https://sellercentral.amazon.com/help/hub/reference/external/GL9HPJ34VBFP76HX",
       "https://evolveamz.com/amazon-brand-referral-bonus-program",
       "https://advertising.amazon.com/help/GPARAL6JVGFEJKG2"
+    ]
+  },
+  "cold_email_2026": {
+    "sales_co_1_19m_emails_may_nov_2026": {
+      "any_reply_pct": 2.67,
+      "human_reply_pct_per_recipient": 0.7,
+      "human_reply_pct_per_email": 0.43,
+      "interested_pct_per_recipient": 0.24,
+      "interested_pct_per_email": 0.14,
+      "emails_per_interested_reply": 692
+    },
+    "sales_co_oct2025_dec2026": {
+      "human_reply_pct_per_recipient": 0.69,
+      "interested_pct_per_recipient": 0.2
+    },
+    "devlo_74_990_messages": {
+      "email_interest_pct_per_send": 0.3,
+      "email_human_reply_pct": 2.7,
+      "linkedin_interest_pct_per_send": 0.84,
+      "linkedin_human_reply_pct": 8.7
+    },
+    "tomorrowlab_1m_emails_2026": {
+      "real_reply_pct": 2.3,
+      "interested_per_1000_emails": 4.0
+    },
+    "smartlead_850m_emails_h1_2026": {
+      "median_reply_pct_per_contact": 0.74,
+      "top10_reply_pct": 2.63,
+      "three_email_sequence_replies_per_1000": 25
+    },
+    "woodpecker_median_reply_pct": 1.5,
+    "sources": [
+      "https://sales.co/research/cold-email-response-rates",
+      "https://devlo.ch/en/insights/b2b-outbound-benchmark-2026",
+      "https://www.tomorrowlab.digital/blog-posts/b2b-cold-email-benchmark-2026",
+      "https://www.smartlead.ai/blog/cold-email-stats",
+      "https://woodpecker.co/cold-email-benchmarks"
+    ],
+    "note": "Interested-reply rate 0.14–0.4% per email in 2026 data => ~250–700 emails per interested reply. LinkedIn ~3x email interest per send (devlo). Cold email at 20–30/day is far too slow for client acquisition; warm/partner/referral/inbound channels are needed."
+  },
+  "creator_connections_supply_2026": {
+    "creator_slot_fill_rate_nov2025_pct": 14,
+    "creator_slot_fill_rate_sep2026_pct": 88,
+    "active_campaigns_nov2025": 90000,
+    "campaigns_growth": "3x then 4x within ~5 months (hundreds of thousands)",
+    "brand_side_pain_points": [
+      "370+ creators accepted -> 3 posted content (Apr 2026 seller forum)",
+      "450 accepted -> $330 products -> 4 posted -> 4 clicks (May 2026)",
+      "800 (limit) accepted in under a day -> maybe 1-2 videos (Nov 2026)",
+      "~30% of CC revenue incremental (unverified Reddit audit claim)"
+    ],
+    "sources": [
+      "https://www.hivehq.ai/blog/amazon-creator-connections",
+      "https://oinkforinfluencers.com/creator-connections-cap-room-88-percent-full",
+      "https://next2market.com/guides/amazon-creator-connections-is-it-worth-it-for-brands"
+    ],
+    "note": "Creator supply exploded; campaigns fill ~90%. Brands still struggle to get quality creators to actually post and convert — the gap a broker can fill is VETTED, PERFORMANCE-BASED creator recruitment, not campaign setup."
+  },
+  "creator_affiliate_tools_pricing_2026": {
+    "levanta_amazon": "$750/mo + 3.5% of affiliate-driven sales",
+    "wayward_connect": "$0/mo + 5% of attributed sales",
+    "stack_influence": "~$30 per completed micro-influencer post + product",
+    "spreesy_starter": "$59/mo",
+    "referazon": "$59.99–$99.99/mo",
+    "creator_connections_platform_fee": "$0 (brand pays bonus 10–50%, budget ≥ $5,000)",
+    "sources": [
+      "https://levanta.io/pricing",
+      "https://amztoolset.com/levanta-review",
+      "https://amztoolset.com/best-amazon-influencer-marketing-tools",
+      "https://next2market.com/guides/levanta-for-amazon-sellers-cost-and-fit"
+    ]
+  },
+  "fba_broker_fees_2026": {
+    "typical_success_fee_pct": [
+      8,
+      15
+    ],
+    "smaller_deals_typical_pct": [
+      10,
+      15
+    ],
+    "quiet_light": "sliding ~10% on first $1M",
+    "empire_flippers": "15% on first $700k, 8% to $5M, 2.5% above; $10k minimum; accepts businesses ≥ $24k/yr net profit & 12 months history",
+    "sources": [
+      "https://fbastores.com/page/best-amazon-fba-business-brokers",
+      "https://sellingfromthebeach.com/where-to-sell-amazon-fba-business",
+      "https://empireflippers.com/commission-calculator/"
+    ]
+  },
+  "influencer_manager_commissions_2026": {
+    "manager_pct_of_brand_deals": [
+      15,
+      20
+    ],
+    "agent_or_agency_pct": [
+      10,
+      20
+    ],
+    "common_flat_pct": 20,
+    "agency_share_of_brand_influencer_spend_pct": 30,
+    "source": [
+      "https://makeinfluence.com/en/academy/how-talent-managers-and-agents-take-a-cut-of-an-influencers-brand-deals",
+      "https://www.mediapost.com/publications/article/412917",
+      "https://www.johannavoss.com/how-do-influencer-agencies-make-money"
     ]
   }
 }
