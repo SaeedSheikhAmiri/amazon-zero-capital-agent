@@ -1,0 +1,478 @@
+{
+  "retrieved_utc": "2026-12-29T13:00:45+00:00",
+  "note": "suggestion_count = unique autocomplete suggestions (Google+YouTube) for the niche seeds; commercial_share = share of suggestions containing commercial-intent words; top_keywords = highest-scoring uncovered ideas. Proxy only — replace with real keyword-tool volumes before final decision.",
+  "niches": {
+    "espresso_machines": {
+      "name_en": "Home espresso machines & gear",
+      "seeds": [
+        "espresso machine",
+        "best espresso machine"
+      ],
+      "suggestion_count": 28,
+      "commercial_count": 18,
+      "commercial_share": 0.643,
+      "top_keywords": [
+        "best espresso machine for home",
+        "best espresso machine for home 2026",
+        "best espresso machine for beginners",
+        "best espresso machine under 500",
+        "best espresso machine under 1000",
+        "best espresso machine with grinder",
+        "best espresso machine under 2000",
+        "best espresso machine under 200"
+      ],
+      "seed_notes": {
+        "espresso machine": [],
+        "best espresso machine": []
+      }
+    },
+    "super_auto_espresso": {
+      "name_en": "Super-automatic espresso machines",
+      "seeds": [
+        "super automatic espresso machine"
+      ],
+      "suggestion_count": 16,
+      "commercial_count": 3,
+      "commercial_share": 0.188,
+      "top_keywords": [
+        "super automatic espresso machine vs semi",
+        "super automatic espresso machine comparison",
+        "super automatic espresso machine reviews",
+        "super automatic espresso machine with steam wand",
+        "super automatic espresso machine with grinder",
+        "super automatic espresso machine black friday",
+        "super automatic espresso machine james hoffmann",
+        "super automatic espresso machine commercial"
+      ],
+      "seed_notes": {
+        "super automatic espresso machine": []
+      }
+    },
+    "espresso_grinders": {
+      "name_en": "Espresso grinders",
+      "seeds": [
+        "espresso grinder",
+        "coffee grinder"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 6,
+      "commercial_share": 0.194,
+      "top_keywords": [
+        "espresso grinder under 500",
+        "espresso grinder under 100",
+        "espresso grinder under 1000",
+        "coffee grinder reviews",
+        "espresso grinder review",
+        "espresso grinder comparison",
+        "coffee grinder for espresso",
+        "espresso grinder under 200"
+      ],
+      "seed_notes": {
+        "espresso grinder": [],
+        "coffee grinder": []
+      }
+    },
+    "pizza_ovens": {
+      "name_en": "Outdoor pizza ovens",
+      "seeds": [
+        "pizza oven",
+        "outdoor pizza oven"
+      ],
+      "suggestion_count": 33,
+      "commercial_count": 5,
+      "commercial_share": 0.152,
+      "top_keywords": [
+        "outdoor pizza oven for home",
+        "pizza ovens for home",
+        "outdoor pizza oven review",
+        "outdoor pizza oven comparison",
+        "pizza oven review",
+        "outdoor pizza oven with stand",
+        "outdoor pizza ovens for sale",
+        "outdoor pizza oven wood fired"
+      ],
+      "seed_notes": {
+        "pizza oven": [],
+        "outdoor pizza oven": []
+      }
+    },
+    "pellet_grills": {
+      "name_en": "Pellet grills & smokers",
+      "seeds": [
+        "pellet grill",
+        "smoker"
+      ],
+      "suggestion_count": 30,
+      "commercial_count": 1,
+      "commercial_share": 0.033,
+      "top_keywords": [
+        "smoker for beginners",
+        "pellet grill baby back ribs",
+        "smokers for sale",
+        "pellet grills on sale",
+        "pellet grill pork butt",
+        "pellet grill pulled pork",
+        "pellet grill chicken breast",
+        "pellet grill chicken thighs"
+      ],
+      "seed_notes": {
+        "pellet grill": [],
+        "smoker": []
+      }
+    },
+    "golf_launch_monitors": {
+      "name_en": "Golf launch monitors & home simulators",
+      "seeds": [
+        "golf launch monitor",
+        "golf simulator"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 9,
+      "commercial_share": 0.281,
+      "top_keywords": [
+        "golf launch monitor for home simulator",
+        "golf launch monitor under 1000",
+        "golf launch monitor for home",
+        "golf simulators for home",
+        "golf simulator for home",
+        "golf launch monitor reviews",
+        "golf launch monitor review",
+        "golf launch monitor comparison"
+      ],
+      "seed_notes": {
+        "golf launch monitor": [],
+        "golf simulator": []
+      }
+    },
+    "home_gym": {
+      "name_en": "Home gym strength & cardio machines",
+      "seeds": [
+        "home gym",
+        "rowing machine"
+      ],
+      "suggestion_count": 30,
+      "commercial_count": 4,
+      "commercial_share": 0.133,
+      "top_keywords": [
+        "rowing machines for home",
+        "rowing machine for beginners",
+        "home gym review",
+        "rowing machine reviews",
+        "rowing machine for sale",
+        "rowing machine before and after",
+        "rowing machine with water",
+        "home gym con 2026"
+      ],
+      "seed_notes": {
+        "home gym": [],
+        "rowing machine": []
+      }
+    },
+    "ebikes": {
+      "name_en": "E-bikes & electric scooters",
+      "seeds": [
+        "electric bike",
+        "ebike"
+      ],
+      "suggestion_count": 33,
+      "commercial_count": 2,
+      "commercial_share": 0.061,
+      "top_keywords": [
+        "electric bikes under $500",
+        "electric bike reviews",
+        "electric bike for 10 year old",
+        "electric bike for adults",
+        "electric bike for kids",
+        "ebikes for sale",
+        "ebike for kids",
+        "electric bike conversion kit"
+      ],
+      "seed_notes": {
+        "electric bike": [],
+        "ebike": []
+      }
+    },
+    "cold_plunge": {
+      "name_en": "Cold plunge tubs & home saunas",
+      "seeds": [
+        "cold plunge",
+        "sauna"
+      ],
+      "suggestion_count": 30,
+      "commercial_count": 2,
+      "commercial_share": 0.067,
+      "top_keywords": [
+        "cold plunge for beginners",
+        "cold plunge review",
+        "cold plunge and sauna near me",
+        "sauna for sale",
+        "cold plunge tub",
+        "cold plunge benefits",
+        "cold plunge and sauna",
+        "cold plunge berlin"
+      ],
+      "seed_notes": {
+        "cold plunge": [],
+        "sauna": []
+      }
+    },
+    "mattresses": {
+      "name_en": "Mattresses & sleep",
+      "seeds": [
+        "mattress",
+        "best mattress"
+      ],
+      "suggestion_count": 29,
+      "commercial_count": 14,
+      "commercial_share": 0.483,
+      "top_keywords": [
+        "best mattress topper for back pain",
+        "best mattress topper for side sleepers",
+        "best mattress for lower back pain",
+        "best mattress for back pain",
+        "best mattress for side sleepers",
+        "best mattress for heavy people",
+        "best mattress on amazon",
+        "best mattress 2026"
+      ],
+      "seed_notes": {
+        "mattress": [],
+        "best mattress": []
+      }
+    },
+    "robot_vacuums": {
+      "name_en": "Robot vacuums & floor care",
+      "seeds": [
+        "robot vacuum",
+        "robot vacuum and mop"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 6,
+      "commercial_share": 0.194,
+      "top_keywords": [
+        "robot vacuum and mop combo reviews",
+        "robot vacuum and mop combo comparison",
+        "robot vacuum and mop reviews",
+        "robot vacuum cleaner review",
+        "robot vacuum review",
+        "robot vacuum reviews",
+        "robot vacuum and mop black friday deals",
+        "robot vacuum and mop combo pet hair"
+      ],
+      "seed_notes": {
+        "robot vacuum": [],
+        "robot vacuum and mop": []
+      }
+    },
+    "projectors": {
+      "name_en": "Home theater projectors",
+      "seeds": [
+        "projector",
+        "home theater projector"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 3,
+      "commercial_share": 0.097,
+      "top_keywords": [
+        "home theater projector review",
+        "home theater projector reviews",
+        "projector for home",
+        "home theater projector rca connect to phone",
+        "home theater projector black friday deals",
+        "home theater projector ceiling mount",
+        "home theater projector 4k",
+        "home theater projector setup"
+      ],
+      "seed_notes": {
+        "projector": [],
+        "home theater projector": []
+      }
+    },
+    "standing_desks": {
+      "name_en": "Standing desks & ergonomic office chairs",
+      "seeds": [
+        "standing desk",
+        "office chair"
+      ],
+      "suggestion_count": 36,
+      "commercial_count": 6,
+      "commercial_share": 0.167,
+      "top_keywords": [
+        "standing desks for home office",
+        "office chair vs gaming chair",
+        "standing desk converter review",
+        "standing desk reviews",
+        "office chair review",
+        "standing desk review",
+        "standing desk with drawers",
+        "standing desk with storage"
+      ],
+      "seed_notes": {
+        "standing desk": [],
+        "office chair": []
+      }
+    },
+    "roof_boxes": {
+      "name_en": "Roof boxes, racks & car cargo",
+      "seeds": [
+        "roof box",
+        "roof rack"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 2,
+      "commercial_share": 0.065,
+      "top_keywords": [
+        "roof box vs roof basket",
+        "roof box review",
+        "roof box for subaru outback",
+        "roof box for car",
+        "roof box for suv",
+        "roof rack for car",
+        "roof box for skis",
+        "roof box vent leak repair"
+      ],
+      "seed_notes": {
+        "roof box": [],
+        "roof rack": []
+      }
+    },
+    "led_masks": {
+      "name_en": "LED face masks & at-home beauty devices",
+      "seeds": [
+        "led face mask",
+        "red light therapy"
+      ],
+      "suggestion_count": 30,
+      "commercial_count": 3,
+      "commercial_share": 0.1,
+      "top_keywords": [
+        "led face mask reviews",
+        "red light therapy review",
+        "led face mask comparison",
+        "red light therapy for hair growth",
+        "red light therapy for hair loss",
+        "red light therapy for eyes",
+        "led face mask does it work",
+        "red light therapy before and after"
+      ],
+      "seed_notes": {
+        "led face mask": [],
+        "red light therapy": []
+      }
+    },
+    "cricut_crafts": {
+      "name_en": "Cricut, heat press & craft machines",
+      "seeds": [
+        "cricut",
+        "heat press"
+      ],
+      "suggestion_count": 29,
+      "commercial_count": 1,
+      "commercial_share": 0.034,
+      "top_keywords": [
+        "heat press machine for beginners",
+        "heat press machine for shirts",
+        "heat press machine for clothes",
+        "heat press for shirts",
+        "heat press pokemon cards",
+        "heat press machine tutorial",
+        "cricut explore air 2",
+        "cricut maker 5"
+      ],
+      "seed_notes": {
+        "cricut": [],
+        "heat press": []
+      }
+    },
+    "air_purifiers": {
+      "name_en": "Air purifiers",
+      "seeds": [
+        "air purifier"
+      ],
+      "suggestion_count": 17,
+      "commercial_count": 2,
+      "commercial_share": 0.118,
+      "top_keywords": [
+        "air purifiers for home",
+        "air purifier review",
+        "air purifier for pet hair",
+        "air purifier with hepa filter",
+        "air purifier for pets",
+        "air purifier for mold",
+        "air purifier for dust",
+        "air purifier for smoke"
+      ],
+      "seed_notes": {
+        "air purifier": []
+      }
+    },
+    "power_stations": {
+      "name_en": "Portable power stations",
+      "seeds": [
+        "portable power station"
+      ],
+      "suggestion_count": 16,
+      "commercial_count": 5,
+      "commercial_share": 0.312,
+      "top_keywords": [
+        "portable power station for home backup",
+        "portable power station for home",
+        "portable power station reviews 2026",
+        "portable power station reviews",
+        "portable power station comparison",
+        "portable power station with solar panel",
+        "portable power station with ac outlet",
+        "portable power station for camping"
+      ],
+      "seed_notes": {
+        "portable power station": []
+      }
+    },
+    "printers_3d": {
+      "name_en": "3D printers & maker gear",
+      "seeds": [
+        "3d printer"
+      ],
+      "suggestion_count": 15,
+      "commercial_count": 1,
+      "commercial_share": 0.067,
+      "top_keywords": [
+        "3d printer for beginners",
+        "3d printer for kids",
+        "3d printer time lapse",
+        "3d printer filament types",
+        "3d printer files",
+        "3d printer in action",
+        "3d printer filament",
+        "3d printer projects"
+      ],
+      "seed_notes": {
+        "3d printer": []
+      }
+    },
+    "strollers": {
+      "name_en": "Baby strollers & car seats",
+      "seeds": [
+        "stroller",
+        "car seat"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 2,
+      "commercial_share": 0.062,
+      "top_keywords": [
+        "stroller review",
+        "car seat for 4 year old",
+        "car seat for 2 year old",
+        "stroller comparison",
+        "car seat headrest sober to death",
+        "car seats for toddlers",
+        "car seat and stroller combo",
+        "stroller with car seat"
+      ],
+      "seed_notes": {
+        "stroller": [],
+        "car seat": []
+      }
+    }
+  }
+}

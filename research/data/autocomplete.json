@@ -1,0 +1,4836 @@
+{
+  "retrieved_utc": "2026-12-29T13:00:45+00:00",
+  "method": "Google Suggest + YouTube Suggest autocomplete (free, no API key). Suggestion count and commercial share are DEMAND PROXIES, not search volumes.",
+  "offline": false,
+  "seeds": {
+    "espresso machine": {
+      "niche_id": "espresso_machines",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "espresso machine for home",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine for beginners",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine under 500",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine under 1000",
+          "intent": "commercial",
+          "score": 1.45,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine review",
+          "intent": "commercial",
+          "score": 1.24,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine with grinder",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine black friday",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine tier list",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine la marzocco",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine accessories",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine breville",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso machine ninja",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine delonghi",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine parts",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso machine cleaning",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "best espresso machine": {
+      "niche_id": "espresso_machines",
+      "count": 13,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "best espresso machine for home",
+          "intent": "commercial",
+          "score": 1.91,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine for home 2026",
+          "intent": "commercial",
+          "score": 1.91,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine for beginners",
+          "intent": "commercial",
+          "score": 1.88,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine under 500",
+          "intent": "commercial",
+          "score": 1.88,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine under 1000",
+          "intent": "commercial",
+          "score": 1.865,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine with grinder",
+          "intent": "commercial",
+          "score": 1.835,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best espresso machine under 2000",
+          "intent": "commercial",
+          "score": 1.82,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine under 200",
+          "intent": "commercial",
+          "score": 1.805,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine under 300",
+          "intent": "commercial",
+          "score": 1.775,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machine 2026",
+          "intent": "commercial",
+          "score": 1.58,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best espresso machines 2026",
+          "intent": "commercial",
+          "score": 1.55,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best espresso machine brands",
+          "intent": "commercial",
+          "score": 1.535,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best espresso machine reddit",
+          "intent": "commercial",
+          "score": 1.32,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "super automatic espresso machine": {
+      "niche_id": "super_auto_espresso",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "super automatic espresso machine vs semi",
+          "intent": "commercial",
+          "score": 1.57,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine comparison",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine reviews",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine with steam wand",
+          "intent": "other",
+          "score": 1.215,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine with grinder",
+          "intent": "other",
+          "score": 1.17,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine black friday",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine james hoffmann",
+          "intent": "other",
+          "score": 1.005,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine commercial",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine 2026",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine delonghi",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine sale",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fully automatic espresso machine philips",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fully automatic espresso machine kf8",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fully automatic espresso machine",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic coffee machine",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "super automatic espresso machine reddit",
+          "intent": "other",
+          "score": 0.685,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "espresso grinder": {
+      "niche_id": "espresso_grinders",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "espresso grinder under 500",
+          "intent": "commercial",
+          "score": 1.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder under 100",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder under 1000",
+          "intent": "commercial",
+          "score": 1.435,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder review",
+          "intent": "commercial",
+          "score": 1.18,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder comparison",
+          "intent": "commercial",
+          "score": 1.15,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder under 200",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder with scale",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder black friday",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder and tamper",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder machine",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder 2026",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder budget",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "espresso grinder commercial",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder df54",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder nearby",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder near me",
+          "intent": "other",
+          "score": 0.58,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "espresso grinder reddit",
+          "intent": "other",
+          "score": 0.49,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "coffee grinder": {
+      "niche_id": "espresso_grinders",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "coffee grinder reviews",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder for espresso",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder dance move",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder james hoffmann",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder and brewer",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "coffee grinder dance",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder machine",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder walmart",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "coffee grinder manual",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder amazon",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "coffee grinder restoration",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "coffee grinder near me",
+          "intent": "other",
+          "score": 0.61,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "coffee grinder target",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "coffee grinder 2026",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "pizza oven": {
+      "niche_id": "pizza_ovens",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pizza ovens for home",
+          "intent": "commercial",
+          "score": 1.435,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven review",
+          "intent": "commercial",
+          "score": 1.24,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza ovens for sale",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven canton south",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven at home",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven north canton",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven outdoor",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven build",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven indoor",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven recipes",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven temperature",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven steak",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven diy",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven tools",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pizza oven near me",
+          "intent": "other",
+          "score": 0.595,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven navarre",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pizza oven cooking",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "outdoor pizza oven": {
+      "niche_id": "pizza_ovens",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "outdoor pizza oven for home",
+          "intent": "commercial",
+          "score": 1.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven review",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven comparison",
+          "intent": "commercial",
+          "score": 1.285,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven with stand",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza ovens for sale",
+          "intent": "other",
+          "score": 1.02,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven wood fired",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven table",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven diy",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven propane",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven cooking",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven build",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven kits",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven recipes",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven accessories",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven setup",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "outdoor pizza oven tips",
+          "intent": "informational",
+          "score": 0.26,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "pellet grill": {
+      "niche_id": "pellet_grills",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pellet grill baby back ribs",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grills on sale",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill pork butt",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill pulled pork",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill chicken breast",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill chicken thighs",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill chicken wings",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill pork chops",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill smoker",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill ribs",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill turkey breast",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill recipes",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill turkey",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pellet grill wings",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pellet grill burgers",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "smoker": {
+      "niche_id": "pellet_grills",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "smoker for beginners",
+          "intent": "commercial",
+          "score": 1.285,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smokers for sale",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smokers outlet online",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smoker one piece",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker grill",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker recipes",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker friendly",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smoker build",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker voice",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker pellets",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smokers paradise",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smokers lung",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smoker cat",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "smokers outlet",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "smokers cough",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "golf launch monitor": {
+      "niche_id": "golf_launch_monitors",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "golf launch monitor for home simulator",
+          "intent": "commercial",
+          "score": 1.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor under 1000",
+          "intent": "commercial",
+          "score": 1.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor for home",
+          "intent": "commercial",
+          "score": 1.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor reviews",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor review",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor comparison",
+          "intent": "commercial",
+          "score": 1.345,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor for driving range",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor app for iphone",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor black friday deals",
+          "intent": "other",
+          "score": 1.005,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor without subscription",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor garmin r10",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor simulator",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor 2026",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor app",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor rapsodo",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf launch monitor sale",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "golf simulator": {
+      "niche_id": "golf_launch_monitors",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "golf simulators for home",
+          "intent": "commercial",
+          "score": 1.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator for home",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator review",
+          "intent": "commercial",
+          "score": 1.165,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator build",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator berlin",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator munich",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator business",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator projector",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator videos",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator enclosure",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator shed",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator screen",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator garage",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf simulator near me",
+          "intent": "other",
+          "score": 0.595,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator cost",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf simulator setup",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "home gym": {
+      "niche_id": "home_gym",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "home gym review",
+          "intent": "commercial",
+          "score": 1.21,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym con 2026",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym equipment",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym cable machine",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home gym setup",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym flooring",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home gym tour",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym mirror",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home gym essentials",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym workout",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym machine",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home gym build",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym rack",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home gym con",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home gym ideas",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "rowing machine": {
+      "niche_id": "home_gym",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "rowing machines for home",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine for beginners",
+          "intent": "commercial",
+          "score": 1.435,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine reviews",
+          "intent": "commercial",
+          "score": 1.18,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine for sale",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine before and after",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine with water",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine muscles worked",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine concept 2",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine benefits",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine technique",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine workout beginner",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine workouts",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "rowing machine workout",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine form",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "rowing machine results",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "electric bike": {
+      "niche_id": "ebikes",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "electric bikes under $500",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike reviews",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike for 10 year old",
+          "intent": "other",
+          "score": 1.125,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "electric bike for adults",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike for kids",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike conversion kit",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bikes at walmart",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "electric bike prank",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bikes berlin",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "electric bikes germany",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "electric bike 2026",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike shop near me",
+          "intent": "other",
+          "score": 0.64,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "electric bike report",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike kit",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bikes near me",
+          "intent": "other",
+          "score": 0.565,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "ebike": {
+      "niche_id": "ebikes",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "ebikes for sale",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ebike for kids",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "e bike police chase",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike ride out",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "e bike edit",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike conversion kit",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "e bike crash",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "e bike",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike berlin",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "e bike riding",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike store near me",
+          "intent": "other",
+          "score": 0.58,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ebike hamburg",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ebike shop near me",
+          "intent": "other",
+          "score": 0.55,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ebike build",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike camping",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebike walmart",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ebike manhunt",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ebikes near me",
+          "intent": "other",
+          "score": 0.415,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "cold plunge": {
+      "niche_id": "cold_plunge",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "cold plunge for beginners",
+          "intent": "commercial",
+          "score": 1.42,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge review",
+          "intent": "commercial",
+          "score": 1.225,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge and sauna near me",
+          "intent": "other",
+          "score": 0.76,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cold plunge tub",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge benefits",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge and sauna",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cold plunge berlin",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cold plunge munich",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cold plunge diy",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge chiller",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge music",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge temperature",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cold plunge meditation",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge motivation",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cold plunge near me",
+          "intent": "other",
+          "score": 0.565,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "sauna": {
+      "niche_id": "cold_plunge",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "sauna for sale",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna pod 2.0",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna build",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna jessie ware",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna berlin",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna benefits",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna munich",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna box",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna hat",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna music",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna pod",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna near me",
+          "intent": "other",
+          "score": 0.505,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna diy",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sauna blanket",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sauna suit",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "mattress": {
+      "niche_id": "mattresses",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "mattress review",
+          "intent": "commercial",
+          "score": 1.15,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress in a box",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress stitch crochet",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress opening fails",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress stores near me",
+          "intent": "other",
+          "score": 0.61,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattress firm",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress stitch knitting",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress topper queen",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattress topper",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress sizes",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattress warehouse",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattress stitch",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattress sale",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattress actress",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mattresses",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mattresses near me",
+          "intent": "other",
+          "score": 0.4,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "best mattress": {
+      "niche_id": "mattresses",
+      "count": 13,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "best mattress topper for back pain",
+          "intent": "commercial",
+          "score": 1.94,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress topper for side sleepers",
+          "intent": "commercial",
+          "score": 1.925,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best mattress for lower back pain",
+          "intent": "commercial",
+          "score": 1.91,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best mattress for back pain",
+          "intent": "commercial",
+          "score": 1.865,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress for side sleepers",
+          "intent": "commercial",
+          "score": 1.865,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress for heavy people",
+          "intent": "commercial",
+          "score": 1.82,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress on amazon",
+          "intent": "commercial",
+          "score": 1.565,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress 2026",
+          "intent": "commercial",
+          "score": 1.52,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress topper",
+          "intent": "commercial",
+          "score": 1.505,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattresses 2026",
+          "intent": "commercial",
+          "score": 1.49,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best mattress brands",
+          "intent": "commercial",
+          "score": 1.445,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "best mattress 2025",
+          "intent": "commercial",
+          "score": 1.415,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best mattress protector",
+          "intent": "commercial",
+          "score": 1.4,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "robot vacuum": {
+      "niche_id": "robot_vacuums",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "robot vacuum cleaner review",
+          "intent": "commercial",
+          "score": 1.36,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum review",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum reviews",
+          "intent": "commercial",
+          "score": 1.18,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum for pet hair",
+          "intent": "other",
+          "score": 1.065,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum with arm",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum black friday deals",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum cleaner and mop",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum black friday",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum v8 pro",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum cleaner",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum without mop",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum fails",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum videos",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "robot vacuum and mop": {
+      "niche_id": "robot_vacuums",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "robot vacuum and mop combo reviews",
+          "intent": "commercial",
+          "score": 1.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo comparison",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop reviews",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop black friday deals",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo pet hair",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop pet hair",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo 2026",
+          "intent": "other",
+          "score": 1.035,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop black friday",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo budget",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop combo india",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop sale",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop 2026",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop costco",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop shark",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop cleaner",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "robot vacuum and mop reddit",
+          "intent": "other",
+          "score": 0.625,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "projector": {
+      "niche_id": "projectors",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "projector for home",
+          "intent": "commercial",
+          "score": 1.315,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector for phone",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector hunting game",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector shooting game",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector screen outdoor",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector screen paint",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector window",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector window background",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector screen",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector laser tag",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector background",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector tv",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector video",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector stand",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector visuals",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "projector games",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "projector mapping",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "home theater projector": {
+      "niche_id": "projectors",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "home theater projector review",
+          "intent": "commercial",
+          "score": 1.345,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector reviews",
+          "intent": "commercial",
+          "score": 1.33,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home theater projector rca connect to phone",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector black friday deals",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home theater projector ceiling mount",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home theater projector 4k",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector setup",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector screen setup",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector screen",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector rca",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector system",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "home theater projector 2026",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector budget",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "home theater projector reddit",
+          "intent": "other",
+          "score": 0.505,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "standing desk": {
+      "niche_id": "standing_desks",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "standing desks for home office",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk converter review",
+          "intent": "commercial",
+          "score": 1.27,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk reviews",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk review",
+          "intent": "commercial",
+          "score": 1.24,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk with drawers",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk with storage",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk cable management",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk walking pad",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk gaming setup",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk setup",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk converter",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk topper",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk workout",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk legs",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk frame",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "standing desk assembly",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk accessories",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "standing desk near me",
+          "intent": "other",
+          "score": 0.52,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "office chair": {
+      "niche_id": "standing_desks",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "office chair vs gaming chair",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chair review",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chair keeps lowering itself",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chairs for gaming",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chair with footrest",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair cylinder replacement",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chairs on sale",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair tier list",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chair berlin",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair germany",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair assembly",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chair mat",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair nearby",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair covers",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair cushion",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair yoga",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "office chairs near me",
+          "intent": "other",
+          "score": 0.595,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "office chair workout",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "roof box": {
+      "niche_id": "roof_boxes",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "roof box vs roof basket",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box review",
+          "intent": "commercial",
+          "score": 1.135,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box for subaru outback",
+          "intent": "other",
+          "score": 1.005,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box for car",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box for suv",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box for skis",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box vent leak repair",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box tesla model y",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box gta 6",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box vent installation",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box garage storage",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box vent",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof box installation",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box storage",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof boxer helmet",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof box thule",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "roof rack": {
+      "niche_id": "roof_boxes",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "roof rack for car",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof rack fishing rod holder",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack cross bars",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof rack storage box",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack cargo carrier",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof rack cargo box",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack accessories",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack storage",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof rack awning",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack basket",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "roof rack tent",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack lights",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack speakers",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof rack kayak",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "roof racks near me",
+          "intent": "other",
+          "score": 0.505,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "led face mask": {
+      "niche_id": "led_masks",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "led face mask reviews",
+          "intent": "commercial",
+          "score": 1.36,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask comparison",
+          "intent": "commercial",
+          "score": 1.27,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask does it work",
+          "intent": "other",
+          "score": 1.035,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask before and after",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask light therapy",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask benefits",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask halloween",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask reaction",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask colors",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask pranks",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask shark",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask costco",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask therapy",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "led face mask results",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "led face mask how to use",
+          "intent": "informational",
+          "score": 0.32,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "red light therapy": {
+      "niche_id": "led_masks",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "red light therapy review",
+          "intent": "commercial",
+          "score": 1.315,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy for hair growth",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy for hair loss",
+          "intent": "other",
+          "score": 1.125,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "red light therapy for eyes",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy before and after",
+          "intent": "other",
+          "score": 1.035,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy for hair",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy at home",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "red light therapy mask benefits",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "red light therapy mask",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy benefits",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy berlin",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "red light therapy munich",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "red light therapy panel",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy video",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "red light therapy near me",
+          "intent": "other",
+          "score": 0.67,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "cricut": {
+      "niche_id": "cricut_crafts",
+      "count": 13,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "cricut explore air 2",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut maker 5",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut explore 5",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut design space",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cricut joy xtra",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut sticker maker",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cricut maker 4",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut joy 2",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut maker 3",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut machine",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cricut mystery box",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "cricut maker",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "cricut joy",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "heat press": {
+      "niche_id": "cricut_crafts",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "heat press machine for beginners",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press machine for shirts",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press machine for clothes",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press for shirts",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press pokemon cards",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press machine tutorial",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press machine",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press hat patches",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press nation",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press hat",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press cricut",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press transfers",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press conference",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press t-shirt",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "heat press vinyl",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "heat press near me",
+          "intent": "other",
+          "score": 0.535,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "air purifier": {
+      "niche_id": "air_purifiers",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "air purifiers for home",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier review",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier for pet hair",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier with hepa filter",
+          "intent": "other",
+          "score": 1.005,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier for pets",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier for mold",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier for dust",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier for smoke",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier for bedroom",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier and humidifier",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier project farm",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier sound",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier test",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier benefits",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier costco",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "air purifier noise",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "air purifier walmart",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "portable power station": {
+      "niche_id": "power_stations",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "portable power station for home backup",
+          "intent": "commercial",
+          "score": 1.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station for home",
+          "intent": "commercial",
+          "score": 1.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station reviews 2026",
+          "intent": "commercial",
+          "score": 1.39,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station reviews",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station comparison",
+          "intent": "commercial",
+          "score": 1.3,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station with solar panel",
+          "intent": "other",
+          "score": 1.215,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station with ac outlet",
+          "intent": "other",
+          "score": 1.11,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station for camping",
+          "intent": "other",
+          "score": 1.065,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station for rv",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station 1000w",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station nearby",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station diy",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station setup",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "portable power station 2000w",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station near me",
+          "intent": "other",
+          "score": 0.715,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "portable power station solar",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "3d printer": {
+      "niche_id": "printers_3d",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "3d printer for beginners",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer for kids",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer time lapse",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer filament types",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer files",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer in action",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer filament",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer projects",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer price",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer stand",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer business",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "3d printer table",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer berlin",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer munich",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "3d printer ideas",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "stroller": {
+      "niche_id": "strollers",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "stroller review",
+          "intent": "commercial",
+          "score": 1.15,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller comparison",
+          "intent": "commercial",
+          "score": 1.075,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller with car seat",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stroller bag sewing tutorial",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller rental disney world",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "strollers for babies",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller mom travel stroller",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller rain cover",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stroller carseat combo",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller wagon",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller caddy",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stroller mom",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller bag",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stroller fan",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "strollers near me",
+          "intent": "other",
+          "score": 0.475,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stroller footmuff",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "car seat": {
+      "niche_id": "strollers",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "car seat for 4 year old",
+          "intent": "other",
+          "score": 1.11,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat for 2 year old",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat headrest sober to death",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seats for toddlers",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat and stroller combo",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat headrest tiny desk",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat cover installation",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat headrest live",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat covers baby",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat headrest",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat stroller combo",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat covers",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat stroller",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat installation",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat cleaner",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "car seat cleaning",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    }
+  }
+}

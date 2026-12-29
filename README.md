@@ -14,6 +14,7 @@
 | راهنمای انتشار و درخواست Associates | `docs/04-publish-and-apply.md` |
 | حلقهٔ خودکار (ایجنتیک): کلید LLM، توکن GitHub، زمان‌بندی روزانه | `docs/05-autonomous-loop.md` |
 | نیچ خاص و راه رسیدن به ۸٬۰۰۰ دلار در هفته + تحقیق ردیت | `docs/06-high-ticket-niche-8k-week.md` · `GOAL.md` |
+| دیتاست نیچ‌ها و ماتریس تصمیم (۲۰ نیچ) | `research/DATA_LOG.md` · `research/data/niche-matrix.md` · `research/data/reddit-evidence.jsonl` |
 | ایجنت (کد + تست) | `agent/` · `tests/` |
 | راهنمای عملیاتی برای ایجنت‌های AI | `AGENTS.md` |
 

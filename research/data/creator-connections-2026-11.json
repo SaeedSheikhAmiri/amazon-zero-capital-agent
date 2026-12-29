@@ -1,0 +1,44 @@
+{
+  "source": "https://getcreatorlens.com/creator-connections-commission-rates",
+  "retrieved": "2026-12-29",
+  "sample_period": "2026-10-07..2026-11-07",
+  "sample_size": 88753,
+  "what_it_is": "Brand bonus commission in Amazon Creator Connections (Affiliate+), paid ON TOP of the standard Associates commission. Rates are set by the brand, 10%–50% (minimum 10%).",
+  "overall": {
+    "median_bonus_pct": 15,
+    "share_10_or_less_pct": 25,
+    "share_20_plus_pct": 25,
+    "share_25_plus_pct": 10,
+    "share_full_pct": 23,
+    "note": "Higher commission != more money: campaigns under 15% were almost twice as likely to have any sales as 30%+ campaigns."
+  },
+  "rate_buckets": [
+    {"bucket": "under 15%", "campaigns": 43700, "with_any_sales_pct": 30, "median_sales_usd": 303},
+    {"bucket": "15-19%", "campaigns": 20405, "with_any_sales_pct": 19, "median_sales_usd": 220},
+    {"bucket": "20-29%", "campaigns": 17454, "with_any_sales_pct": 19, "median_sales_usd": 176},
+    {"bucket": "30%+", "campaigns": 7194, "with_any_sales_pct": 16, "median_sales_usd": 102}
+  ],
+  "categories": {
+    "Home & Kitchen": {"campaigns": 22855, "median_bonus_pct": 10.3, "typical_range_pct": [10, 19.5], "share_20_plus_pct": 25, "share_full_pct": 21, "with_any_sales_pct": 20},
+    "Clothing, Shoes & Jewelry": {"campaigns": 19422, "median_bonus_pct": 12.0, "typical_range_pct": [10, 15], "share_20_plus_pct": 14, "share_full_pct": 30, "with_any_sales_pct": 34},
+    "Health & Household": {"campaigns": 13425, "median_bonus_pct": 19.0, "typical_range_pct": [10, 25], "share_20_plus_pct": 49, "share_full_pct": 32, "with_any_sales_pct": 27},
+    "Toys & Games": {"campaigns": 10354, "median_bonus_pct": 15.7, "typical_range_pct": [10, 20], "share_20_plus_pct": 33, "share_full_pct": 13, "with_any_sales_pct": 15},
+    "Sports & Outdoors": {"campaigns": 9255, "median_bonus_pct": 15.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 35, "share_full_pct": 30, "with_any_sales_pct": 30},
+    "Tools & Home Improvement": {"campaigns": 6385, "median_bonus_pct": 12.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 28, "share_full_pct": 26, "with_any_sales_pct": 27},
+    "Beauty & Personal Care": {"campaigns": 6270, "median_bonus_pct": 20.0, "typical_range_pct": [13, 25], "share_20_plus_pct": 52, "share_full_pct": 35, "with_any_sales_pct": 32},
+    "Patio, Lawn & Garden": {"campaigns": 5727, "median_bonus_pct": 15.0, "typical_range_pct": [10, 15], "share_20_plus_pct": 20, "share_full_pct": 23, "with_any_sales_pct": 20},
+    "Industrial & Scientific": {"campaigns": 3524, "median_bonus_pct": 11.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 26, "share_full_pct": 37, "with_any_sales_pct": 30},
+    "Electronics": {"campaigns": 3232, "median_bonus_pct": 12.0, "typical_range_pct": [10, 15.3], "share_20_plus_pct": 22, "share_full_pct": 36, "with_any_sales_pct": 40},
+    "Arts, Crafts & Sewing": {"campaigns": 2931, "median_bonus_pct": 20.0, "typical_range_pct": [15, 20.9], "share_20_plus_pct": 57, "share_full_pct": 14, "with_any_sales_pct": 18},
+    "Office Products": {"campaigns": 2522, "median_bonus_pct": 13.0, "typical_range_pct": [10, 25], "share_20_plus_pct": 38, "share_full_pct": 33, "with_any_sales_pct": 34},
+    "Cell Phones & Accessories": {"campaigns": 2299, "median_bonus_pct": 15.7, "typical_range_pct": [10, 18.6], "share_20_plus_pct": 19, "share_full_pct": 19, "with_any_sales_pct": 24},
+    "Pet Supplies": {"campaigns": 2298, "median_bonus_pct": 15.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 34, "share_full_pct": 26, "with_any_sales_pct": 31},
+    "Everything Else": {"campaigns": 2244, "median_bonus_pct": 12.0, "typical_range_pct": [10, 15], "share_20_plus_pct": 20, "share_full_pct": 53, "with_any_sales_pct": 48},
+    "Automotive": {"campaigns": 2235, "median_bonus_pct": 13.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 30, "share_full_pct": 41, "with_any_sales_pct": 33},
+    "Baby": {"campaigns": 1809, "median_bonus_pct": 10.0, "typical_range_pct": [10, 15], "share_20_plus_pct": 20, "share_full_pct": 29, "with_any_sales_pct": 37},
+    "Grocery & Gourmet Food": {"campaigns": 1212, "median_bonus_pct": 15.0, "typical_range_pct": [11.9, 20], "share_20_plus_pct": 26, "share_full_pct": 37, "with_any_sales_pct": 36},
+    "Musical Instruments": {"campaigns": 312, "median_bonus_pct": 10.0, "typical_range_pct": [10, 15], "share_20_plus_pct": 17, "share_full_pct": 51, "with_any_sales_pct": 48},
+    "Video Games": {"campaigns": 235, "median_bonus_pct": 10.0, "typical_range_pct": [10, 20], "share_20_plus_pct": 31, "share_full_pct": 31, "with_any_sales_pct": 31},
+    "Appliances": {"campaigns": 229, "median_bonus_pct": 10.0, "typical_range_pct": [10, 10], "share_20_plus_pct": 5, "share_full_pct": 49, "with_any_sales_pct": 47}
+  }
+}
