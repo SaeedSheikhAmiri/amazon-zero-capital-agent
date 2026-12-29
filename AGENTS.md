@@ -62,5 +62,6 @@ python3 -m agent kpi report
 - `research/data/routes-dataset.json` — ارزیابی ساخت‌یافتهٔ ۱۶ مسیر (زمان، خودکارسازی، گلوگاه، شواهد، امتیاز)
 - `docs/09-independent-research-pass-2026-12-30.md` — اجرای مستقل پرامپت تحقیق: ایمیل سرد ۲۰۲۶، اشباع سمت کریتور CC، قیمت ابزارها؛ بازنگری امتیاز آژانس CC به ۳.۷۵ و مسیرهای جدید (مدیریت استعداد سازندگان، بروکر FBA، اسپانسرشیپ)
 - `research/data/research-pass-2-2026-12-30.json` — خروجی JSON ماشین‌خوان این دور
+- `docs/10-synthesis-two-research-passes.md` — جمع‌بندی دو تحقیق موازی (docs/09 و research/analysis.md مدل Astra): توافق‌ها، اختلاف‌ها، و تصمیم پیشنهادی: پایلوت reactivation پارتنرهای خاموش اول، CC/کریتور آفر دوم، بدون سایت موازی در شروع
 - `GOAL.md` — هدف ثبت‌شده و تعریف انجام‌شدن
 - `research/sources.md` — منابع
