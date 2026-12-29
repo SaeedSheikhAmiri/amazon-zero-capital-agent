@@ -51,6 +51,6 @@
 
 ## پیگیری
 
-- **GitHub:** مخزن `SaeedSheikhAmiri/amazon-zero-capital-agent` — Issues و Milestones (P0 تا P4) + `GOAL` issue
+- **GitHub:** مخزن `SaeedSheikhAmiri/amazon-zero-capital-agent` — Issues و Milestones (P0 تا P4) + `GOAL` issue (#1). برای برد Projects (نیازمند اسکوپ `project`): یک‌بار `gh auth refresh -s project,read:project` و سپس `bash scripts/setup_github_project.sh`
 - **Jira:** پروژهٔ `AMZ` در `saeedsheikhamiri.atlassian.net` — Epic «Goal: $8,000/week» و تسک‌های مراحل
 - **مستندات:** `docs/06-high-ticket-niche-8k-week.md` (تحقیق و ریاضیات) · `docs/05-autonomous-loop.md` (اجرای خودکار)
