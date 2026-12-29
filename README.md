@@ -21,7 +21,7 @@
 | اسکن کامل ۱۶ مسیر و ۴۱ نیچ + جمع‌بندی | `docs/08-full-scan-routes-and-niches.md` · `research/data/routes-dataset.json` |
 | اجرای مستقل پرامپت تحقیق (۳۰ دسامبر ۲۰۲۶): بازنگری کانال جذب، ۱۹ مسیر | `docs/09-independent-research-pass-2026-12-30.md` · `research/data/research-pass-2-2026-12-30.json` |
 | جمع‌بندی دو تحقیق موازی (این ایجنت + Astra) و تصمیم پیشنهادی | `docs/10-synthesis-two-research-passes.md` · `research/analysis.md` · `START_HERE.md` |
-| **پلن اجرای روش اول: پایلوت reactivation پارتنرهای خاموش** | `docs/11-reactivation-pilot-plan.md` · `plans/reactivation-pilot/` (scope، قالب پیام‌ها، tracker) |
+| **پلن اجرای روش اول: پایلوت رایگان reactivation پارتنرهای خاموش (اول ارزش، بعد پول)** | `docs/11-reactivation-pilot-plan.md` · `plans/reactivation-pilot/` (scope، قالب پیام‌ها، tracker) |
 | ایجنت (کد + تست) | `agent/` · `tests/` |
 | راهنمای عملیاتی برای ایجنت‌های AI | `AGENTS.md` |
 

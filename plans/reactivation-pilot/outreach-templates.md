@@ -14,7 +14,7 @@ I looked at [Brand]'s affiliate program on [network/page]. [One specific, true p
 
 I run a small partner-reactivation service for US home and kitchen brands: we take the publishers who sold for a brand before and went quiet, contact a small group personally, and report incremental contribution against an untouched control group.
 
-Would it be worth a 15-minute call to see whether [Brand]'s partner history has enough dormant sellers to test this in a 30-day paid pilot?
+Would it be worth a 15-minute call to see whether [Brand]'s partner history has enough dormant sellers to test this in a free 30-day pilot? No fee, no commitment — we only propose a paid continuation after you have seen the report.
 
 [Name]
 [Company] · [Physical postal address] · [Unsubscribe link]
@@ -27,7 +27,7 @@ Hi [First name],
 
 Following up once on my note about reactivating [Brand]'s dormant affiliate partners. One question that matters most for a test: do you have at least 40 partners who sold in the past 12 months but have had zero orders in the last 90 days?
 
-If yes, I can send a one-page pilot scope (30 days, $1,000 prepaid, 20 treatment vs 20 control, contribution reported net of returns). If not, no problem — I'll close the loop.
+If yes, I can send a one-page pilot letter (30 days, free — no fee, no obligation, 20 treatment vs 20 control, contribution reported net of returns). If not, no problem — I'll close the loop.
 
 [Name] · [Company] · [Physical postal address] · [Unsubscribe link]
 
@@ -35,7 +35,7 @@ If yes, I can send a one-page pilot scope (30 days, $1,000 prepaid, 20 treatment
 
 ## 3) LinkedIn connection note / DM (≤ 300 characters)
 
-Hi [First name] — I work with US home/kitchen brands on reactivating dormant affiliate partners (prior sales, zero orders in 90 days) and measuring incremental revenue vs a control group. Mind if I send a short one-pager about a 30-day paid pilot?
+Hi [First name] — I work with US home/kitchen brands on reactivating dormant affiliate partners (prior sales, zero orders in 90 days) and measuring incremental revenue vs a control group. Mind if I send a short one-pager about a free 30-day pilot (no fee, no commitment)?
 
 ---
 
@@ -45,9 +45,9 @@ Hi [First name] — I work with US home/kitchen brands on reactivating dormant a
 
 Hi [First name],
 
-I saw [Agency] manages affiliate/partner programs for [category] brands. I run a focused partner-reactivation service (dormant publishers with prior sales, 30-day pilot, 20 vs 20 control, contribution report). It plugs alongside a program you already manage — under your brand if you prefer, or as a referral.
+I saw [Agency] manages affiliate/partner programs for [category] brands. I run a focused partner-reactivation service (dormant publishers with prior sales, free 30-day pilot, 20 vs 20 control, contribution report). It plugs alongside a program you already manage — under your brand if you prefer, or as a referral.
 
-If you have a home/kitchen client with at least 40 dormant partners, could we do a 20-minute call to see whether a small pilot is worth testing?
+If you have a home/kitchen client with at least 40 dormant partners, could we do a 20-minute call to see whether a free 30-day pilot is worth testing?
 
 [Name] · [Company] · [Physical postal address] · [Unsubscribe link]
 
