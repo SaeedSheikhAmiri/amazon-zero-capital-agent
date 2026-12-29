@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12",
+  "marketplace": "amazon.com",
+  "source": "https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ",
+  "note": "US Associates standard commission rates. Top tiers (10% / 5% / 4.5% / 4% other) are corroborated by multiple 2026 trackers; lower tiers (3% / 1%) come from third-party summaries. Always verify in Associates Central before relying on a number.",
+  "rates": {
+    "luxury_beauty": 0.10,
+    "digital_music": 0.05,
+    "handmade": 0.05,
+    "physical_books": 0.045,
+    "kitchen": 0.045,
+    "automotive": 0.045,
+    "other": 0.04,
+    "toys_games": 0.03,
+    "home_garden": 0.03,
+    "grocery": 0.01
+  },
+  "labels": {
+    "luxury_beauty": "Luxury Beauty",
+    "digital_music": "Digital & Physical Music",
+    "handmade": "Handmade",
+    "physical_books": "Physical Books",
+    "kitchen": "Kitchen",
+    "automotive": "Automotive",
+    "other": "All other categories",
+    "toys_games": "Toys & Games",
+    "home_garden": "Home & Garden",
+    "grocery": "Grocery"
+  }
+}

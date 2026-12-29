@@ -1,0 +1,109 @@
+{
+  "note": "SAMPLE DATA for the scoring engine. monthly_searches and avg_price_usd are rough placeholder estimates, not verified keyword-tool numbers. Replace them with real numbers before making decisions: copy this file, edit it, and run `niches rank --file your_niches.json`.",
+  "assumptions": {
+    "ctr": 0.20,
+    "conversion": 0.035
+  },
+  "niches": [
+    {
+      "name": "Luxury skincare & beauty tools",
+      "category": "luxury_beauty",
+      "avg_price_usd": 85,
+      "monthly_searches": 6000,
+      "competition": 0.85,
+      "buyer_intent": 4.5,
+      "content_ease": 3,
+      "notes": "Highest commission rate; trust-sensitive, competitive, needs strong proof and careful claims."
+    },
+    {
+      "name": "Espresso & coffee gear",
+      "category": "kitchen",
+      "avg_price_usd": 70,
+      "monthly_searches": 9000,
+      "competition": 0.7,
+      "buyer_intent": 4.5,
+      "content_ease": 3,
+      "notes": "High ticket, enthusiasts read long guides, strong video potential."
+    },
+    {
+      "name": "Kitchen knives & cutting boards",
+      "category": "kitchen",
+      "avg_price_usd": 45,
+      "monthly_searches": 8000,
+      "competition": 0.6,
+      "buyer_intent": 4.5,
+      "content_ease": 4,
+      "notes": "Evergreen, easy to explain, many long-tail comparisons."
+    },
+    {
+      "name": "Car detailing kits",
+      "category": "automotive",
+      "avg_price_usd": 40,
+      "monthly_searches": 6000,
+      "competition": 0.55,
+      "buyer_intent": 4.2,
+      "content_ease": 4,
+      "notes": "Before/after video content works well; repeat buyers."
+    },
+    {
+      "name": "Car interior accessories",
+      "category": "automotive",
+      "avg_price_usd": 28,
+      "monthly_searches": 9000,
+      "competition": 0.6,
+      "buyer_intent": 3.8,
+      "content_ease": 4,
+      "notes": "Model-specific keywords are easier to rank for."
+    },
+    {
+      "name": "Best books in a topic",
+      "category": "physical_books",
+      "avg_price_usd": 18,
+      "monthly_searches": 12000,
+      "competition": 0.5,
+      "buyer_intent": 3.5,
+      "content_ease": 4,
+      "notes": "Low commission per sale; works only with high volume or lists."
+    },
+    {
+      "name": "Handmade leather goods & artisan gifts",
+      "category": "handmade",
+      "avg_price_usd": 60,
+      "monthly_searches": 2500,
+      "competition": 0.45,
+      "buyer_intent": 4.0,
+      "content_ease": 3,
+      "notes": "5% rate, smaller audience, gift-season spikes."
+    },
+    {
+      "name": "Pet grooming tools",
+      "category": "other",
+      "avg_price_usd": 30,
+      "monthly_searches": 7000,
+      "competition": 0.5,
+      "buyer_intent": 4.0,
+      "content_ease": 4,
+      "notes": "Passionate audience; most categories fall under the 4% 'other' rate."
+    },
+    {
+      "name": "Home organization",
+      "category": "home_garden",
+      "avg_price_usd": 30,
+      "monthly_searches": 8000,
+      "competition": 0.65,
+      "buyer_intent": 3.8,
+      "content_ease": 4,
+      "notes": "Visual, Pinterest/Shorts friendly; lower 3% tier."
+    },
+    {
+      "name": "STEM toys & gifts",
+      "category": "toys_games",
+      "avg_price_usd": 35,
+      "monthly_searches": 7000,
+      "competition": 0.6,
+      "buyer_intent": 4.0,
+      "content_ease": 3,
+      "notes": "Strong Q4 seasonality; 3% tier."
+    }
+  ]
+}

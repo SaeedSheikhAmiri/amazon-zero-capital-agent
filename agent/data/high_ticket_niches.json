@@ -1,0 +1,119 @@
+{
+  "note": "High-ticket candidate niches for the $8,000/week goal. Estimates only — replace monthly_searches and avg_price_usd with real keyword-tool and price data before deciding. Commission math uses the standard Associates rate; Creator Connections bonuses (median ~10% in Home & Kitchen) are NOT included in these numbers and would roughly triple commission per sale in eligible categories.",
+  "assumptions": {
+    "ctr": 0.20,
+    "conversion": 0.035
+  },
+  "niches": [
+    {
+      "name": "Home espresso machines & gear",
+      "category": "kitchen",
+      "avg_price_usd": 850,
+      "monthly_searches": 30000,
+      "competition": 0.85,
+      "buyer_intent": 4.8,
+      "content_ease": 3,
+      "notes": "CHOSEN NICHE. 4.5% base; Creator Connections median ~10% bonus in Home & Kitchen; $500-2500 machines + $200-800 grinders + repeat accessories."
+    },
+    {
+      "name": "Super-automatic espresso machines",
+      "category": "kitchen",
+      "avg_price_usd": 1400,
+      "monthly_searches": 4000,
+      "competition": 0.6,
+      "buyer_intent": 4.7,
+      "content_ease": 3,
+      "notes": "Sub-niche of the chosen niche: higher ticket, easier long-tail, office/small-kitchen angles."
+    },
+    {
+      "name": "Espresso grinders",
+      "category": "kitchen",
+      "avg_price_usd": 350,
+      "monthly_searches": 12000,
+      "competition": 0.65,
+      "buyer_intent": 4.6,
+      "content_ease": 4,
+      "notes": "Sub-niche: every machine buyer needs a grinder; strong comparison queries."
+    },
+    {
+      "name": "Outdoor pizza ovens",
+      "category": "kitchen",
+      "avg_price_usd": 700,
+      "monthly_searches": 15000,
+      "competition": 0.7,
+      "buyer_intent": 4.5,
+      "content_ease": 3,
+      "notes": "Phase P4 portfolio candidate (Ooni/Gozney class, 4.5% kitchen rate)."
+    },
+    {
+      "name": "Golf launch monitors & home simulators",
+      "category": "other",
+      "avg_price_usd": 900,
+      "monthly_searches": 12000,
+      "competition": 0.65,
+      "buyer_intent": 4.5,
+      "content_ease": 3,
+      "notes": "Phase P4 portfolio candidate; buyers spend thousands on full simulator setups."
+    },
+    {
+      "name": "Home gym racks & cardio machines",
+      "category": "other",
+      "avg_price_usd": 800,
+      "monthly_searches": 10000,
+      "competition": 0.7,
+      "buyer_intent": 4.3,
+      "content_ease": 3,
+      "notes": "Phase P4 portfolio candidate; heavy/awkward items but high AOV."
+    },
+    {
+      "name": "E-bikes & electric scooters",
+      "category": "other",
+      "avg_price_usd": 1400,
+      "monthly_searches": 20000,
+      "competition": 0.75,
+      "buyer_intent": 4.3,
+      "content_ease": 2,
+      "notes": "High AOV but high competition, support/returns friction, fast-changing models."
+    },
+    {
+      "name": "Cold plunge tubs & saunas",
+      "category": "other",
+      "avg_price_usd": 1800,
+      "monthly_searches": 5000,
+      "competition": 0.55,
+      "buyer_intent": 4.2,
+      "content_ease": 2,
+      "notes": "Very high ticket; health-claim compliance risk; smaller search volume."
+    },
+    {
+      "name": "Mattresses & sleep",
+      "category": "home_garden",
+      "avg_price_usd": 900,
+      "monthly_searches": 25000,
+      "competition": 0.85,
+      "buyer_intent": 4.5,
+      "content_ease": 3,
+      "notes": "Huge volume, brutal competition, only 3% home rate on Amazon."
+    },
+    {
+      "name": "Luxury beauty devices (LED / IPL)",
+      "category": "luxury_beauty",
+      "avg_price_usd": 350,
+      "monthly_searches": 9000,
+      "competition": 0.8,
+      "buyer_intent": 4.4,
+      "content_ease": 3,
+      "notes": "10% luxury beauty rate if the product is in Luxury Beauty; health/claims compliance risk."
+    },
+    {
+      "name": "Car roof boxes & roof racks",
+      "category": "automotive",
+      "avg_price_usd": 500,
+      "monthly_searches": 4000,
+      "competition": 0.5,
+      "buyer_intent": 4.2,
+      "content_ease": 4,
+      "notes": "Automotive 4.5%; fitment-specific long-tail queries (car model + rack)."
+    }
+  ]
+}
