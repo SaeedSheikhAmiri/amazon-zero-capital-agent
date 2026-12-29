@@ -15,13 +15,32 @@
       "category_key": "kitchen",
       "category_confidence": "high",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 400, "price_high_usd": 2500, "avg_order_usd": 850, "price_confidence": "high",
-      "top_products": ["Breville Bambino Plus ~$400–500", "Breville Barista Express ~$700", "De'Longhi La Specialista ~$700", "Gaggia Classic Pro ~$450–500", "Breville Oracle Touch ~$2,000+", "Jura E8 ~$2,000+"],
-      "seeds": ["espresso machine", "best espresso machine"],
-      "buyer_intent": 5.0, "content_ease": 3.0, "competition": 0.85,
+      "price_low_usd": 400,
+      "price_high_usd": 2500,
+      "avg_order_usd": 850,
+      "price_confidence": "high",
+      "top_products": [
+        "Breville Bambino Plus ~$400–500",
+        "Breville Barista Express ~$700",
+        "De'Longhi La Specialista ~$700",
+        "Gaggia Classic Pro ~$450–500",
+        "Breville Oracle Touch ~$2,000+",
+        "Jura E8 ~$2,000+"
+      ],
+      "seeds": [
+        "espresso machine",
+        "best espresso machine"
+      ],
+      "buyer_intent": 5.0,
+      "content_ease": 3.0,
+      "competition": 0.85,
       "seasonality": "Evergreen; peaks Prime Day + Q4 (Nov–Dec) and gifting",
       "risks": "Very competitive SERP (NYT Wirecutter, CNET, Serious Eats, Forbes); high-ticket electronics can have return/support friction; prices move with sales.",
-      "price_sources": ["https://espressomachinegeek.com/posts/best-espresso-machines-under-500/", "https://www.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine/", "https://americanrankinginstitute.org/rankings/kitchen/espresso-machines"]
+      "price_sources": [
+        "https://espressomachinegeek.com/posts/best-espresso-machines-under-500/",
+        "https://www.forbes.com/sites/forbes-personal-shopper/article/best-espresso-machine/",
+        "https://americanrankinginstitute.org/rankings/kitchen/espresso-machines"
+      ]
     },
     {
       "id": "super_auto_espresso",
@@ -30,13 +49,28 @@
       "category_key": "kitchen",
       "category_confidence": "high",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 800, "price_high_usd": 3000, "avg_order_usd": 1500, "price_confidence": "medium",
-      "top_products": ["De'Longhi Dinamica/Eletta", "Philips 3200/5400", "Jura E8 ~$2,000+", "Gaggia Cadorna", "Breville Oracle Touch"],
-      "seeds": ["super automatic espresso machine"],
-      "buyer_intent": 4.8, "content_ease": 3.0, "competition": 0.65,
+      "price_low_usd": 800,
+      "price_high_usd": 3000,
+      "avg_order_usd": 1500,
+      "price_confidence": "medium",
+      "top_products": [
+        "De'Longhi Dinamica/Eletta",
+        "Philips 3200/5400",
+        "Jura E8 ~$2,000+",
+        "Gaggia Cadorna",
+        "Breville Oracle Touch"
+      ],
+      "seeds": [
+        "super automatic espresso machine"
+      ],
+      "buyer_intent": 4.8,
+      "content_ease": 3.0,
+      "competition": 0.65,
       "seasonality": "Evergreen; Q4 peak",
       "risks": "Smaller search volume; expensive items need trust; less video-friendly than manual espresso.",
-      "price_sources": ["https://homecoffeeexpert.com/best-super-automatic-espresso-machine/"]
+      "price_sources": [
+        "https://homecoffeeexpert.com/best-super-automatic-espresso-machine/"
+      ]
     },
     {
       "id": "espresso_grinders",
@@ -45,13 +79,29 @@
       "category_key": "kitchen",
       "category_confidence": "high",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 150, "price_high_usd": 800, "avg_order_usd": 350, "price_confidence": "medium",
-      "top_products": ["Baratza Encore ESP ~$200", "Fellow Opus ~$200", "DF64 ~$400", "Niche Zero ~$600–800", "Timemore Sculptor"],
-      "seeds": ["espresso grinder", "coffee grinder"],
-      "buyer_intent": 4.6, "content_ease": 4.0, "competition": 0.65,
+      "price_low_usd": 150,
+      "price_high_usd": 800,
+      "avg_order_usd": 350,
+      "price_confidence": "medium",
+      "top_products": [
+        "Baratza Encore ESP ~$200",
+        "Fellow Opus ~$200",
+        "DF64 ~$400",
+        "Niche Zero ~$600–800",
+        "Timemore Sculptor"
+      ],
+      "seeds": [
+        "espresso grinder",
+        "coffee grinder"
+      ],
+      "buyer_intent": 4.6,
+      "content_ease": 4.0,
+      "competition": 0.65,
       "seasonality": "Evergreen; Q4 peak",
       "risks": "Enthusiast audience is price-sensitive and vocal; grinder models change quickly.",
-      "price_sources": ["https://reddit.com/r/espresso/comments/1x3ec9s/beware_of_niche_coffee_grinders/"]
+      "price_sources": [
+        "https://reddit.com/r/espresso/comments/1x3ec9s/beware_of_niche_coffee_grinders/"
+      ]
     },
     {
       "id": "pizza_ovens",
@@ -60,14 +110,33 @@
       "category_key": "kitchen",
       "category_confidence": "medium",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 300, "price_high_usd": 2000, "avg_order_usd": 650, "price_confidence": "high",
-      "top_products": ["Ooni Karu 2 ~$449", "Ooni Koda 16 ~$600", "Gozney Roccbox ~$500", "Gozney Arc XL ~$800+", "Solo Stove Pi Prime", "Ooni Karu 16 ~$800"],
-      "seeds": ["pizza oven", "outdoor pizza oven"],
-      "buyer_intent": 4.6, "content_ease": 3.0, "competition": 0.7,
+      "price_low_usd": 300,
+      "price_high_usd": 2000,
+      "avg_order_usd": 650,
+      "price_confidence": "high",
+      "top_products": [
+        "Ooni Karu 2 ~$449",
+        "Ooni Koda 16 ~$600",
+        "Gozney Roccbox ~$500",
+        "Gozney Arc XL ~$800+",
+        "Solo Stove Pi Prime",
+        "Ooni Karu 16 ~$800"
+      ],
+      "seeds": [
+        "pizza oven",
+        "outdoor pizza oven"
+      ],
+      "buyer_intent": 4.6,
+      "content_ease": 3.0,
+      "competition": 0.7,
       "seasonality": "Strong spring–summer; Q4 gifting; weather-driven",
       "risks": "Category mapping (Kitchen vs Patio/Lawn) must be verified; seasonal demand; heavy items.",
       "category_note": "Most countertop pizza ovens are listed under Kitchen & Dining; some outdoor models may fall under Patio, Lawn & Garden (3%).",
-      "price_sources": ["https://pizzaovenhq.com/best/best-outdoor-pizza-oven", "https://palapizza.com/review/pizza-oven/best-pizza-ovens/", "https://www.smokedbbqsource.com/best-outdoor-pizza-ovens/"]
+      "price_sources": [
+        "https://pizzaovenhq.com/best/best-outdoor-pizza-oven",
+        "https://palapizza.com/review/pizza-oven/best-pizza-ovens/",
+        "https://www.smokedbbqsource.com/best-outdoor-pizza-ovens/"
+      ]
     },
     {
       "id": "pellet_grills",
@@ -76,14 +145,30 @@
       "category_key": "home_garden",
       "category_confidence": "low",
       "cc_category": "Patio, Lawn & Garden",
-      "price_low_usd": 400, "price_high_usd": 2500, "avg_order_usd": 800, "price_confidence": "medium",
-      "top_products": ["Traeger Pro Series", "Recteq", "Camp Chef", "Weber SmokeFire", "Pit Boss"],
-      "seeds": ["pellet grill", "smoker"],
-      "buyer_intent": 4.3, "content_ease": 3.0, "competition": 0.75,
+      "price_low_usd": 400,
+      "price_high_usd": 2500,
+      "avg_order_usd": 800,
+      "price_confidence": "medium",
+      "top_products": [
+        "Traeger Pro Series",
+        "Recteq",
+        "Camp Chef",
+        "Weber SmokeFire",
+        "Pit Boss"
+      ],
+      "seeds": [
+        "pellet grill",
+        "smoker"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 3.0,
+      "competition": 0.75,
       "seasonality": "Spring–summer peak; Q4 gifting; some winter holiday cooking",
       "risks": "Category mapping uncertain (could be Kitchen 4.5% or Lawn & Garden 3%); heavy freight; strong incumbent BBQ media.",
       "category_note": "Outdoor grills are often in Patio, Lawn & Garden; base rate assumed 3% (conservative). Verify.",
-      "price_sources": ["estimate — verify with current Amazon listings"]
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
     },
     {
       "id": "golf_launch_monitors",
@@ -92,13 +177,29 @@
       "category_key": "sports",
       "category_confidence": "medium",
       "cc_category": "Sports & Outdoors",
-      "price_low_usd": 400, "price_high_usd": 3500, "avg_order_usd": 900, "price_confidence": "high",
-      "top_products": ["Garmin Approach R10 ~$500", "Rapsodo MLM2PRO ~$599–700", "Bushnell Launch Pro ~$2,000+", "Full sim builds $3,000+"],
-      "seeds": ["golf launch monitor", "golf simulator"],
-      "buyer_intent": 4.5, "content_ease": 3.0, "competition": 0.65,
+      "price_low_usd": 400,
+      "price_high_usd": 3500,
+      "avg_order_usd": 900,
+      "price_confidence": "high",
+      "top_products": [
+        "Garmin Approach R10 ~$500",
+        "Rapsodo MLM2PRO ~$599–700",
+        "Bushnell Launch Pro ~$2,000+",
+        "Full sim builds $3,000+"
+      ],
+      "seeds": [
+        "golf launch monitor",
+        "golf simulator"
+      ],
+      "buyer_intent": 4.5,
+      "content_ease": 3.0,
+      "competition": 0.65,
       "seasonality": "Spring–summer; Q4 gifting; indoor sim demand in winter",
       "risks": "Subscription costs on devices; affiliate buyers often shop direct (brand sites, sim retailers); niche jargon.",
-      "price_sources": ["https://golfsim.blog/best-golf-simulator-launch-monitors/", "https://topshelfgolf.com/pages/launch-monitor-comparison"]
+      "price_sources": [
+        "https://golfsim.blog/best-golf-simulator-launch-monitors/",
+        "https://topshelfgolf.com/pages/launch-monitor-comparison"
+      ]
     },
     {
       "id": "home_gym",
@@ -107,13 +208,30 @@
       "category_key": "sports",
       "category_confidence": "medium",
       "cc_category": "Sports & Outdoors",
-      "price_low_usd": 250, "price_high_usd": 2500, "avg_order_usd": 800, "price_confidence": "high",
-      "top_products": ["Concept2 RowErg ~$1,000", "REP PR-1100 rack ~$380", "Rogue Echo Bike ~$895", "PowerBlock adjustable dumbbells", "treadmills ~$800–2,000"],
-      "seeds": ["home gym", "rowing machine"],
-      "buyer_intent": 4.3, "content_ease": 3.0, "competition": 0.75,
+      "price_low_usd": 250,
+      "price_high_usd": 2500,
+      "avg_order_usd": 800,
+      "price_confidence": "high",
+      "top_products": [
+        "Concept2 RowErg ~$1,000",
+        "REP PR-1100 rack ~$380",
+        "Rogue Echo Bike ~$895",
+        "PowerBlock adjustable dumbbells",
+        "treadmills ~$800–2,000"
+      ],
+      "seeds": [
+        "home gym",
+        "rowing machine"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 3.0,
+      "competition": 0.75,
       "seasonality": "January peak (New Year resolutions) + Q4; summer dip",
       "risks": "Heavy items; brand direct sales; category mapping could be Sports 3% or Other 4%.",
-      "price_sources": ["https://homegymadvice.com/guides/best-home-gym-equipment-us", "https://hearsmart.org/best/best-home-gym-equipment"]
+      "price_sources": [
+        "https://homegymadvice.com/guides/best-home-gym-equipment-us",
+        "https://hearsmart.org/best/best-home-gym-equipment"
+      ]
     },
     {
       "id": "ebikes",
@@ -122,14 +240,32 @@
       "category_key": "sports",
       "category_confidence": "low",
       "cc_category": "Sports & Outdoors",
-      "price_low_usd": 800, "price_high_usd": 3000, "avg_order_usd": 1400, "price_confidence": "high",
-      "top_products": ["Lectric XPress 2 ~$899", "Aventon Level ~$1,399–1,695", "Ride1Up Vorsa ~$1,595", "Velotric", "Rad Power Bikes"],
-      "seeds": ["electric bike", "ebike"],
-      "buyer_intent": 4.2, "content_ease": 2.5, "competition": 0.8,
+      "price_low_usd": 800,
+      "price_high_usd": 3000,
+      "avg_order_usd": 1400,
+      "price_confidence": "high",
+      "top_products": [
+        "Lectric XPress 2 ~$899",
+        "Aventon Level ~$1,399–1,695",
+        "Ride1Up Vorsa ~$1,595",
+        "Velotric",
+        "Rad Power Bikes"
+      ],
+      "seeds": [
+        "electric bike",
+        "ebike"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 2.5,
+      "competition": 0.8,
       "seasonality": "Spring–summer peak; Q4 gifting",
       "risks": "Category mapping uncertain; brands push direct-to-consumer with better warranties; shipping/support issues.",
       "category_note": "Often Sports & Outdoors (3%) or Other (4%). Used conservative 3%.",
-      "price_sources": ["https://riderguide.com/best-rated/best-electric-bikes/", "https://ridingnexus.com/electric-bikes/how-much-do-electric-bikes-cost", "https://www.bicycling.com/bikes-gear/a22132137/best-electric-bikes/"]
+      "price_sources": [
+        "https://riderguide.com/best-rated/best-electric-bikes/",
+        "https://ridingnexus.com/electric-bikes/how-much-do-electric-bikes-cost",
+        "https://www.bicycling.com/bikes-gear/a22132137/best-electric-bikes/"
+      ]
     },
     {
       "id": "cold_plunge",
@@ -138,14 +274,31 @@
       "category_key": "other",
       "category_confidence": "low",
       "cc_category": "Patio, Lawn & Garden",
-      "price_low_usd": 900, "price_high_usd": 8000, "avg_order_usd": 2500, "price_confidence": "high",
-      "top_products": ["ice-only barrel ~$1,450", "chiller setups ~$3,899+", "SaunaLife sauna packages ~$5,000+", "Plunge Air ~$5,490"],
-      "seeds": ["cold plunge", "sauna"],
-      "buyer_intent": 4.0, "content_ease": 2.5, "competition": 0.55,
+      "price_low_usd": 900,
+      "price_high_usd": 8000,
+      "avg_order_usd": 2500,
+      "price_confidence": "high",
+      "top_products": [
+        "ice-only barrel ~$1,450",
+        "chiller setups ~$3,899+",
+        "SaunaLife sauna packages ~$5,000+",
+        "Plunge Air ~$5,490"
+      ],
+      "seeds": [
+        "cold plunge",
+        "sauna"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 2.5,
+      "competition": 0.55,
       "seasonality": "Evergreen; Q4 gifting; winter wellness interest",
       "risks": "Health claims compliance; many big-ticket items sold direct, not on Amazon; uncertain category mapping; heavy delivery.",
       "category_note": "Assumed Other 4%; some saunas may be Patio/Lawn (3%). Verify.",
-      "price_sources": ["https://selectedcomfort.com/blogs/buying-guides/best-cold-plunge-tub-for-home", "https://homeperformanceguide.com/guides/best-cold-plunge-tubs-home", "https://plungeintosaunas.com/blogs/guides/best-cold-plunge-tubs"]
+      "price_sources": [
+        "https://selectedcomfort.com/blogs/buying-guides/best-cold-plunge-tub-for-home",
+        "https://homeperformanceguide.com/guides/best-cold-plunge-tubs-home",
+        "https://plungeintosaunas.com/blogs/guides/best-cold-plunge-tubs"
+      ]
     },
     {
       "id": "mattresses",
@@ -154,13 +307,30 @@
       "category_key": "home_garden",
       "category_confidence": "medium",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 350, "price_high_usd": 2000, "avg_order_usd": 900, "price_confidence": "high",
-      "top_products": ["Nectar Classic (queen ~$599–699)", "DreamCloud Classic Hybrid (queen ~$699)", "Casper The One (queen ~$899)", "Amazon average queen ~$1,000"],
-      "seeds": ["mattress", "best mattress"],
-      "buyer_intent": 4.5, "content_ease": 3.0, "competition": 0.9,
+      "price_low_usd": 350,
+      "price_high_usd": 2000,
+      "avg_order_usd": 900,
+      "price_confidence": "high",
+      "top_products": [
+        "Nectar Classic (queen ~$599–699)",
+        "DreamCloud Classic Hybrid (queen ~$699)",
+        "Casper The One (queen ~$899)",
+        "Amazon average queen ~$1,000"
+      ],
+      "seeds": [
+        "mattress",
+        "best mattress"
+      ],
+      "buyer_intent": 4.5,
+      "content_ease": 3.0,
+      "competition": 0.9,
       "seasonality": "Evergreen; Q4 + Memorial Day/Labor Day sales",
       "risks": "Extremely competitive; most mattress brands push direct with trials; only 3% base rate; Amazon share of mattress purchases limited.",
-      "price_sources": ["https://sleepdoctor.com/pages/reviews/best-mattress-on-amazon", "https://mattressreviewer.net/how-much-does-a-mattress-cost", "https://www.forbes.com/sites/forbes-personal-shopper/article/best-mattress-on-amazon/"]
+      "price_sources": [
+        "https://sleepdoctor.com/pages/reviews/best-mattress-on-amazon",
+        "https://mattressreviewer.net/how-much-does-a-mattress-cost",
+        "https://www.forbes.com/sites/forbes-personal-shopper/article/best-mattress-on-amazon/"
+      ]
     },
     {
       "id": "robot_vacuums",
@@ -169,13 +339,32 @@
       "category_key": "home_garden",
       "category_confidence": "medium",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 200, "price_high_usd": 1800, "avg_order_usd": 700, "price_confidence": "high",
-      "top_products": ["Dreame L40s Ultra ~$570", "Shark PowerDetect ~$500–550", "Dreame X50 Ultra ~$800", "Roborock Qrevo Edge ~$1,300", "Roborock Saros 20", "eufy/Shark mid-range"],
-      "seeds": ["robot vacuum", "robot vacuum and mop"],
-      "buyer_intent": 4.4, "content_ease": 3.5, "competition": 0.85,
+      "price_low_usd": 200,
+      "price_high_usd": 1800,
+      "avg_order_usd": 700,
+      "price_confidence": "high",
+      "top_products": [
+        "Dreame L40s Ultra ~$570",
+        "Shark PowerDetect ~$500–550",
+        "Dreame X50 Ultra ~$800",
+        "Roborock Qrevo Edge ~$1,300",
+        "Roborock Saros 20",
+        "eufy/Shark mid-range"
+      ],
+      "seeds": [
+        "robot vacuum",
+        "robot vacuum and mop"
+      ],
+      "buyer_intent": 4.4,
+      "content_ease": 3.5,
+      "competition": 0.85,
       "seasonality": "Q4 peak; Prime Day; evergreen",
       "risks": "Crowded (Vacuum Wars, RTINGS, Wirecutter); frequent new models and discounts; 3% base.",
-      "price_sources": ["https://cnet.com/home/kitchen-and-household/best-robot-vacuum", "https://vacuumwars.com/vacuum-wars-best-robot-vacuums/", "https://hearsmart.org/best/best-robot-vacuums"]
+      "price_sources": [
+        "https://cnet.com/home/kitchen-and-household/best-robot-vacuum",
+        "https://vacuumwars.com/vacuum-wars-best-robot-vacuums/",
+        "https://hearsmart.org/best/best-robot-vacuums"
+      ]
     },
     {
       "id": "projectors",
@@ -184,14 +373,32 @@
       "category_key": "other",
       "category_confidence": "low",
       "cc_category": "Electronics",
-      "price_low_usd": 500, "price_high_usd": 4000, "avg_order_usd": 1200, "price_confidence": "high",
-      "top_products": ["XGIMI ~$999", "BenQ W2720i ~$1,799", "Epson ~$1,100", "Hisense C2 Ultra", "premium ~$3,000+"],
-      "seeds": ["projector", "home theater projector"],
-      "buyer_intent": 4.2, "content_ease": 3.0, "competition": 0.75,
+      "price_low_usd": 500,
+      "price_high_usd": 4000,
+      "avg_order_usd": 1200,
+      "price_confidence": "high",
+      "top_products": [
+        "XGIMI ~$999",
+        "BenQ W2720i ~$1,799",
+        "Epson ~$1,100",
+        "Hisense C2 Ultra",
+        "premium ~$3,000+"
+      ],
+      "seeds": [
+        "projector",
+        "home theater projector"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.75,
       "seasonality": "Q4 peak (home theater/gifting); sports season",
       "risks": "Commission may be 2% (Televisions) or 4% (other) depending on classification; spec-heavy content; buyers often buy direct.",
       "category_note": "Assumed Other 4%. If Amazon classifies a model under Televisions, the rate drops to 2%. Verify.",
-      "price_sources": ["https://hearsmart.org/best/best-projectors", "https://www.wired.com/story/best-home-theater-projector", "https://www.rtings.com/projector/reviews/best/home-theater"]
+      "price_sources": [
+        "https://hearsmart.org/best/best-projectors",
+        "https://www.wired.com/story/best-home-theater-projector",
+        "https://www.rtings.com/projector/reviews/best/home-theater"
+      ]
     },
     {
       "id": "standing_desks",
@@ -200,13 +407,31 @@
       "category_key": "home_garden",
       "category_confidence": "medium",
       "cc_category": "Office Products",
-      "price_low_usd": 250, "price_high_usd": 1200, "avg_order_usd": 600, "price_confidence": "high",
-      "top_products": ["FlexiSpot E7 Pro ~$400–500", "Uplift V2 ~$600–900", "Vari Electric ~$829", "Fully Jarvis", "Herman Miller / Steelcase chairs ~$600–1,500"],
-      "seeds": ["standing desk", "office chair"],
-      "buyer_intent": 4.2, "content_ease": 4.0, "competition": 0.75,
+      "price_low_usd": 250,
+      "price_high_usd": 1200,
+      "avg_order_usd": 600,
+      "price_confidence": "high",
+      "top_products": [
+        "FlexiSpot E7 Pro ~$400–500",
+        "Uplift V2 ~$600–900",
+        "Vari Electric ~$829",
+        "Fully Jarvis",
+        "Herman Miller / Steelcase chairs ~$600–1,500"
+      ],
+      "seeds": [
+        "standing desk",
+        "office chair"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 4.0,
+      "competition": 0.75,
       "seasonality": "Evergreen; Q4; back-to-office/back-to-school",
       "risks": "3% base rate; premium chairs sold direct/refurb; heavy items.",
-      "price_sources": ["https://allgoodsreviewed.com/best-standing-desks-2026", "https://www.nytimes.com/wirecutter/reviews/best-standing-desk/", "https://stackandvalue.com/best-standing-desks-2026"]
+      "price_sources": [
+        "https://allgoodsreviewed.com/best-standing-desks-2026",
+        "https://www.nytimes.com/wirecutter/reviews/best-standing-desk/",
+        "https://stackandvalue.com/best-standing-desks-2026"
+      ]
     },
     {
       "id": "roof_boxes",
@@ -215,13 +440,31 @@
       "category_key": "automotive",
       "category_confidence": "high",
       "cc_category": "Automotive",
-      "price_low_usd": 400, "price_high_usd": 1200, "avg_order_usd": 700, "price_confidence": "high",
-      "top_products": ["Yakima SkyBox 16 ~$599", "Yakima SkyBox NX XL ~$849", "Yakima SkyBox NX XXL ~$949", "Thule Force 3 ~$700–950", "Thule/Yakima roof racks"],
-      "seeds": ["roof box", "roof rack"],
-      "buyer_intent": 4.0, "content_ease": 4.0, "competition": 0.45,
+      "price_low_usd": 400,
+      "price_high_usd": 1200,
+      "avg_order_usd": 700,
+      "price_confidence": "high",
+      "top_products": [
+        "Yakima SkyBox 16 ~$599",
+        "Yakima SkyBox NX XL ~$849",
+        "Yakima SkyBox NX XXL ~$949",
+        "Thule Force 3 ~$700–950",
+        "Thule/Yakima roof racks"
+      ],
+      "seeds": [
+        "roof box",
+        "roof rack"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 4.0,
+      "competition": 0.45,
       "seasonality": "Summer road trips + Q4 gifting; spring",
       "risks": "Fitment-specific research; smaller search volume; 4.5% base offsets smaller volume.",
-      "price_sources": ["https://toppickdesk.com/best-rooftop-cargo-boxes", "https://bettertrail.com/outdoor-gear/best-roof-cargo-boxes", "https://pickly.blog/en/articles/best-roof-cargo-box-2026"]
+      "price_sources": [
+        "https://toppickdesk.com/best-rooftop-cargo-boxes",
+        "https://bettertrail.com/outdoor-gear/best-roof-cargo-boxes",
+        "https://pickly.blog/en/articles/best-roof-cargo-box-2026"
+      ]
     },
     {
       "id": "led_masks",
@@ -230,14 +473,33 @@
       "category_key": "beauty",
       "category_confidence": "medium",
       "cc_category": "Beauty & Personal Care",
-      "price_low_usd": 150, "price_high_usd": 650, "avg_order_usd": 400, "price_confidence": "high",
-      "top_products": ["CurrentBody Series 2 ~$470", "Omnilux Contour ~$395", "Shark CryoGlow ~$299", "Dr. Dennis Gross ~$650", "Qure", "budget masks ~$90–130"],
-      "seeds": ["led face mask", "red light therapy"],
-      "buyer_intent": 4.3, "content_ease": 3.0, "competition": 0.8,
+      "price_low_usd": 150,
+      "price_high_usd": 650,
+      "avg_order_usd": 400,
+      "price_confidence": "high",
+      "top_products": [
+        "CurrentBody Series 2 ~$470",
+        "Omnilux Contour ~$395",
+        "Shark CryoGlow ~$299",
+        "Dr. Dennis Gross ~$650",
+        "Qure",
+        "budget masks ~$90–130"
+      ],
+      "seeds": [
+        "led face mask",
+        "red light therapy"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 3.0,
+      "competition": 0.8,
       "seasonality": "Evergreen; Q4 gifting; Q1 self-improvement",
       "risks": "Base rate is 3% (Beauty) unless the item is in Luxury Beauty (10%); health/beauty claims compliance (FDA wording, no medical claims); many brands sell direct.",
       "category_note": "Used conservative beauty 3%. Luxury Beauty 10% possible for some listings — verify per ASIN.",
-      "price_sources": ["https://www.vogue.com/article/best-led-face-masks", "https://www.womenshealthmag.com/beauty/g42710574/best-led-face-masks/", "https://www.nytimes.com/wirecutter/reviews/best-red-light-therapy-skin-care-device/"]
+      "price_sources": [
+        "https://www.vogue.com/article/best-led-face-masks",
+        "https://www.womenshealthmag.com/beauty/g42710574/best-led-face-masks/",
+        "https://www.nytimes.com/wirecutter/reviews/best-red-light-therapy-skin-care-device/"
+      ]
     },
     {
       "id": "cricut_crafts",
@@ -246,14 +508,31 @@
       "category_key": "other",
       "category_confidence": "low",
       "cc_category": "Arts, Crafts & Sewing",
-      "price_low_usd": 150, "price_high_usd": 600, "avg_order_usd": 350, "price_confidence": "high",
-      "top_products": ["Cricut Explore 5 ~$199", "Cricut Maker 4 ~$349–379", "Cricut Joy", "heat presses", "consumables (vinyl, blanks) repeat purchases"],
-      "seeds": ["cricut", "heat press"],
-      "buyer_intent": 4.3, "content_ease": 4.0, "competition": 0.65,
+      "price_low_usd": 150,
+      "price_high_usd": 600,
+      "avg_order_usd": 350,
+      "price_confidence": "high",
+      "top_products": [
+        "Cricut Explore 5 ~$199",
+        "Cricut Maker 4 ~$349–379",
+        "Cricut Joy",
+        "heat presses",
+        "consumables (vinyl, blanks) repeat purchases"
+      ],
+      "seeds": [
+        "cricut",
+        "heat press"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 4.0,
+      "competition": 0.65,
       "seasonality": "Q4 peak; evergreen crafting",
       "risks": "Category mapping uncertain (Other 4% assumed); consumables are low-ticket but high-repeat.",
       "category_note": "Assumed Other 4%; verify.",
-      "price_sources": ["https://austingallery.org/blog/best-cricut-machines-2026", "https://theprinterreview.com/buying-guides/best-cricut-machines"]
+      "price_sources": [
+        "https://austingallery.org/blog/best-cricut-machines-2026",
+        "https://theprinterreview.com/buying-guides/best-cricut-machines"
+      ]
     },
     {
       "id": "air_purifiers",
@@ -262,13 +541,30 @@
       "category_key": "home_garden",
       "category_confidence": "medium",
       "cc_category": "Home & Kitchen",
-      "price_low_usd": 100, "price_high_usd": 800, "avg_order_usd": 300, "price_confidence": "high",
-      "top_products": ["Levoit EverestAir-P ~$399", "Levoit Eleva 500X ~$260", "Blueair Blue Pure 300+ Max", "Coway", "Winix"],
-      "seeds": ["air purifier"],
-      "buyer_intent": 4.0, "content_ease": 4.5, "competition": 0.75,
+      "price_low_usd": 100,
+      "price_high_usd": 800,
+      "avg_order_usd": 300,
+      "price_confidence": "high",
+      "top_products": [
+        "Levoit EverestAir-P ~$399",
+        "Levoit Eleva 500X ~$260",
+        "Blueair Blue Pure 300+ Max",
+        "Coway",
+        "Winix"
+      ],
+      "seeds": [
+        "air purifier"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 4.5,
+      "competition": 0.75,
       "seasonality": "Wildfire season, allergy season, Q4; evergreen",
       "risks": "3% base; low ticket; repeat filter purchases help; review sites (HouseFresh, Wirecutter) dominate.",
-      "price_sources": ["https://housefresh.com/best-air-purifiers-we-tested/", "https://bestatbest.com/us/air-purifiers.md", "https://www.thespruce.com/best-smart-air-purifiers-6892443"]
+      "price_sources": [
+        "https://housefresh.com/best-air-purifiers-we-tested/",
+        "https://bestatbest.com/us/air-purifiers.md",
+        "https://www.thespruce.com/best-smart-air-purifiers-6892443"
+      ]
     },
     {
       "id": "power_stations",
@@ -277,14 +573,31 @@
       "category_key": "other",
       "category_confidence": "low",
       "cc_category": "Tools & Home Improvement",
-      "price_low_usd": 300, "price_high_usd": 2500, "avg_order_usd": 700, "price_confidence": "high",
-      "top_products": ["Anker SOLIX C1000 Gen 2 ~$540", "EcoFlow DELTA 3 Plus ~$669", "EcoFlow DELTA 3 ~$579", "Jackery Explorer 1000 v2", "premium ~$1,600–2,800"],
-      "seeds": ["portable power station"],
-      "buyer_intent": 4.2, "content_ease": 3.5, "competition": 0.7,
+      "price_low_usd": 300,
+      "price_high_usd": 2500,
+      "avg_order_usd": 700,
+      "price_confidence": "high",
+      "top_products": [
+        "Anker SOLIX C1000 Gen 2 ~$540",
+        "EcoFlow DELTA 3 Plus ~$669",
+        "EcoFlow DELTA 3 ~$579",
+        "Jackery Explorer 1000 v2",
+        "premium ~$1,600–2,800"
+      ],
+      "seeds": [
+        "portable power station"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.7,
       "seasonality": "Hurricane/storm season, summer outages, Q4",
       "risks": "Category mapping uncertain (Other 4% assumed; could be Tools/Home Improvement 3% or Patio 3%); fast price drops; brand-direct sales.",
       "category_note": "Assumed Other 4%. Verify.",
-      "price_sources": ["https://themodernkit.com/best-portable-power-stations-2026", "https://gearjunkie.com/technology/best-portable-power-stations", "https://energysavvyhomes.com/best-portable-power-stations"]
+      "price_sources": [
+        "https://themodernkit.com/best-portable-power-stations-2026",
+        "https://gearjunkie.com/technology/best-portable-power-stations",
+        "https://energysavvyhomes.com/best-portable-power-stations"
+      ]
     },
     {
       "id": "printers_3d",
@@ -293,14 +606,31 @@
       "category_key": "other",
       "category_confidence": "low",
       "cc_category": "Electronics",
-      "price_low_usd": 200, "price_high_usd": 1200, "avg_order_usd": 500, "price_confidence": "high",
-      "top_products": ["Bambu Lab A1 mini ~$199", "Bambu Lab P2S ~$449", "Creality K2 ~$399", "Prusa CORE One ~$999", "filament & accessories (repeat)"],
-      "seeds": ["3d printer"],
-      "buyer_intent": 4.0, "content_ease": 3.5, "competition": 0.65,
+      "price_low_usd": 200,
+      "price_high_usd": 1200,
+      "avg_order_usd": 500,
+      "price_confidence": "high",
+      "top_products": [
+        "Bambu Lab A1 mini ~$199",
+        "Bambu Lab P2S ~$449",
+        "Creality K2 ~$399",
+        "Prusa CORE One ~$999",
+        "filament & accessories (repeat)"
+      ],
+      "seeds": [
+        "3d printer"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 3.5,
+      "competition": 0.65,
       "seasonality": "Q4 peak; evergreen",
       "risks": "Category mapping uncertain; Bambu/Creality sell heavily direct; filament repeat purchases.",
       "category_note": "Assumed Other 4%. Verify.",
-      "price_sources": ["https://dupple.com/blog/bambu-lab-vs-prusa-vs-creality-2026", "https://www.tomshardware.com/best-picks/best-3d-printers", "https://3dprinting.com/3dprinters/best-3d-printers/"]
+      "price_sources": [
+        "https://dupple.com/blog/bambu-lab-vs-prusa-vs-creality-2026",
+        "https://www.tomshardware.com/best-picks/best-3d-printers",
+        "https://3dprinting.com/3dprinters/best-3d-printers/"
+      ]
     },
     {
       "id": "strollers",
@@ -309,13 +639,651 @@
       "category_key": "baby",
       "category_confidence": "medium",
       "cc_category": "Baby",
-      "price_low_usd": 150, "price_high_usd": 1200, "avg_order_usd": 500, "price_confidence": "medium",
-      "top_products": ["UPPAbaby Vista/Cruz ~$700–1,200", "Doona", "Chicco", "Graco", "Evenflo"],
-      "seeds": ["stroller", "car seat"],
-      "buyer_intent": 4.2, "content_ease": 3.5, "competition": 0.75,
+      "price_low_usd": 150,
+      "price_high_usd": 1200,
+      "avg_order_usd": 500,
+      "price_confidence": "medium",
+      "top_products": [
+        "UPPAbaby Vista/Cruz ~$700–1,200",
+        "Doona",
+        "Chicco",
+        "Graco",
+        "Evenflo"
+      ],
+      "seeds": [
+        "stroller",
+        "car seat"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.75,
       "seasonality": "Evergreen; Q4 gifting; baby registries",
       "risks": "Safety-sensitive category (YMYL); 3% base; lower CC median (10%) and smaller campaign pool.",
-      "price_sources": ["estimate — verify with current Amazon listings"]
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "pickleball",
+      "name_en": "Pickleball paddles & gear",
+      "name_fa": "پدل و تجهیزات پیکل‌بال",
+      "category_key": "sports",
+      "category_confidence": "high",
+      "cc_category": "Sports & Outdoors",
+      "price_low_usd": 80,
+      "price_high_usd": 350,
+      "avg_order_usd": 180,
+      "price_confidence": "medium",
+      "top_products": [
+        "JOLLA/ Selkirk / Paddletek / Six Zero paddles ~$100-300",
+        "balls, bags, nets",
+        "pickleball shoes"
+      ],
+      "seeds": [
+        "pickleball paddle",
+        "pickleball"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 4.0,
+      "competition": 0.6,
+      "seasonality": "Evergreen; spring-summer peak; Q4 gifting",
+      "risks": "Lower AOV; fast-growing but increasingly crowded; paddle tech claims need care.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "sim_racing",
+      "name_en": "Sim racing wheels & cockpits",
+      "name_fa": "فرمان و کاکپیت شبیه‌ساز مسابقه",
+      "category_key": "other",
+      "category_confidence": "low",
+      "cc_category": "Electronics",
+      "price_low_usd": 300,
+      "price_high_usd": 2500,
+      "avg_order_usd": 700,
+      "price_confidence": "medium",
+      "top_products": [
+        "Logitech G29/G923",
+        "Fanatec / Moza / Simagic direct-drive wheels",
+        "cockpits $500-2,000",
+        "shifters, pedals"
+      ],
+      "seeds": [
+        "sim racing wheel",
+        "racing simulator"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 3.0,
+      "competition": 0.65,
+      "seasonality": "Q4 gifting; evergreen; new game releases",
+      "risks": "Enthusiast buyers often buy direct from Fanatec/Moza/Simagic; category mapping uncertain; setup complexity.",
+      "category_note": "Assumed Other 4%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "drones",
+      "name_en": "Drones & aerial cameras",
+      "name_fa": "پهپاد و دوربین هوایی",
+      "category_key": "other",
+      "category_confidence": "medium",
+      "cc_category": "Electronics",
+      "price_low_usd": 300,
+      "price_high_usd": 3000,
+      "avg_order_usd": 800,
+      "price_confidence": "medium",
+      "top_products": [
+        "DJI Mini/Mavic/Air",
+        "FPV kits",
+        "batteries & accessories"
+      ],
+      "seeds": [
+        "drone",
+        "camera drone"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.75,
+      "seasonality": "Q4 gifting; spring; evergreen",
+      "risks": "DJI dominates and sells direct; regulation content burden; fast model cycles.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "cameras_lenses",
+      "name_en": "Cameras & lenses",
+      "name_fa": "دوربین و لنز",
+      "category_key": "other",
+      "category_confidence": "medium",
+      "cc_category": "Electronics",
+      "price_low_usd": 500,
+      "price_high_usd": 2800,
+      "avg_order_usd": 1200,
+      "price_confidence": "medium",
+      "top_products": [
+        "Sony/Canon/Nikon mirrorless bodies",
+        "lenses $500-2,800",
+        "gimbals, tripods, filters"
+      ],
+      "seeds": [
+        "mirrorless camera",
+        "camera lens"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 2.5,
+      "competition": 0.85,
+      "seasonality": "Q4; spring; new model launches",
+      "risks": "Buyers mostly purchase from B&H/Adorama/manufacturer; intense competition (DPReview, YouTube); high-ticket conversion lower.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "telescopes",
+      "name_en": "Telescopes & astrophotography",
+      "name_fa": "تلسکوپ و عکاسی نجومی",
+      "category_key": "other",
+      "category_confidence": "low",
+      "cc_category": "Electronics",
+      "price_low_usd": 200,
+      "price_high_usd": 3000,
+      "avg_order_usd": 700,
+      "price_confidence": "medium",
+      "top_products": [
+        "Celestron / Sky-Watcher / Apertura",
+        "smart telescopes (SeeStar/ZWO)",
+        "mounts, eyepieces"
+      ],
+      "seeds": [
+        "telescope",
+        "astrophotography"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 3.0,
+      "competition": 0.55,
+      "seasonality": "Q4 gifting; winter clear skies; evergreen",
+      "risks": "Niche audience; category mapping uncertain; specialized knowledge required (agent needs expert review).",
+      "category_note": "Assumed Other 4%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "laser_engravers",
+      "name_en": "Laser engravers & maker machines",
+      "name_fa": "حکاکی لیزری و دستگاه‌های میکر",
+      "category_key": "tools",
+      "category_confidence": "low",
+      "cc_category": "Tools & Home Improvement",
+      "price_low_usd": 500,
+      "price_high_usd": 4000,
+      "avg_order_usd": 1200,
+      "price_confidence": "medium",
+      "top_products": [
+        "xTool (S1/D1/F1)",
+        "Glowforge",
+        "Creality Falcon",
+        "rotary, materials, ventilation"
+      ],
+      "seeds": [
+        "laser engraver",
+        "xtool"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.55,
+      "seasonality": "Q4 gifting; evergreen; small-business buyers",
+      "risks": "Category mapping uncertain (Tools 3% vs Other 4%); safety/liability content; brands push direct; heavy items.",
+      "category_note": "Assumed Tools 3%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "sewing_embroidery",
+      "name_en": "Sewing & embroidery machines",
+      "name_fa": "چرخ خیاطی و گلدوزی",
+      "category_key": "other",
+      "category_confidence": "medium",
+      "cc_category": "Arts, Crafts & Sewing",
+      "price_low_usd": 200,
+      "price_high_usd": 1200,
+      "avg_order_usd": 450,
+      "price_confidence": "medium",
+      "top_products": [
+        "Brother / Singer / Janome sewing machines",
+        "Brother embroidery machines",
+        "sergers, accessories, thread"
+      ],
+      "seeds": [
+        "sewing machine",
+        "embroidery machine"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.6,
+      "seasonality": "Q4 gifting; back-to-school; evergreen",
+      "risks": "20% CC bonus in Arts/Crafts (fewer, but higher-rate campaigns); 4% base; beginner audience needs hand-holding content.",
+      "category_note": "Assumed Other 4%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "zero_turn_mowers",
+      "name_en": "Riding & zero-turn mowers",
+      "name_fa": "ماشین چمن‌زنی سواری",
+      "category_key": "lawn_garden",
+      "category_confidence": "medium",
+      "cc_category": "Patio, Lawn & Garden",
+      "price_low_usd": 2000,
+      "price_high_usd": 6000,
+      "avg_order_usd": 3500,
+      "price_confidence": "medium",
+      "top_products": [
+        "John Deere / Toro / Husqvarna / EGO electric",
+        "zero-turn $3,000-6,000",
+        "riding mowers $2,000+"
+      ],
+      "seeds": [
+        "zero turn mower",
+        "riding mower"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 2.5,
+      "competition": 0.6,
+      "seasonality": "Spring-summer strongly seasonal; winter minimal",
+      "risks": "Very high ticket ($300+ commission/sale with CC) but seasonal, freight-heavy, dealer service; buyers research months before purchase.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "pool_robots",
+      "name_en": "Pool cleaners & robots",
+      "name_fa": "جارو رباتیک استخر",
+      "category_key": "lawn_garden",
+      "category_confidence": "medium",
+      "cc_category": "Patio, Lawn & Garden",
+      "price_low_usd": 500,
+      "price_high_usd": 1800,
+      "avg_order_usd": 900,
+      "price_confidence": "medium",
+      "top_products": [
+        "Dolphin / Aiper / Beatbot robots",
+        "cordless pool vacuums",
+        "pumps, filters, chemicals"
+      ],
+      "seeds": [
+        "pool robot",
+        "pool cleaner"
+      ],
+      "buyer_intent": 4.3,
+      "content_ease": 3.0,
+      "competition": 0.6,
+      "seasonality": "Strong spring-summer; Q4 low",
+      "risks": "Seasonality (5-month window); direct-to-consumer competition; 3% base + 15% CC Patio bonus helps.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "hot_tubs",
+      "name_en": "Hot tubs & inflatable spas",
+      "name_fa": "جکوزی و استخر بادی",
+      "category_key": "lawn_garden",
+      "category_confidence": "low",
+      "cc_category": "Patio, Lawn & Garden",
+      "price_low_usd": 500,
+      "price_high_usd": 6000,
+      "avg_order_usd": 2500,
+      "price_confidence": "medium",
+      "top_products": [
+        "inflatable hot tubs (Intex, Bestway) ~$500-900",
+        "rigid hot tubs $3,000-6,000+",
+        "accessories, chemicals, covers"
+      ],
+      "seeds": [
+        "hot tub",
+        "inflatable hot tub"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 3.0,
+      "competition": 0.5,
+      "seasonality": "Q4 gifting; autumn/winter; spring",
+      "risks": "Category mapping uncertain (Patio 3% assumed); freight/delivery; setup & electrical requirements; brand-direct sales.",
+      "category_note": "Assumed Patio/Lawn 3%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "ev_chargers",
+      "name_en": "EV chargers & home charging",
+      "name_fa": "شارژر خودروی برقی خانگی",
+      "category_key": "automotive",
+      "category_confidence": "medium",
+      "cc_category": "Automotive",
+      "price_low_usd": 300,
+      "price_high_usd": 800,
+      "avg_order_usd": 500,
+      "price_confidence": "medium",
+      "top_products": [
+        "Emporia / ChargePoint / Grizzl-E / Wallbox",
+        "portable Level 2 chargers",
+        "adapters, NEMA splitters"
+      ],
+      "seeds": [
+        "ev charger",
+        "level 2 ev charger"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.55,
+      "seasonality": "Evergreen; EV sales growth; Q4",
+      "risks": "Installation/electrician content needed (YMYL-adjacent); tax-credit rules change; 4.5% base + 13% CC Automotive is attractive.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "wine_fridges",
+      "name_en": "Wine fridges & beverage coolers",
+      "name_fa": "یخچال نوشیدنی و شراب",
+      "category_key": "other",
+      "category_confidence": "low",
+      "cc_category": "Appliances",
+      "price_low_usd": 200,
+      "price_high_usd": 2500,
+      "avg_order_usd": 700,
+      "price_confidence": "medium",
+      "top_products": [
+        "wine fridges 12-24 bottles",
+        "dual-zone coolers",
+        "beverage refrigerators"
+      ],
+      "seeds": [
+        "wine fridge",
+        "wine cooler"
+      ],
+      "buyer_intent": 4.0,
+      "content_ease": 4.0,
+      "competition": 0.55,
+      "seasonality": "Q4 gifting; evergreen",
+      "risks": "Category mapping uncertain (Other 4% or Appliances 3%?); CC 'Appliances' pool is tiny (229 campaigns, 10% median) — Home & Kitchen 10.3% is the safer CC assumption.",
+      "category_note": "Assumed Other 4%; CC assumed Home & Kitchen 10.3% instead of Appliances 10% (tiny pool).",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "generators",
+      "name_en": "Home generators & standby power",
+      "name_fa": "ژنراتور و برق اضطراری خانگی",
+      "category_key": "tools",
+      "category_confidence": "low",
+      "cc_category": "Tools & Home Improvement",
+      "price_low_usd": 500,
+      "price_high_usd": 3000,
+      "avg_order_usd": 1000,
+      "price_confidence": "medium",
+      "top_products": [
+        "inverter generators (Honda, Champion, Wen)",
+        "dual-fuel generators",
+        "transfer switches, cords"
+      ],
+      "seeds": [
+        "generator",
+        "inverter generator"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.6,
+      "seasonality": "Storm/hurricane season; winter outages; Q4",
+      "risks": "Category mapping uncertain (Tools/Home Improvement 3% assumed); safety content (CO poisoning); heavy freight.",
+      "category_note": "Assumed Tools 3%. Verify.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "watches",
+      "name_en": "Watches (automatic & everyday)",
+      "name_fa": "ساعت مچی",
+      "category_key": "apparel_watches_jewelry",
+      "category_confidence": "high",
+      "cc_category": "Clothing, Shoes & Jewelry",
+      "price_low_usd": 200,
+      "price_high_usd": 2000,
+      "avg_order_usd": 450,
+      "price_confidence": "medium",
+      "top_products": [
+        "Seiko / Tissot / Citizen / Orient",
+        "G-Shock",
+        "microbrands",
+        "straps & winders"
+      ],
+      "seeds": [
+        "automatic watch",
+        "seiko"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.8,
+      "seasonality": "Q4 gifting; evergreen",
+      "risks": "Gray-market/authenticity issues; enthusiasts buy from brand/jewelers; 4% base + 12% CC Clothing.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "luggage",
+      "name_en": "Luggage & travel bags",
+      "name_fa": "چمدان و کیف سفر",
+      "category_key": "apparel_watches_jewelry",
+      "category_confidence": "high",
+      "cc_category": "Clothing, Shoes & Jewelry",
+      "price_low_usd": 150,
+      "price_high_usd": 800,
+      "avg_order_usd": 350,
+      "price_confidence": "medium",
+      "top_products": [
+        "Away-style hardside",
+        "Samsonite / Travelpro / Briggs & Riley",
+        "carry-on, checked, backpacks"
+      ],
+      "seeds": [
+        "luggage",
+        "carry on luggage"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.8,
+      "seasonality": "Spring-summer travel; Q4 gifting",
+      "risks": "Crowded; 4% + 12% CC Clothing; brand-direct sales for premium (Away, Monos).",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "snow_sports",
+      "name_en": "Snowboards, skis & winter gear",
+      "name_fa": "اسنوبرد، اسکی و تجهیزات زمستانی",
+      "category_key": "sports",
+      "category_confidence": "medium",
+      "cc_category": "Sports & Outdoors",
+      "price_low_usd": 300,
+      "price_high_usd": 900,
+      "avg_order_usd": 500,
+      "price_confidence": "medium",
+      "top_products": [
+        "boards, skis, bindings, boots",
+        "helmets, goggles",
+        "tuning gear"
+      ],
+      "seeds": [
+        "snowboard",
+        "ski"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.6,
+      "seasonality": "Strong Q4 + winter; spring-summer low",
+      "risks": "Strong seasonality; fit/size guidance critical; 3% + 15% CC Sports.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "fishing_gear",
+      "name_en": "Fishing rods, reels & electronics",
+      "name_fa": "چوب و قرقره ماهیگیری",
+      "category_key": "sports",
+      "category_confidence": "high",
+      "cc_category": "Sports & Outdoors",
+      "price_low_usd": 100,
+      "price_high_usd": 1500,
+      "avg_order_usd": 300,
+      "price_confidence": "medium",
+      "top_products": [
+        "Shimano / Daiwa / Abu Garcia reels",
+        "rods",
+        "fish finders (Garmin, Humminbird) $300-1,500"
+      ],
+      "seeds": [
+        "fishing rod",
+        "fishing reel"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.7,
+      "seasonality": "Spring-summer peak; Q4 gifting",
+      "risks": "Large but crowded; enthusiasts buy at specialty retailers; 3% + 15% CC Sports.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "golf_clubs",
+      "name_en": "Golf clubs & full sets",
+      "name_fa": "چوب‌های گلف و ست کامل",
+      "category_key": "sports",
+      "category_confidence": "high",
+      "cc_category": "Sports & Outdoors",
+      "price_low_usd": 300,
+      "price_high_usd": 2000,
+      "avg_order_usd": 700,
+      "price_confidence": "medium",
+      "top_products": [
+        "Callaway / TaylorMade / Cobra drivers",
+        "iron sets",
+        "complete sets $500-1,000",
+        "wedges, putters"
+      ],
+      "seeds": [
+        "golf clubs",
+        "golf driver"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.0,
+      "competition": 0.75,
+      "seasonality": "Spring-summer; Q4 gifting",
+      "risks": "Crowded; fitters/retailers own the sale; 3% + 15% CC Sports.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "home_security",
+      "name_en": "Smart security cameras & doorbells",
+      "name_fa": "دوربین و درب‌بازکن هوشمند",
+      "category_key": "other",
+      "category_confidence": "medium",
+      "cc_category": "Electronics",
+      "price_low_usd": 100,
+      "price_high_usd": 500,
+      "avg_order_usd": 200,
+      "price_confidence": "medium",
+      "top_products": [
+        "Ring / Eufy / Arlo / Wyze / Tapo",
+        "floodlight cams",
+        "doorbells, hubs, SD cards"
+      ],
+      "seeds": [
+        "security camera",
+        "video doorbell"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 4.0,
+      "competition": 0.8,
+      "seasonality": "Q4; summer; evergreen",
+      "risks": "Low AOV; crowded; subscription upsell; 4% + 12% CC Electronics.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "office_chairs",
+      "name_en": "Ergonomic office chairs",
+      "name_fa": "صندلی اداری ارگونومیک",
+      "category_key": "home_furniture",
+      "category_confidence": "high",
+      "cc_category": "Office Products",
+      "price_low_usd": 200,
+      "price_high_usd": 1500,
+      "avg_order_usd": 500,
+      "price_confidence": "medium",
+      "top_products": [
+        "Herman Miller Aeron ~$1,400+",
+        "Steelcase",
+        "Branch / Autonomous",
+        "HON / Newerg / mid-range $200-500"
+      ],
+      "seeds": [
+        "office chair",
+        "ergonomic chair"
+      ],
+      "buyer_intent": 4.2,
+      "content_ease": 3.5,
+      "competition": 0.75,
+      "seasonality": "Evergreen; Q4; back-to-office",
+      "risks": "3% base; premium brands mostly direct/refurb; 13% CC Office Products.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
+    },
+    {
+      "id": "mixers_blenders",
+      "name_en": "Stand mixers, blenders & premium kitchen appliances",
+      "name_fa": "همزن و مخلوط‌کن حرفه‌ای آشپزخانه",
+      "category_key": "kitchen",
+      "category_confidence": "high",
+      "cc_category": "Home & Kitchen",
+      "price_low_usd": 250,
+      "price_high_usd": 700,
+      "avg_order_usd": 450,
+      "price_confidence": "medium",
+      "top_products": [
+        "KitchenAid stand mixer ~$350-600",
+        "Vitamix ~$400-600",
+        "Ninja / Breville",
+        "attachments & accessories"
+      ],
+      "seeds": [
+        "stand mixer",
+        "blender"
+      ],
+      "buyer_intent": 4.4,
+      "content_ease": 3.5,
+      "competition": 0.8,
+      "seasonality": "Q4 gifting; wedding season; evergreen",
+      "risks": "Very competitive (Wirecutter, NYT); 4.5% base + 10.3% CC Home & Kitchen; KitchenAid/Vitamix sell direct too.",
+      "price_sources": [
+        "estimate — verify with current Amazon listings"
+      ]
     }
   ]
 }

@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "created": "2026-12-29",
+    "purpose": "Scan of every plausible zero-capital route to $8,000/week through brokerage/intermediation, on and around Amazon, so the niche decision is not made on a single idea.",
+    "scoring": "Each route is scored 1-5 on: capital_fit (5 = truly zero capital), automation (5 = agent can do most of the work), speed (5 = target reachable in <=18 months), probability (5 = high chance of working with excellent execution). overall = mean, rounded to 0.1. Scores are analyst estimates, not measured.",
+    "verdict_legend": {
+      "shortlist": "serious candidate to build",
+      "backup": "viable cash-flow/bridge or add-on, not the primary engine",
+      "exit": "endgame / exit option, not the primary engine",
+      "reject": "does not fit zero-capital or realistic 18-30 month target"
+    }
+  },
+  "routes": [
+    {
+      "id": "creator_connections_broker_agency",
+      "name_fa": "آژانس/واسطهٔ Creator Connections و جذب کریتور برای برندها",
+      "group": "brokerage",
+      "how": "برندها کمپین Creator Connections (بودجهٔ ≥۵٬۰۰۰$، بونوس ۱۰–۵۰٪) می‌خواهند؛ ما کریتور/افیلیت مرتبط جذب و کمپین را مدیریت می‌کنیم؛ حق مدیریت ماهانه ۱٬۵۰۰–۲٬۵۰۰$ (+ پاداش عملکرد)",
+      "first_income_months": [
+        2,
+        4
+      ],
+      "target_months": [
+        12,
+        18
+      ],
+      "automation_level": "medium-high",
+      "bottleneck": "فروش و اعتماد (نه گوگل): جذب ۱۴–۲۳ برند با ایمیل شخصی‌سازی‌شده و تماس",
+      "evidence": "قیمت بازار: مدیریت CC از ۷۵۰$/ماه؛ آژانس‌های اینفلوئنسر ۲٬۰۰۰–۵٬۰۰۰$/ماه + ۱۵–۲۵٪ مارک‌آپ؛ خدمات اینفلوئنسر ۵۰۰–۱۵٬۰۰۰$/ماه؛ Brand Referral Bonus ~۱۰٪ (۶.۵–۱۱.۲٪) برای برند؛ کمپین CC حداقل ۵٬۰۰۰$ و بونوس ۱۰–۵۰٪؛ پست میکرو‑اینفلوئنسر ~۳۰$؛ UGC ~۱۵۰$/ویدیو",
+      "sources": [
+        "research/data/benchmarks-2026.json",
+        "https://eva.guru/services/amazon-creator-connections-management",
+        "https://collabios.com/en/agencies/amazon-us",
+        "https://sellercentral.amazon.com/help/hub/reference/external/GL9HPJ34VBFP76HX"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 4,
+        "probability": 4
+      },
+      "verdict": "shortlist",
+      "note": "موتور اصلی مسیر پیشنهادی «بروکر محتوایی»؛ درآمد از ماه ۳–۴ شروع می‌شود و به گوگل وابسته نیست.",
+      "overall": 4.25
+    },
+    {
+      "id": "high_ticket_affiliate_non_amazon",
+      "name_fa": "افیلیت گران‌قیمت بیرون آمازون (SaaS، فایننس، آموزش، B2B)",
+      "group": "non_amazon",
+      "how": "کمیسیون ۱۰۰–۲٬۰۰۰$ به‌ازای فروش یا ۵۰–۱۵۰$ هر لید؛ محصولات نرم‌افزاری/مالی/آموزشی با بازگشت تکرارشونده",
+      "first_income_months": [
+        3,
+        6
+      ],
+      "target_months": [
+        12,
+        24
+      ],
+      "automation_level": "medium",
+      "bottleneck": "اعتماد و ترافیک با قصد بالا؛ کمیسیون بالا اما رقابت حرفه‌ای‌ها",
+      "evidence": "برنامه‌های گران‌قیمت ۲۵۰–۲٬۰۰۰$+ هر فروش؛ ۴۵٪ از پردرآمدها روی کمیسیون ۵۰۰$+ تمرکز دارند؛ ۷۰٪ مدل ترکیبی (سئو + ایمیل/ترافیک پولی) دارند؛ مثال‌های لید ۵۰–۱۵۰$ برای بیمه/فایننس/آموزش",
+      "sources": [
+        "https://earnifyhub.com/blog/affiliate/is-affiliate-marketing-still-worth-it-2026",
+        "https://bizopps.blog/niche-site-ideas",
+        "https://affiliatecorner.co/blog/best-high-ticket-affiliate-programs-2026"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 4,
+        "probability": 3
+      },
+      "verdict": "shortlist",
+      "note": "قابل افزودن به دارایی محتوایی (مثلاً اشتراک قهوه/برندهای مستقیم اسپرسو)؛ ولی موضوع پروژه آمازون است.",
+      "overall": 4.0
+    },
+    {
+      "id": "associates_content_site",
+      "name_fa": "سایت محتوایی Associates (سئو/GEO)",
+      "group": "amazon_associates",
+      "how": "محتوای خریدمحور (ریویو، مقایسه، ست‌آپ بودجه‌ای) → لینک افیلیت آمازون؛ کمیسیون ۳–۴.۵٪ پایه + بونوس Creator Connections",
+      "first_income_months": [
+        2,
+        6
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "high",
+      "bottleneck": "ترافیک واجد شرایط: ۶۸٪ جستجوهای گوگل بدون کلیک، AI Overviews در ۲۵.۸٪ جستجوها، افت ~۴۰٪ ارجاع گوگل",
+      "evidence": "CTR صفحات خریدمحور ۳–۸٪؛ تبدیل کلیک آمازون ۳–۱۱٪؛ اسپرسو با CC برای ۸k$/هفته ~۷۹ هزار بازدید/ماه (بازه ۳۵–۱۸۴ هزار)؛ ۱–۶٪ افیلیت‌ها به ۱۰k$/ماه؛ ۴۱٪ زیر ۱k$/ماه؛ ۱۸–۲۴ ماه میانگین",
+      "sources": [
+        "research/data/benchmarks-2026.json",
+        "research/data/niche-matrix.md",
+        "docs/07-bottleneck-analysis-and-realistic-path.md"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 5,
+        "speed": 2,
+        "probability": 2
+      },
+      "verdict": "shortlist",
+      "note": "پایهٔ دارایی محتوایی در مسیر ترکیبی؛ به‌تنهایی برای ۸k$/هفته کند و کم‌احتمال است.",
+      "overall": 3.5
+    },
+    {
+      "id": "associates_pinterest_deals",
+      "name_fa": "پینترست و کانال‌های تخفیف/دیل + افیلیت",
+      "group": "amazon_associates",
+      "how": "پین‌های تصویری یا پست تخفیف روزانه → لینک افیلیت؛ ترافیک ارزان و سریع‌تر از سئو در نیچ‌های تصویری",
+      "first_income_months": [
+        2,
+        5
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "high",
+      "bottleneck": "الگوریتم پینترست/کانال + ارزش هر کلیک پایین‌تر؛ نیاز به حجم بالا",
+      "evidence": "«ترافیک پینترست در یک ماه از ۸ ماه ترافیک سئو جلو زد»؛ «شورت‌فرم ۳–۵ بار در هفته»؛ کانال‌های دیل نیازمند به‌روزرسانی روزانه",
+      "sources": [
+        "research/data/reddit-evidence.jsonl#rd-21",
+        "research/data/reddit-evidence.jsonl#rd-22"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "به‌عنوان کانال توزیع برای دارایی محتوایی یا کانال دیل مستقل.",
+      "overall": 3.5
+    },
+    {
+      "id": "associates_video",
+      "name_fa": "ویدیوی کوتاه/بلند + لینک افیلیت (یوتیوب، شورتس، ریلز)",
+      "group": "amazon_associates",
+      "how": "ریویو و مقایسهٔ ویدیویی → لینک افیلیت در توضیحات/بایو و محصولات؛ ترافیک حجمی با قصد خرید متوسط",
+      "first_income_months": [
+        3,
+        6
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "high",
+      "bottleneck": "تولید مستمر + تبدیل بازدید به کلیک (معمولاً ~۱٪) + ریسک کپی‌رایت/تشخیص محتوای AI",
+      "evidence": "کانال فیس‌لس: ۳٬۲۰۰$/ماه در ۶ ماه (خودگزارشی استثنایی)؛ ۲۴ ویدیو/۴۱ هزار بازدید → ۳۶.۶۸$ در ماه ۳؛ ~۳k$/ماه فقط از افیلیت در ۲ سال؛ شورت‌فرم ۳–۵ بار در هفته یک پلی‌بوک رایج ۲۰۲۶",
+      "sources": [
+        "research/data/reddit-evidence.jsonl#rd-18",
+        "research/data/reddit-evidence.jsonl#rd-19",
+        "research/data/reddit-evidence.jsonl#rd-20",
+        "research/data/reddit-evidence.jsonl#rd-22"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 2,
+        "probability": 2
+      },
+      "verdict": "shortlist",
+      "note": "به‌عنوان کانال ترافیک کنار سایت (نه جایگزین) استفاده شود؛ در مسیر ترکیبی نقش مکمل دارد.",
+      "overall": 3.25
+    },
+    {
+      "id": "sourcing_agent",
+      "name_fa": "واسطهٔ تأمین (سورسینگ) برای فروشندگان آمازون",
+      "group": "brokerage",
+      "how": "اتصال فروشندهٔ آمازون به کارخانه/تأمین‌کننده (چین)؛ کمیسیون ۵–۱۰٪ ارزش سفارش یا حق‌الزحمهٔ ثابت",
+      "first_income_months": [
+        2,
+        4
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "medium",
+      "bottleneck": "شبکهٔ تأمین‌کننده و اعتماد/بازرسی کیفیت؛ برای ۳۵k$/ماه با ۵٪ به ~۷۰۰ هزار دلار سفارش در ماه نیاز است",
+      "evidence": "کمیسیون ۳–۱۰٪ ارزش سفارش (معمول ۵–۷٪)؛ پله‌ای: ۸–۱۰٪ زیر ۱۰ هزار دلار، ۵.۵–۷٪ بالای ۱۰ هزار دلار؛ یا ۳۰۰–۲٬۵۰۰$ ثابت per project",
+      "sources": [
+        "https://topchinasourcing.com/china-sourcing-agent-vs-alibaba-2026-real-cost-numbers",
+        "https://amztoolhub.com/services/sourcing-agents"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "نیازمند تخصص واردات/بازرسی؛ با ایجنت قابل خودکارسازی جزئی.",
+      "overall": 3.25
+    },
+    {
+      "id": "amazon_va_ppc_service",
+      "name_fa": "خدمات VA/PPC/لیستینگ آمازون",
+      "group": "service",
+      "how": "خدمات محصول‌سازی‌شده به فروشندگان: مدیریت PPC، لیستینگ، پشتیبانی؛ ساعتی یا ماهانه",
+      "first_income_months": [
+        1,
+        2
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "low-medium",
+      "bottleneck": "نیروی انسانی و کیفیت تحویل؛ برای ۳۵k$/ماه به تیم ۵–۱۰ نفره یا ~۱۴–۲۳ مشتری مدیریت‌شده نیاز است",
+      "evidence": "VA: ۶.۵–۱۰$/ساعت آفشور، ۲۵–۵۰$/ساعت آمریکا؛ PPC: ۲۰–۴۵$/ساعت؛ PPC مدیریت‌شده ~۲٬۵۰۰$/ماه؛ آژانس‌ها ۱٬۵۰۰–۲۵٬۰۰۰$/ماه",
+      "sources": [
+        "https://vamasters.com/how-much-does-an-amazon-virtual-assistant-cost/",
+        "https://rosetalentsolutions.io/blog/amazon-ppc-virtual-assistant-service",
+        "https://www.sellerforge.ai/blog/amazon-agency-pricing-models"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 2,
+        "speed": 4,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "جریان نقدی سریع ولی غیرمقیاس‌پذیر بدون تیم؛ گزینهٔ پل برای تأمین هزینه‌ها.",
+      "overall": 3.25
+    },
+    {
+      "id": "ugc_content_service",
+      "name_fa": "تولید محتوای UGC و ویدیوی لیستینگ برای برندها",
+      "group": "service",
+      "how": "ویدیوی کوتاه/عکس برای برندها و ویدیوی صفحهٔ محصول آمازون؛ ۵۰–۵۰۰$/ویدیو",
+      "first_income_months": [
+        1,
+        2
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "medium",
+      "bottleneck": "حجم: برای ۳۵k$/ماه ~۱۵۰–۲۳۰ ویدیو در ماه (استودیو/شبکهٔ سازندگان) + جذب مشتری",
+      "evidence": "نرخ UGC ۲۰۲۶: ۵۰–۵۰۰$/ویدیو؛ میانگین پرداختی ~۱۵۴$؛ ویدیوی لیستینگ آمازون ۵۰–۱۲۰$؛ تیک‌تاک ~۱۸۶$؛ آژانس‌ها ۷۵–۲۵۰$ به سازنده می‌دهند و مارک‌آپ می‌گیرند",
+      "sources": [
+        "https://agencyugc.com/blog/ugc-creator-rates-2026",
+        "https://getplugpro.com/guides/ugc-rates-for-amazon-creators",
+        "https://ugcbuilder.com/blog/ugc-rates"
+      ],
+      "scores": {
+        "capital_fit": 4,
+        "automation": 3,
+        "speed": 4,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "می‌تواند به‌عنوان شبکهٔ سازندگان همان آژانس Creator Connections فروخته شود (هم‌افزایی).",
+      "overall": 3.25
+    },
+    {
+      "id": "kdp_publishing",
+      "name_fa": "انتشار کتاب با KDP",
+      "group": "amazon_content",
+      "how": "کتاب الکترونیک/چاپی با رویالتی ۶۰٪ (بازهٔ ۲.۹۹–۹.۹۹$) یا ۳۵٪؛ افشای AI الزامی؛ سقف ۳ عنوان جدید در روز",
+      "first_income_months": [
+        1,
+        3
+      ],
+      "target_months": null,
+      "automation_level": "high",
+      "bottleneck": "کشف در بازار اشباع؛ برای ۳۵k$/ماه با ۳–۵$ رویالتی هر کتاب به ~۸٬۰۰۰ فروش در ماه نیاز است",
+      "evidence": "رویالتی ebook 60% در بازهٔ ۲.۹۹–۹.۹۹$؛ افشای محتوای AI-generated الزامی؛ سقف ۳ عنوان در روز؛ بازار اشباع با ریسک حذف محتوای کم‌کیفیت",
+      "sources": [
+        "docs/02-research-zero-capital-models.md",
+        "https://kdp.amazon.com/en_US/help/topic/G200672390"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 5,
+        "speed": 2,
+        "probability": 1
+      },
+      "verdict": "reject",
+      "note": "برای هدف ۸k$/هفته به‌تنهایی واقع‌بینانه نیست؛ می‌تواند محصول جانبی نیچ باشد.",
+      "overall": 3.25
+    },
+    {
+      "id": "site_flipping",
+      "name_fa": "ساخت و فروش سایت محتوایی (Exit)",
+      "group": "brokerage",
+      "how": "ساخت سایت تا ≥۲٬۰۰۰$ سود خالص ماهانه و فروش آن در بازارهایی مثل Empire Flippers با ضریب ~۲۴ برابر سود ماهانه",
+      "first_income_months": [
+        12,
+        18
+      ],
+      "target_months": [
+        30,
+        48
+      ],
+      "automation_level": "high",
+      "bottleneck": "زمان ساخت سود + اعتماد خریدار؛ درآمد یک‌جا و غیرتکرارشونده؛ برای ۳۵k$/ماه به ~۹ فروش ۴۸ هزار دلاری در سال نیاز است",
+      "evidence": "Empire Flippers میانگین ۲۳.۹۳× سود ماهانه (۲۰۲۵، از ۲۶.۶× در ۲۰۲۴)؛ حداقل پذیرش ~۲٬۰۰۰$/ماه سود و ۱۲ ماه سابقه؛ کمیسیون EF: ۱۵٪ تا ۷۰۰ هزار دلار؛ Flippa: ۲۹$ لیست + ~۱۰٪ موفقیت",
+      "sources": [
+        "https://empireflippers.com/commission-calculator/",
+        "https://theexitreport.com/guides/flippa-vs-empire-flippers",
+        "https://capitalistlabs.com/2026/12/16/buy-an-online-business-or-start-one"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 2,
+        "probability": 2
+      },
+      "verdict": "exit",
+      "note": "پایان مسیر دارایی محتوایی؛ نه موتور اصلی.",
+      "overall": 3.25
+    },
+    {
+      "id": "b2b_appointment_setting",
+      "name_fa": "قرار ملاقات‌سازی B2B (پورسانت به‌ازای هر قرار)",
+      "group": "non_amazon",
+      "how": "یافتن مشتری بالقوه برای آژانس‌ها/شرکت‌های B2B و رزرو جلسه؛ ۵۰–۳۰۰$ هر قرار SMB و ۳۰۰–۱٬۰۰۰+$ هر قرار کیفی/سازمانی",
+      "first_income_months": [
+        1,
+        3
+      ],
+      "target_months": [
+        18,
+        30
+      ],
+      "automation_level": "medium",
+      "bottleneck": "تحویل و کیفیت قرارها + deliverability ایمیل؛ برای ۳۵k$/ماه به ۶۰–۳۵۰ قرار در ماه نیاز است (تیم)",
+      "evidence": "CPL در B2B: ۲۰–۵۰۰$؛ pay-per-appointment: ۵۰–۳۰۰$ SMB و ۶۰۰–۱٬۵۰۰$ سازمانی؛ هزینهٔ لید B2B ۶۷–۶۸۲$؛ ریتینر آژانس‌ها ۲٬۰۰۰–۲۵٬۰۰۰$/ماه",
+      "sources": [
+        "https://growthflare.io/blog/b2b-lead-generation-pricing/",
+        "https://red27creative.com/the-complete-guide-to-b2b-lead-generation-services-pricing-and-models",
+        "https://revexa.io/en/blog/what-does-lead-generation-cost"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "مهارت فروش و deliverability لازم دارد؛ هم‌افزا با آژانس Creator Connections نیست.",
+      "overall": 3.25
+    },
+    {
+      "id": "local_lead_gen_rank_rent",
+      "name_fa": "تولید لید محلی (Rank & Rent)",
+      "group": "non_amazon",
+      "how": "ساخت سایت محلی برای خدمات پرسود (سقف‌کاری، لوله‌کشی، HVAC، حقوقی) و اجاره به پیمانکار: ۵۰۰–۳٬۰۰۰$/ماه یا ۲۵–۱۲۰$ هر لید",
+      "first_income_months": [
+        4,
+        8
+      ],
+      "target_months": [
+        24,
+        36
+      ],
+      "automation_level": "medium",
+      "bottleneck": "سئوی محلی + فروش به پیمانکار؛ برای ۳۵k$/ماه به ~۱۵–۴۰ سایت اجاره‌ای نیاز است",
+      "evidence": "اجارهٔ ماهانهٔ معمول ۵۰۰–۳٬۰۰۰$؛ هزینهٔ لید خانگی ~۳۰–۹۰$ (سقف‌کاری ~۲۲۸$)؛ مدل به‌ازای لید ۲۵–۱۲۰$؛ راه‌اندازی ۱٬۵۰۰–۵٬۰۰۰$ (یا DIY صفر)",
+      "sources": [
+        "https://locuspilot.com/blog/local-lead-generation-business-model",
+        "https://hustlebrowser.com/hustle/local-lead-gen",
+        "https://blendlocalsearchmarketing.com/blog/rank-and-rent-websites"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 2,
+        "probability": 2
+      },
+      "verdict": "backup",
+      "note": "خارج از نیچ آمازون/اسپرسو؛ فقط برای مقایسه آمد.",
+      "overall": 3.0
+    },
+    {
+      "id": "newsletter_sponsorship",
+      "name_fa": "خبرنامهٔ نیچ + اسپانسرشیپ و افیلیت",
+      "group": "non_amazon",
+      "how": "ساخت خبرنامهٔ نیچ و فروش جایگاه اسپانسر (CPM) + لینک افیلیت",
+      "first_income_months": [
+        6,
+        12
+      ],
+      "target_months": [
+        24,
+        36
+      ],
+      "automation_level": "high",
+      "bottleneck": "رشد لیست: CPM مصرفی ۱۵–۳۵$ و B2B/فایننس ۴۰–۱۲۰$؛ با ۱۰ هزار سابسکرایبر ~۲۵۰–۵۰۰$ در هر ارسال؛ برای ۳۵k$/ماه به ~۱۰۰ هزار+ سابسکرایبر نیاز است",
+      "evidence": "CPM: ۱۵–۳۵$ لایف‌استایل، ۴۰–۱۲۰$ B2B/فایننس؛ ۲.۵–۵٪ تعداد سابسکرایبرها به‌ازای هر اسپانسر؛ ۵ هزار سابسکرایبر ~۱۲۵–۲۵۰$، ۱۰ هزار ~۲۵۰–۵۰۰$ در هر شماره؛ میانه ۴۰۰$/شماره در نیچ مارکتینگ",
+      "sources": [
+        "https://sponsorships.ai/blog/newsletter-sponsorship-rates",
+        "https://artha.link/blog/newsletter-sponsorship-rates",
+        "https://trypartners.app/blog/newsletter-sponsorship-rates",
+        "https://bookasponsor.com/marketing-newsletter-sponsorship-rates"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 4,
+        "speed": 2,
+        "probability": 1
+      },
+      "verdict": "backup",
+      "note": "به‌عنوان لایهٔ درآمدی روی دارایی محتوایی (خبرنامهٔ اسپرسو) عالی است؛ به‌تنهایی کند.",
+      "overall": 3.0
+    },
+    {
+      "id": "merch_on_demand",
+      "name_fa": "Merch on Demand / چاپ طرح",
+      "group": "amazon_content",
+      "how": "آپلود طرح روی تی‌شرت/هودی؛ رویالتی ~۲–۴$ هر فروش؛ دعوتی (Invite-only)",
+      "first_income_months": [
+        1,
+        3
+      ],
+      "target_months": null,
+      "automation_level": "medium",
+      "bottleneck": "دعوت‌نامه + طراحی + حجم: برای ۳۵k$/ماه به ~۱۰ هزار فروش در ماه نیاز است",
+      "evidence": "رویالتی ~۲–۴$ برای تی‌شرت؛ بدون هزینهٔ اولیه؛ دعوتی؛ طرح باید اصیل باشد",
+      "sources": [
+        "docs/02-research-zero-capital-models.md",
+        "https://merch.amazon.com/landing"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 3,
+        "speed": 1,
+        "probability": 1
+      },
+      "verdict": "reject",
+      "note": "مقیاس‌پذیری برای هدف بزرگ کافی نیست.",
+      "overall": 2.5
+    },
+    {
+      "id": "influencer_onsite_videos",
+      "name_fa": "ویدیوی روی صفحهٔ محصول آمازون (Influencer Program)",
+      "group": "amazon_associates",
+      "how": "ویدیو روی صفحهٔ محصول؛ کمیسیون Onsite (جدول جدا و پایین‌تر)",
+      "first_income_months": [
+        1,
+        3
+      ],
+      "target_months": null,
+      "automation_level": "low",
+      "bottleneck": "نرخ‌های Onsite بسیار کمتر (آشپزخانه ۱.۲۵٪ در برابر ۴.۵٪ لینک) و تغییرات ۲۰۲۶",
+      "evidence": "سقوط ~۹۰٪ درآمد سازندگان: «۲۰–۳۰ هزار دلار در ماه → ۱٬۹۰۰ دلار»؛ «۶۰۰ ویدیو → سنت به‌جای دلار»؛ نرخ آشپزخانه در جدول رسمی: Onsite 1.25% / Creator Ads 2.25% در برابر 4.5% لینک",
+      "sources": [
+        "research/data/reddit-evidence.jsonl#rd-08",
+        "research/data/reddit-evidence.jsonl#rd-09",
+        "agent/data/commission_rates_us.json"
+      ],
+      "scores": {
+        "capital_fit": 5,
+        "automation": 2,
+        "speed": 1,
+        "probability": 1
+      },
+      "verdict": "reject",
+      "note": "فقط مکمل؛ به‌عنوان موتور اصلی رد شد.",
+      "overall": 2.25
+    },
+    {
+      "id": "fba_wholesale_dropship",
+      "name_fa": "FBA / عمده‌فروشی / دراپ‌شیپینگ",
+      "group": "amazon_selling",
+      "how": "خرید موجودی و فروش روی آمازون یا واسطه‌گری کالا",
+      "first_income_months": [
+        1,
+        3
+      ],
+      "target_months": [
+        12,
+        24
+      ],
+      "automation_level": "low",
+      "bottleneck": "سرمایهٔ اولیه ۵۰۰ تا ۵٬۰۰۰+ دلار؛ ریسک موجودی؛ قوانین دراپ‌شیپینگ آمازون",
+      "evidence": "نیازمند سرمایه و تأمین‌کننده؛ دراپ‌شیپینگ از آمازون به مشتری ممنوع؛ برای «بدون سرمایه» منتفی",
+      "sources": [
+        "docs/02-research-zero-capital-models.md"
+      ],
+      "scores": {
+        "capital_fit": 1,
+        "automation": 2,
+        "speed": 3,
+        "probability": 2
+      },
+      "verdict": "reject",
+      "note": "خارج از قید «بدون سرمایه».",
+      "overall": 2.0
+    }
+  ]
+}

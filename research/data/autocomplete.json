@@ -1,5 +1,5 @@
 {
-  "retrieved_utc": "2026-12-29T13:00:45+00:00",
+  "retrieved_utc": "2026-12-29T13:14:05+00:00",
   "method": "Google Suggest + YouTube Suggest autocomplete (free, no API key). Suggestion count and commercial share are DEMAND PROXIES, not search volumes.",
   "offline": false,
   "seeds": {
@@ -1153,19 +1153,19 @@
           ]
         },
         {
-          "keyword": "smokers paradise",
-          "intent": "other",
-          "score": 0.51,
-          "sources": [
-            "google"
-          ]
-        },
-        {
           "keyword": "smokers lung",
           "intent": "other",
           "score": 0.51,
           "sources": [
             "youtube"
+          ]
+        },
+        {
+          "keyword": "smokers outlet",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
           ]
         },
         {
@@ -1177,19 +1177,19 @@
           ]
         },
         {
-          "keyword": "smokers outlet",
-          "intent": "other",
-          "score": 0.48,
-          "sources": [
-            "google"
-          ]
-        },
-        {
           "keyword": "smokers cough",
           "intent": "other",
           "score": 0.48,
           "sources": [
             "youtube"
+          ]
+        },
+        {
+          "keyword": "smokers haven",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
           ]
         }
       ]
@@ -1361,6 +1361,14 @@
           ]
         },
         {
+          "keyword": "golf simulator for sale",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
           "keyword": "golf simulator build",
           "intent": "other",
           "score": 0.72,
@@ -1410,14 +1418,6 @@
           ]
         },
         {
-          "keyword": "golf simulator enclosure",
-          "intent": "other",
-          "score": 0.63,
-          "sources": [
-            "google"
-          ]
-        },
-        {
           "keyword": "golf simulator shed",
           "intent": "other",
           "score": 0.63,
@@ -1427,9 +1427,9 @@
           ]
         },
         {
-          "keyword": "golf simulator screen",
+          "keyword": "golf simulator enclosure",
           "intent": "other",
-          "score": 0.6,
+          "score": 0.615,
           "sources": [
             "google"
           ]
@@ -1451,7 +1451,7 @@
           ]
         },
         {
-          "keyword": "golf simulator cost",
+          "keyword": "golf simulator screen",
           "intent": "other",
           "score": 0.585,
           "sources": [
@@ -1730,7 +1730,7 @@
     },
     "electric bike": {
       "niche_id": "ebikes",
-      "count": 15,
+      "count": 16,
       "notes": [],
       "items": [
         {
@@ -1752,7 +1752,7 @@
         {
           "keyword": "electric bike for 10 year old",
           "intent": "other",
-          "score": 1.125,
+          "score": 1.11,
           "sources": [
             "google"
           ]
@@ -1776,18 +1776,25 @@
           ]
         },
         {
+          "keyword": "electric bikes for sale",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
           "keyword": "electric bike conversion kit",
           "intent": "other",
           "score": 0.78,
           "sources": [
-            "google",
             "youtube"
           ]
         },
         {
           "keyword": "electric bikes at walmart",
           "intent": "other",
-          "score": 0.75,
+          "score": 0.735,
           "sources": [
             "google"
           ]
@@ -1825,19 +1832,19 @@
           ]
         },
         {
-          "keyword": "electric bike shop near me",
-          "intent": "other",
-          "score": 0.64,
-          "sources": [
-            "google"
-          ]
-        },
-        {
           "keyword": "electric bike report",
           "intent": "other",
           "score": 0.63,
           "sources": [
             "youtube"
+          ]
+        },
+        {
+          "keyword": "electric bike shop near me",
+          "intent": "other",
+          "score": 0.625,
+          "sources": [
+            "google"
           ]
         },
         {
@@ -1851,7 +1858,7 @@
         {
           "keyword": "electric bikes near me",
           "intent": "other",
-          "score": 0.565,
+          "score": 0.55,
           "sources": [
             "google"
           ]
@@ -1915,7 +1922,7 @@
         {
           "keyword": "e bike crash",
           "intent": "other",
-          "score": 0.615,
+          "score": 0.63,
           "sources": [
             "youtube"
           ]
@@ -1979,7 +1986,7 @@
         {
           "keyword": "ebike camping",
           "intent": "other",
-          "score": 0.51,
+          "score": 0.495,
           "sources": [
             "youtube"
           ]
@@ -3217,7 +3224,7 @@
       ]
     },
     "office chair": {
-      "niche_id": "standing_desks",
+      "niche_id": "office_chairs",
       "count": 18,
       "notes": [],
       "items": [
@@ -4582,7 +4589,15 @@
         {
           "keyword": "stroller with car seat",
           "intent": "other",
-          "score": 0.87,
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stroller car seat combo",
+          "intent": "other",
+          "score": 0.81,
           "sources": [
             "google"
           ]
@@ -4598,7 +4613,7 @@
         {
           "keyword": "stroller rental disney world",
           "intent": "other",
-          "score": 0.78,
+          "score": 0.765,
           "sources": [
             "google"
           ]
@@ -4622,7 +4637,7 @@
         {
           "keyword": "stroller rain cover",
           "intent": "other",
-          "score": 0.645,
+          "score": 0.63,
           "sources": [
             "google"
           ]
@@ -4645,14 +4660,6 @@
           ]
         },
         {
-          "keyword": "stroller caddy",
-          "intent": "other",
-          "score": 0.57,
-          "sources": [
-            "google"
-          ]
-        },
-        {
           "keyword": "stroller mom",
           "intent": "other",
           "score": 0.57,
@@ -4661,9 +4668,17 @@
           ]
         },
         {
+          "keyword": "stroller caddy",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
           "keyword": "stroller bag",
           "intent": "other",
-          "score": 0.51,
+          "score": 0.495,
           "sources": [
             "google",
             "youtube"
@@ -4672,7 +4687,7 @@
         {
           "keyword": "stroller fan",
           "intent": "other",
-          "score": 0.495,
+          "score": 0.48,
           "sources": [
             "google"
           ]
@@ -4680,15 +4695,7 @@
         {
           "keyword": "strollers near me",
           "intent": "other",
-          "score": 0.475,
-          "sources": [
-            "google"
-          ]
-        },
-        {
-          "keyword": "stroller footmuff",
-          "intent": "other",
-          "score": 0.465,
+          "score": 0.46,
           "sources": [
             "google"
           ]
@@ -4697,19 +4704,19 @@
     },
     "car seat": {
       "niche_id": "strollers",
-      "count": 16,
+      "count": 15,
       "notes": [],
       "items": [
         {
-          "keyword": "car seat for 4 year old",
+          "keyword": "car seat for 1 year old",
           "intent": "other",
-          "score": 1.11,
+          "score": 1.155,
           "sources": [
             "google"
           ]
         },
         {
-          "keyword": "car seat for 2 year old",
+          "keyword": "car seat for 4 year old",
           "intent": "other",
           "score": 1.095,
           "sources": [
@@ -4727,15 +4734,7 @@
         {
           "keyword": "car seats for toddlers",
           "intent": "other",
-          "score": 0.93,
-          "sources": [
-            "google"
-          ]
-        },
-        {
-          "keyword": "car seat and stroller combo",
-          "intent": "other",
-          "score": 0.885,
+          "score": 0.9,
           "sources": [
             "google"
           ]
@@ -4745,6 +4744,15 @@
           "intent": "other",
           "score": 0.87,
           "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat stroller combo",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
             "youtube"
           ]
         },
@@ -4767,7 +4775,7 @@
         {
           "keyword": "car seat covers baby",
           "intent": "other",
-          "score": 0.75,
+          "score": 0.735,
           "sources": [
             "google"
           ]
@@ -4782,28 +4790,12 @@
           ]
         },
         {
-          "keyword": "car seat stroller combo",
-          "intent": "other",
-          "score": 0.72,
-          "sources": [
-            "youtube"
-          ]
-        },
-        {
           "keyword": "car seat covers",
           "intent": "other",
           "score": 0.705,
           "sources": [
             "google",
             "youtube"
-          ]
-        },
-        {
-          "keyword": "car seat stroller",
-          "intent": "other",
-          "score": 0.69,
-          "sources": [
-            "google"
           ]
         },
         {
@@ -4815,9 +4807,9 @@
           ]
         },
         {
-          "keyword": "car seat cleaner",
+          "keyword": "car seat stroller",
           "intent": "other",
-          "score": 0.615,
+          "score": 0.675,
           "sources": [
             "google"
           ]
@@ -4828,6 +4820,5702 @@
           "score": 0.615,
           "sources": [
             "youtube"
+          ]
+        },
+        {
+          "keyword": "car seat cleaner",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "pickleball paddle": {
+      "niche_id": "pickleball",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pickleball paddle for beginners",
+          "intent": "commercial",
+          "score": 1.435,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles for beginners",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle reviews",
+          "intent": "commercial",
+          "score": 1.27,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles on sale",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle tier list",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle awards",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle cover",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle grip",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles 2026",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle grips",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles amazon",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle weight",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles near me",
+          "intent": "other",
+          "score": 0.625,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle brands",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle weights",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle overgrip",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddle shape",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "pickleball": {
+      "niche_id": "pickleball",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pickleball paddle reviews",
+          "intent": "commercial",
+          "score": 1.21,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball tournament 2026",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball courts near me",
+          "intent": "other",
+          "score": 0.595,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball berlin",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball 2026",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball munich",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball tv",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball game",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball paddles",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball studio",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball rules",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball singles",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball kingdom",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball tournaments",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball tournament",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball court",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pickleball lessons",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pickleball near me",
+          "intent": "other",
+          "score": 0.445,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "sim racing wheel": {
+      "niche_id": "sim_racing",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "sim racing wheel review",
+          "intent": "commercial",
+          "score": 1.345,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel and pedals for ps5",
+          "intent": "other",
+          "score": 1.245,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel and pedals and shifter",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheels for ps5",
+          "intent": "other",
+          "score": 1.05,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel and pedals pc",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel for xbox",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel and pedals",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel tier list",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel stand",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel base",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel ps5",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel injury",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel position",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel mod",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel brands",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sim racing wheel setup",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sim racing wheelbase",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "racing simulator": {
+      "niche_id": "sim_racing",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "racing simulator for ps5",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "racing simulator for xbox",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "racing simulator with motion",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator for sale",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "racing simulator setup budget",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator setup ps5",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator setup",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator cockpit",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator setup xbox",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator berlin",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "racing simulator gameplay",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator munich",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "racing simulator games",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator build",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "racing simulator near me",
+          "intent": "other",
+          "score": 0.61,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "drone": {
+      "niche_id": "drones",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "drone with camera",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drones for sale",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drone for kids",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drones in cuba",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone strike cuba",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drone deer recovery",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drones twin towers",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone pilot jobs",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drone show",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone racing",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone warfare",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone fishing",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone delivery",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drone footage",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "drone mobile",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "drone flute",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "camera drone": {
+      "niche_id": "drones",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "camera drones for beginners",
+          "intent": "commercial",
+          "score": 1.51,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone vs fpv drone",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone review",
+          "intent": "commercial",
+          "score": 1.225,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone for kids",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera drone that follows you",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drones for sale",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera drone with goggles",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera drone skibidi toilet",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone amazon",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera drone video",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone build",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone price",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera drone footage",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone subnautica",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera drone near me",
+          "intent": "other",
+          "score": 0.52,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "mirrorless camera": {
+      "niche_id": "cameras_lenses",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "mirrorless camera vs dslr which is better",
+          "intent": "commercial",
+          "score": 1.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera for beginners",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera vs dslr",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera review",
+          "intent": "commercial",
+          "score": 1.21,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera for streaming",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera black friday deals",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera 2026",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera canon",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera sony",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera budget",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera nikon",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera basics",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera explained",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera deals",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera photography",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "mirrorless camera meaning",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "camera lens": {
+      "niche_id": "cameras_lenses",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "camera lenses for beginners",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens for iphone",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens tapping asmr",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens coffee mug",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera lens protector",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens rental near me",
+          "intent": "other",
+          "score": 0.7,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera lens rental",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera lens filters",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens cleaner",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera lens cleaning",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lenses lens",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "camera lens asmr",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lens repair",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "camera lenses",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "telescope": {
+      "niche_id": "telescopes",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "telescopes for beginners",
+          "intent": "commercial",
+          "score": 1.345,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope for beginners",
+          "intent": "commercial",
+          "score": 1.33,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope for kids",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope for adults",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope cage the elephant",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope for sale",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope with camera",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope playboi carti",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope fish",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope travis scott",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope slowed",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope goldfish",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope song",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescope twxn",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "telescopic ladder",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "telescope near me",
+          "intent": "other",
+          "score": 0.415,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "astrophotography": {
+      "niche_id": "telescopes",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "astrophotography for beginners",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography with iphone",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography with dslr",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography stacking software",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography on film",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography camera",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography telescope",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography telescopes",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography settings",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography iphone",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography lens",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography setup",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography software",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography tool",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "astrophotography tutorial",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "astrophotography tips",
+          "intent": "informational",
+          "score": 0.2,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "laser engraver": {
+      "niche_id": "laser_engravers",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "laser engraver for beginners",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver review",
+          "intent": "commercial",
+          "score": 1.165,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver for metal",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver for wood",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver for guns",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver for tumblers",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "laser engraver and cutter",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "laser engraver machine",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraving berlin",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "laser engraver projects",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraver software",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "laser engraver business",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "laser engraving near me",
+          "intent": "other",
+          "score": 0.55,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "laser engraver ideas",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "xtool": {
+      "niche_id": "laser_engravers",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "xtool o1 omni printer",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool c1 color cutter",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool laser engraver",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "xtool omni printer",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "xtool m2 projects",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool m2",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool f2 ultra",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool c1",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool x1",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool f2",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool s1",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "xtool m1",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "xtool p3",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "xtool studio",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "sewing machine": {
+      "niche_id": "sewing_embroidery",
+      "count": 15,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "sewing machine for beginners",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine reviews",
+          "intent": "commercial",
+          "score": 1.135,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine bobbin thread not picking up",
+          "intent": "other",
+          "score": 1.08,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine cover tutorial",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine repair near me",
+          "intent": "other",
+          "score": 0.745,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sewing machine wow forever",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sewing machine table",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine cover",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine basics",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine parts",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sewing machine tutorial",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine oil",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sewing machine repair",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "sewing machine sale",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "sewing machines near me",
+          "intent": "other",
+          "score": 0.58,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "embroidery machine": {
+      "niche_id": "sewing_embroidery",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "embroidery machine for small business",
+          "intent": "commercial",
+          "score": 1.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine for beginners",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine reviews",
+          "intent": "commercial",
+          "score": 1.15,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine for sale",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine for hats",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machines for sale near me",
+          "intent": "other",
+          "score": 0.895,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine applique tutorial",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine designs",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine business",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine germany",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine patches",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine brother",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine projects",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine tutorial",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "embroidery machine thread",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "embroidery machine near me",
+          "intent": "other",
+          "score": 0.58,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "zero turn mower": {
+      "niche_id": "zero_turn_mowers",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "zero turn mower reviews",
+          "intent": "commercial",
+          "score": 1.36,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower with steering wheel",
+          "intent": "other",
+          "score": 1.17,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mowers for sale near me",
+          "intent": "other",
+          "score": 1.12,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mowers for sale",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mower with bagger",
+          "intent": "other",
+          "score": 1.02,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mower on hills",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower won't start",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower snow plow",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower lift jack",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower fail",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower lift",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mower jack",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "zero turn mowers",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mower cover",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mowers near me",
+          "intent": "other",
+          "score": 0.685,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "zero turn mower tips",
+          "intent": "informational",
+          "score": 0.26,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "riding mower": {
+      "niche_id": "zero_turn_mowers",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "riding mower vs zero turn",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mowers for sale near me",
+          "intent": "other",
+          "score": 1.0,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mowers for sale",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower won't turn over",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower with bagger",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower blades won't engage",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mowers at home depot",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower won't start",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower lift jack",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower repair near me",
+          "intent": "other",
+          "score": 0.7,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower battery",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower lift",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower repair",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower cover",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower maintenance",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "riding mower tires",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "riding mower surging",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "pool robot": {
+      "niche_id": "pool_robots",
+      "count": 13,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pool robot cleaner review",
+          "intent": "commercial",
+          "score": 1.33,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot reviews",
+          "intent": "commercial",
+          "score": 1.225,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robots for inground pools",
+          "intent": "other",
+          "score": 1.035,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot cleaner rick and morty",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot rick and morty",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot vacuum cleaner",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robots on sale",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool robot cleaner",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot black friday",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool robot vacuum",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot skimmer",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool robot repair near me",
+          "intent": "other",
+          "score": 0.655,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool robot dolphin",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "pool cleaner": {
+      "niche_id": "pool_robots",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "pool cleaner review",
+          "intent": "commercial",
+          "score": 1.195,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner robot rick and morty",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner rick and morty",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner day in life",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner not moving",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner on fence",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner robot",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner vacuum",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "pool cleaner chemicals",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner hose",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner liquid",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner jobs",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaners near me",
+          "intent": "other",
+          "score": 0.61,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner net",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner machine",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "pool cleaner job",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "hot tub": {
+      "niche_id": "hot_tubs",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "hot tub time machine home sweet home",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tubs for sale",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tubs for sale near me",
+          "intent": "other",
+          "score": 0.925,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tub time machine 2",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub time machine",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub time machine ending",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub time machine cast",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tub time machine trailer",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub of love",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub sounds",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub berlin",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tub covers",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tubs tyla",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tub folliculitis",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tub stream",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "hot tubs",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "hot tub near me",
+          "intent": "other",
+          "score": 0.52,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "inflatable hot tub": {
+      "niche_id": "hot_tubs",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "inflatable hot tub maintenance for beginners",
+          "intent": "commercial",
+          "score": 1.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub reviews",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tubs for sale",
+          "intent": "other",
+          "score": 1.08,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub with seats",
+          "intent": "other",
+          "score": 1.065,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub black friday deals",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub in winter",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub in shed",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub in garage",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub costco",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub setup",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub nearby",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub chemicals",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub cover",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub walmart",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub near me",
+          "intent": "other",
+          "score": 0.7,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inflatable hot tub surround ideas",
+          "intent": "informational",
+          "score": 0.29,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "ev charger": {
+      "niche_id": "ev_chargers",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "ev charger for home",
+          "intent": "commercial",
+          "score": 1.45,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger review",
+          "intent": "commercial",
+          "score": 1.225,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger cable retractor",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger at home",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger installation cost",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger outlet installation",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger installation",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger installers near me",
+          "intent": "other",
+          "score": 0.7,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger sound",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger map",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger dodge",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev chargers near me",
+          "intent": "other",
+          "score": 0.64,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger outlet",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev charger business",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ev charger types",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ev chargers explained",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "level 2 ev charger": {
+      "niche_id": "ev_chargers",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "level 2 ev charger for home",
+          "intent": "commercial",
+          "score": 1.765,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "best level 2 ev charger",
+          "intent": "commercial",
+          "score": 1.64,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger reviews",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger home installation cost",
+          "intent": "other",
+          "score": 1.155,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger j1772 48a - hardwired 240v wall charging station",
+          "intent": "other",
+          "score": 1.14,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger j1772 40a nema 14-50 - 240v wall charging station",
+          "intent": "other",
+          "score": 1.125,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger 48 amp/11.5kw/240v ul 2594 etl & energy star",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger installation hardwired",
+          "intent": "other",
+          "score": 1.035,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger installation cost",
+          "intent": "other",
+          "score": 1.02,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger installation",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger amps",
+          "intent": "other",
+          "score": 0.885,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger hardwired",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger tesla",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger near me",
+          "intent": "other",
+          "score": 0.85,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger cost",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "level 2 ev charger outlet",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "wine fridge": {
+      "niche_id": "wine_fridges",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "wine fridge review",
+          "intent": "commercial",
+          "score": 1.24,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge temp for red wine",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge for sale",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge not turning on",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge not cooling",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge dual zone",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge undercounter",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge leaking water",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge cheese cave",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge black friday",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge cabinet",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge cabinet diy",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge temperature",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge small",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge humidor",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine fridge costco",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine fridge repair",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "wine cooler": {
+      "niche_id": "wine_fridges",
+      "count": 19,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "wine cooler review",
+          "intent": "commercial",
+          "score": 1.135,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine cooler not cooling",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine cooler shark tank",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine coolers drinks",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler fridge",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler norbit",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine coolers 90s",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler humidor",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine coolers brands",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler repair",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine cooler stick",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler commercial",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine coolers alcohol",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler drink",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine coolers",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler bag",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine cooler installation",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "wine cooler temperature",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "wine coolers near me",
+          "intent": "other",
+          "score": 0.535,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "generator": {
+      "niche_id": "generators",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "generator for home",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generator for house",
+          "intent": "other",
+          "score": 0.84,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generators for sale",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generator rex theme song",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator rex ben 10",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator transfer switch",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator rex",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator interlock kit",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generator shed",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator berlin",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generator munich",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "generator cover",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator sound",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator slowed",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator repair",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "generator near me",
+          "intent": "other",
+          "score": 0.43,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "inverter generator": {
+      "niche_id": "generators",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "inverter generator vs regular generator",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator vs generator sound",
+          "intent": "commercial",
+          "score": 1.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator for home",
+          "intent": "commercial",
+          "score": 1.42,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator vs power station",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator vs generator",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator review",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generators for sale",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator for house",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator for rv",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator harbor freight",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator dual fuel",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator tri fuel",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator won't start",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator edog10",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "inverter generator germany",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "inverter generator near me",
+          "intent": "other",
+          "score": 0.55,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "automatic watch": {
+      "niche_id": "watches",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "automatic watches under 500",
+          "intent": "commercial",
+          "score": 1.495,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watches under 1000",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch vs quartz",
+          "intent": "commercial",
+          "score": 1.285,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watches for men",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "automatic watches for women",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "automatic watches under 200",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch winder box",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "automatic watch movement explained",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch winder",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch movement",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch explained",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch repair",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "automatic watch case",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "automatic watch meaning",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "seiko": {
+      "niche_id": "watches",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "seiko presage cocktail time",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko 5 sports",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "seiko watches",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "seiko alpinist",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko 5 gmt",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "seiko field watch",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko presage",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko mod",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko 5",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko watch",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko gmt",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "seiko speedtimer",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko turtle",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "seiko prospex",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "luggage": {
+      "niche_id": "luggage",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "luggage review",
+          "intent": "commercial",
+          "score": 1.135,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage wheel replacement",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage sets",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage tracker test",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage tags",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage tag",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage sale",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage store near me",
+          "intent": "other",
+          "score": 0.55,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage scale",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage straps",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage rack",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage organization",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage works",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage bag",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage scooter",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "luggage berlin",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "luggage munich",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "carry on luggage": {
+      "niche_id": "luggage",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "carry on luggage with laptop compartment",
+          "intent": "commercial",
+          "score": 1.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage review 2026",
+          "intent": "commercial",
+          "score": 1.45,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage review",
+          "intent": "commercial",
+          "score": 1.375,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage comparison",
+          "intent": "commercial",
+          "score": 1.27,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage size american airlines",
+          "intent": "other",
+          "score": 1.005,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage size united airlines",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage size southwest",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage weight limit",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage size",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage size delta",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage dimensions",
+          "intent": "other",
+          "score": 0.81,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage packing",
+          "intent": "other",
+          "score": 0.765,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage sale",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage 2026",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage near me",
+          "intent": "other",
+          "score": 0.7,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "carry on luggage packing tips",
+          "intent": "informational",
+          "score": 0.29,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "carry on luggage ideas",
+          "intent": "informational",
+          "score": 0.26,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "snowboard": {
+      "niche_id": "snow_sports",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "snowboarding for beginners",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboarding",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboard boots",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboarding fails",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboard helmet",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboard pants",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboarding park",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboard jacket",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboarding vlog",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboarding gear",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboarding tricks",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboard goggles",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboard movie",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboarding near me",
+          "intent": "other",
+          "score": 0.475,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboarding berlin",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "snowboard kids",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "snowboarding tips",
+          "intent": "informational",
+          "score": 0.2,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "ski": {
+      "niche_id": "snow_sports",
+      "count": 20,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "skims",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skibidi toilet",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skindex",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skinwalkers",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skinwalker",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skit dynasty",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skiplagged",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skillet",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skims pajamas",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skilla baby",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skins",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skiing",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skinamarink",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skibidi",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skinceuticals",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skittlz",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skip bayless",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skippa",
+          "intent": "other",
+          "score": 0.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "skid steer",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "skinwalker ranch",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "fishing rod": {
+      "niche_id": "fishing_gear",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "fishing rods for beginners",
+          "intent": "commercial",
+          "score": 1.48,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod stasis chamber bedrock",
+          "intent": "other",
+          "score": 0.855,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod stasis chamber",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod ender pearl stasis",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rods and reels",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rod tip repair",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod holders",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rods wow forever",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rods terraria",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rod setup",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod storage",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rod holder",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod minecraft",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rod repair",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod building",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing rod enchantments",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rod sleeves",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing rods near me",
+          "intent": "other",
+          "score": 0.58,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "fishing reel": {
+      "niche_id": "fishing_gear",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "fishing reels on sale",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel sound effect",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reels at walmart",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel drag sound",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel repair near me",
+          "intent": "other",
+          "score": 0.73,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel setup",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel maintenance",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel types",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel oil",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reels explained",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel grease",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel repair",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel knot",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel parts",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reels",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel necklace",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "fishing reel brands",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "fishing reel sound",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "golf clubs": {
+      "niche_id": "golf_clubs",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "golf clubs explained for beginners",
+          "intent": "commercial",
+          "score": 1.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for beginners",
+          "intent": "commercial",
+          "score": 1.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs review",
+          "intent": "commercial",
+          "score": 1.195,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for tall players",
+          "intent": "other",
+          "score": 0.99,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for sale",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs for intermediate players",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for sale near me",
+          "intent": "other",
+          "score": 0.97,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs for seniors",
+          "intent": "other",
+          "score": 0.93,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for kids",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs for women",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs at the tribute",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs at goodwill",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs explained",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf clubs set",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs used",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs near me",
+          "intent": "other",
+          "score": 0.61,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf clubs costco",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "golf driver": {
+      "niche_id": "golf_clubs",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "golf driver for beginners",
+          "intent": "commercial",
+          "score": 1.405,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf drivers for sale",
+          "intent": "other",
+          "score": 0.975,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver swing slow motion",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver swing lesson",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver swing",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver covers",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver headcovers",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver shafts",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver grip",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf drivers used",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver setup",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver drills",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver heads",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver tool",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "golf driver swing tips",
+          "intent": "informational",
+          "score": 0.26,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "golf driver tips",
+          "intent": "informational",
+          "score": 0.23,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "security camera": {
+      "niche_id": "home_security",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "security camera system for home",
+          "intent": "commercial",
+          "score": 1.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security cameras for home",
+          "intent": "commercial",
+          "score": 1.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security camera for home",
+          "intent": "commercial",
+          "score": 1.495,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security camera review",
+          "intent": "commercial",
+          "score": 1.195,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security cameras that don't need wifi",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security cameras without subscription",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security cameras without wifi",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security camera without subscription",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security cameras at walmart",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security camera fails",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security camera system",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security camera footage",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security camera installation near me",
+          "intent": "other",
+          "score": 0.67,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security cameras wireless",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security camera installation",
+          "intent": "other",
+          "score": 0.63,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "security cameras",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "security camera videos",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    "video doorbell": {
+      "niche_id": "home_security",
+      "count": 14,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "video doorbell review",
+          "intent": "commercial",
+          "score": 1.225,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell comparison",
+          "intent": "commercial",
+          "score": 1.135,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell with monitor",
+          "intent": "other",
+          "score": 0.915,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell e340 (battery powered)",
+          "intent": "other",
+          "score": 0.87,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell without subscription",
+          "intent": "other",
+          "score": 0.825,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell 2nd generation",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "video doorbell e340",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell camera",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell wireless",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "video doorbell installation",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell 2",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "video doorbell v5",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "video doorbell transformer",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "video doorbell pro",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "ergonomic chair": {
+      "niche_id": "office_chairs",
+      "count": 16,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "ergonomic chair for home office",
+          "intent": "commercial",
+          "score": 1.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair vs gaming chair",
+          "intent": "commercial",
+          "score": 1.435,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair review",
+          "intent": "commercial",
+          "score": 1.255,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair for back pain",
+          "intent": "other",
+          "score": 1.095,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair for gaming",
+          "intent": "other",
+          "score": 0.96,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair with footrest",
+          "intent": "other",
+          "score": 0.945,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair under 200",
+          "intent": "other",
+          "score": 0.9,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair office",
+          "intent": "other",
+          "score": 0.69,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair assembly",
+          "intent": "other",
+          "score": 0.675,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair pro",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair gaming",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair germany",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair cushion",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair amazon",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair budget",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "ergonomic chair near me",
+          "intent": "other",
+          "score": 0.55,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "stand mixer": {
+      "niche_id": "mixers_blenders",
+      "count": 17,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "stand mixer review",
+          "intent": "commercial",
+          "score": 1.24,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer comparison",
+          "intent": "commercial",
+          "score": 1.195,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer paddle attachment",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer pizza dough",
+          "intent": "other",
+          "score": 0.795,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixers on sale",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer bread recipe",
+          "intent": "other",
+          "score": 0.78,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer black friday",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer ice cream",
+          "intent": "other",
+          "score": 0.75,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer mashed potatoes",
+          "intent": "other",
+          "score": 0.735,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer kitchenaid",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer recipes",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "google",
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer pasta dough",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer attachments",
+          "intent": "other",
+          "score": 0.645,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer walmart",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer brands",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "stand mixer uses",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "stand mixer near me",
+          "intent": "other",
+          "score": 0.505,
+          "sources": [
+            "google"
+          ]
+        }
+      ]
+    },
+    "blender": {
+      "niche_id": "mixers_blenders",
+      "count": 18,
+      "notes": [],
+      "items": [
+        {
+          "keyword": "blender tutorial for beginners",
+          "intent": "commercial",
+          "score": 1.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blenders in the grass",
+          "intent": "other",
+          "score": 0.72,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender character modeling tutorial",
+          "intent": "other",
+          "score": 0.705,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender animation tutorial",
+          "intent": "other",
+          "score": 0.66,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender character modeling",
+          "intent": "other",
+          "score": 0.615,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender tutorial",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender modeling tutorial",
+          "intent": "other",
+          "score": 0.6,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender download",
+          "intent": "other",
+          "score": 0.585,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender mcp",
+          "intent": "other",
+          "score": 0.57,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blenders sunglasses",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender animation",
+          "intent": "other",
+          "score": 0.555,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender 3d",
+          "intent": "other",
+          "score": 0.54,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender bottle",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender guru",
+          "intent": "other",
+          "score": 0.525,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blenders eyewear",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender wizardry",
+          "intent": "other",
+          "score": 0.51,
+          "sources": [
+            "youtube"
+          ]
+        },
+        {
+          "keyword": "blender software",
+          "intent": "other",
+          "score": 0.495,
+          "sources": [
+            "google"
+          ]
+        },
+        {
+          "keyword": "blender ai",
+          "intent": "other",
+          "score": 0.465,
+          "sources": [
+            "google"
           ]
         }
       ]

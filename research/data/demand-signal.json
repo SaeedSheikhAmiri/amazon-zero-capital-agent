@@ -1,5 +1,5 @@
 {
-  "retrieved_utc": "2026-12-29T13:00:45+00:00",
+  "retrieved_utc": "2026-12-29T13:14:05+00:00",
   "note": "suggestion_count = unique autocomplete suggestions (Google+YouTube) for the niche seeds; commercial_share = share of suggestions containing commercial-intent words; top_keywords = highest-scoring uncovered ideas. Proxy only — replace with real keyword-tool volumes before final decision.",
   "niches": {
     "espresso_machines": {
@@ -174,18 +174,18 @@
         "electric bike",
         "ebike"
       ],
-      "suggestion_count": 33,
+      "suggestion_count": 34,
       "commercial_count": 2,
-      "commercial_share": 0.061,
+      "commercial_share": 0.059,
       "top_keywords": [
         "electric bikes under $500",
         "electric bike reviews",
         "electric bike for 10 year old",
         "electric bike for adults",
         "electric bike for kids",
+        "electric bikes for sale",
         "ebikes for sale",
-        "ebike for kids",
-        "electric bike conversion kit"
+        "ebike for kids"
       ],
       "seed_notes": {
         "electric bike": [],
@@ -456,22 +456,526 @@
         "stroller",
         "car seat"
       ],
-      "suggestion_count": 32,
+      "suggestion_count": 31,
       "commercial_count": 2,
-      "commercial_share": 0.062,
+      "commercial_share": 0.065,
       "top_keywords": [
+        "car seat for 1 year old",
         "stroller review",
         "car seat for 4 year old",
-        "car seat for 2 year old",
         "stroller comparison",
         "car seat headrest sober to death",
         "car seats for toddlers",
-        "car seat and stroller combo",
+        "car seat headrest tiny desk",
         "stroller with car seat"
       ],
       "seed_notes": {
         "stroller": [],
         "car seat": []
+      }
+    },
+    "pickleball": {
+      "name_en": "Pickleball paddles & gear",
+      "seeds": [
+        "pickleball paddle",
+        "pickleball"
+      ],
+      "suggestion_count": 34,
+      "commercial_count": 3,
+      "commercial_share": 0.088,
+      "top_keywords": [
+        "pickleball paddle for beginners",
+        "pickleball paddles for beginners",
+        "pickleball paddle reviews",
+        "pickleball paddles on sale",
+        "pickleball paddle tier list",
+        "pickleball paddle awards",
+        "pickleball paddle cover",
+        "pickleball paddle grip"
+      ],
+      "seed_notes": {
+        "pickleball paddle": [],
+        "pickleball": []
+      }
+    },
+    "sim_racing": {
+      "name_en": "Sim racing wheels & cockpits",
+      "seeds": [
+        "sim racing wheel",
+        "racing simulator"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 1,
+      "commercial_share": 0.031,
+      "top_keywords": [
+        "sim racing wheel review",
+        "sim racing wheel and pedals for ps5",
+        "sim racing wheel and pedals and shifter",
+        "sim racing wheels for ps5",
+        "sim racing wheel and pedals pc",
+        "sim racing wheel for xbox",
+        "sim racing wheel and pedals",
+        "sim racing wheel tier list"
+      ],
+      "seed_notes": {
+        "sim racing wheel": [],
+        "racing simulator": []
+      }
+    },
+    "drones": {
+      "name_en": "Drones & aerial cameras",
+      "seeds": [
+        "drone",
+        "camera drone"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 3,
+      "commercial_share": 0.097,
+      "top_keywords": [
+        "camera drones for beginners",
+        "camera drone vs fpv drone",
+        "camera drone review",
+        "camera drone for kids",
+        "camera drone that follows you",
+        "camera drones for sale",
+        "camera drone with goggles",
+        "drone with camera"
+      ],
+      "seed_notes": {
+        "drone": [],
+        "camera drone": []
+      }
+    },
+    "cameras_lenses": {
+      "name_en": "Cameras & lenses",
+      "seeds": [
+        "mirrorless camera",
+        "camera lens"
+      ],
+      "suggestion_count": 30,
+      "commercial_count": 5,
+      "commercial_share": 0.167,
+      "top_keywords": [
+        "mirrorless camera vs dslr which is better",
+        "mirrorless camera for beginners",
+        "camera lenses for beginners",
+        "mirrorless camera vs dslr",
+        "mirrorless camera review",
+        "mirrorless camera for streaming",
+        "camera lens for iphone",
+        "mirrorless camera black friday deals"
+      ],
+      "seed_notes": {
+        "mirrorless camera": [],
+        "camera lens": []
+      }
+    },
+    "telescopes": {
+      "name_en": "Telescopes & astrophotography",
+      "seeds": [
+        "telescope",
+        "astrophotography"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 3,
+      "commercial_share": 0.094,
+      "top_keywords": [
+        "astrophotography for beginners",
+        "telescopes for beginners",
+        "telescope for beginners",
+        "telescope for kids",
+        "telescope for adults",
+        "astrophotography with iphone",
+        "telescope cage the elephant",
+        "telescope for sale"
+      ],
+      "seed_notes": {
+        "telescope": [],
+        "astrophotography": []
+      }
+    },
+    "laser_engravers": {
+      "name_en": "Laser engravers & maker machines",
+      "seeds": [
+        "laser engraver",
+        "xtool"
+      ],
+      "suggestion_count": 28,
+      "commercial_count": 2,
+      "commercial_share": 0.071,
+      "top_keywords": [
+        "laser engraver for beginners",
+        "laser engraver review",
+        "laser engraver for metal",
+        "laser engraver for wood",
+        "laser engraver for guns",
+        "laser engraver for tumblers",
+        "xtool o1 omni printer",
+        "laser engraver and cutter"
+      ],
+      "seed_notes": {
+        "laser engraver": [],
+        "xtool": []
+      }
+    },
+    "sewing_embroidery": {
+      "name_en": "Sewing & embroidery machines",
+      "seeds": [
+        "sewing machine",
+        "embroidery machine"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 5,
+      "commercial_share": 0.161,
+      "top_keywords": [
+        "embroidery machine for small business",
+        "sewing machine for beginners",
+        "embroidery machine for beginners",
+        "embroidery machine reviews",
+        "sewing machine reviews",
+        "sewing machine bobbin thread not picking up",
+        "embroidery machine for sale",
+        "embroidery machine for hats"
+      ],
+      "seed_notes": {
+        "sewing machine": [],
+        "embroidery machine": []
+      }
+    },
+    "zero_turn_mowers": {
+      "name_en": "Riding & zero-turn mowers",
+      "seeds": [
+        "zero turn mower",
+        "riding mower"
+      ],
+      "suggestion_count": 33,
+      "commercial_count": 2,
+      "commercial_share": 0.061,
+      "top_keywords": [
+        "riding mower vs zero turn",
+        "zero turn mower reviews",
+        "zero turn mower with steering wheel",
+        "zero turn mowers for sale near me",
+        "zero turn mowers for sale",
+        "zero turn mower with bagger",
+        "riding mowers for sale near me",
+        "riding mowers for sale"
+      ],
+      "seed_notes": {
+        "zero turn mower": [],
+        "riding mower": []
+      }
+    },
+    "pool_robots": {
+      "name_en": "Pool cleaners & robots",
+      "seeds": [
+        "pool robot",
+        "pool cleaner"
+      ],
+      "suggestion_count": 29,
+      "commercial_count": 3,
+      "commercial_share": 0.103,
+      "top_keywords": [
+        "pool robot cleaner review",
+        "pool robot reviews",
+        "pool cleaner review",
+        "pool robots for inground pools",
+        "pool cleaner robot rick and morty",
+        "pool robot cleaner rick and morty",
+        "pool cleaner rick and morty",
+        "pool robot rick and morty"
+      ],
+      "seed_notes": {
+        "pool robot": [],
+        "pool cleaner": []
+      }
+    },
+    "hot_tubs": {
+      "name_en": "Hot tubs & inflatable spas",
+      "seeds": [
+        "hot tub",
+        "inflatable hot tub"
+      ],
+      "suggestion_count": 33,
+      "commercial_count": 2,
+      "commercial_share": 0.061,
+      "top_keywords": [
+        "inflatable hot tub maintenance for beginners",
+        "inflatable hot tub reviews",
+        "hot tub time machine home sweet home",
+        "inflatable hot tubs for sale",
+        "inflatable hot tub with seats",
+        "inflatable hot tub black friday deals",
+        "hot tubs for sale",
+        "hot tubs for sale near me"
+      ],
+      "seed_notes": {
+        "hot tub": [],
+        "inflatable hot tub": []
+      }
+    },
+    "ev_chargers": {
+      "name_en": "EV chargers & home charging",
+      "seeds": [
+        "ev charger",
+        "level 2 ev charger"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 5,
+      "commercial_share": 0.156,
+      "top_keywords": [
+        "level 2 ev charger for home",
+        "best level 2 ev charger",
+        "level 2 ev charger reviews",
+        "ev charger for home",
+        "ev charger review",
+        "level 2 ev charger home installation cost",
+        "level 2 ev charger j1772 48a - hardwired 240v wall charging station",
+        "level 2 ev charger j1772 40a nema 14-50 - 240v wall charging station"
+      ],
+      "seed_notes": {
+        "ev charger": [],
+        "level 2 ev charger": []
+      }
+    },
+    "wine_fridges": {
+      "name_en": "Wine fridges & beverage coolers",
+      "seeds": [
+        "wine fridge",
+        "wine cooler"
+      ],
+      "suggestion_count": 36,
+      "commercial_count": 2,
+      "commercial_share": 0.056,
+      "top_keywords": [
+        "wine fridge review",
+        "wine cooler review",
+        "wine fridge temp for red wine",
+        "wine fridge for sale",
+        "wine fridge not turning on",
+        "wine fridge not cooling",
+        "wine cooler not cooling",
+        "wine fridge dual zone"
+      ],
+      "seed_notes": {
+        "wine fridge": [],
+        "wine cooler": []
+      }
+    },
+    "generators": {
+      "name_en": "Home generators & standby power",
+      "seeds": [
+        "generator",
+        "inverter generator"
+      ],
+      "suggestion_count": 32,
+      "commercial_count": 7,
+      "commercial_share": 0.219,
+      "top_keywords": [
+        "inverter generator vs regular generator",
+        "inverter generator vs generator sound",
+        "inverter generator for home",
+        "generator for home",
+        "inverter generator vs power station",
+        "inverter generator vs generator",
+        "inverter generator review",
+        "inverter generators for sale"
+      ],
+      "seed_notes": {
+        "generator": [],
+        "inverter generator": []
+      }
+    },
+    "watches": {
+      "name_en": "Watches (automatic & everyday)",
+      "seeds": [
+        "automatic watch",
+        "seiko"
+      ],
+      "suggestion_count": 28,
+      "commercial_count": 3,
+      "commercial_share": 0.107,
+      "top_keywords": [
+        "automatic watches under 500",
+        "automatic watches under 1000",
+        "automatic watch vs quartz",
+        "automatic watches for men",
+        "automatic watches for women",
+        "automatic watches under 200",
+        "automatic watch winder box",
+        "automatic watch movement explained"
+      ],
+      "seed_notes": {
+        "automatic watch": [],
+        "seiko": []
+      }
+    },
+    "luggage": {
+      "name_en": "Luggage & travel bags",
+      "seeds": [
+        "luggage",
+        "carry on luggage"
+      ],
+      "suggestion_count": 34,
+      "commercial_count": 5,
+      "commercial_share": 0.147,
+      "top_keywords": [
+        "carry on luggage with laptop compartment",
+        "carry on luggage review 2026",
+        "carry on luggage review",
+        "carry on luggage comparison",
+        "luggage review",
+        "carry on luggage size american airlines",
+        "carry on luggage size united airlines",
+        "carry on luggage size southwest"
+      ],
+      "seed_notes": {
+        "luggage": [],
+        "carry on luggage": []
+      }
+    },
+    "snow_sports": {
+      "name_en": "Snowboards, skis & winter gear",
+      "seeds": [
+        "snowboard",
+        "ski"
+      ],
+      "suggestion_count": 37,
+      "commercial_count": 1,
+      "commercial_share": 0.027,
+      "top_keywords": [
+        "snowboarding for beginners",
+        "snowboarding",
+        "skims",
+        "skibidi toilet",
+        "skindex",
+        "skinwalkers",
+        "snowboard boots",
+        "skinwalker"
+      ],
+      "seed_notes": {
+        "snowboard": [],
+        "ski": []
+      }
+    },
+    "fishing_gear": {
+      "name_en": "Fishing rods, reels & electronics",
+      "seeds": [
+        "fishing rod",
+        "fishing reel"
+      ],
+      "suggestion_count": 36,
+      "commercial_count": 1,
+      "commercial_share": 0.028,
+      "top_keywords": [
+        "fishing rods for beginners",
+        "fishing rod stasis chamber bedrock",
+        "fishing rod stasis chamber",
+        "fishing rod ender pearl stasis",
+        "fishing reels on sale",
+        "fishing reel sound effect",
+        "fishing rods and reels",
+        "fishing reels at walmart"
+      ],
+      "seed_notes": {
+        "fishing rod": [],
+        "fishing reel": []
+      }
+    },
+    "golf_clubs": {
+      "name_en": "Golf clubs & full sets",
+      "seeds": [
+        "golf clubs",
+        "golf driver"
+      ],
+      "suggestion_count": 33,
+      "commercial_count": 4,
+      "commercial_share": 0.121,
+      "top_keywords": [
+        "golf clubs explained for beginners",
+        "golf clubs for beginners",
+        "golf driver for beginners",
+        "golf clubs review",
+        "golf clubs for tall players",
+        "golf clubs for sale",
+        "golf clubs for intermediate players",
+        "golf drivers for sale"
+      ],
+      "seed_notes": {
+        "golf clubs": [],
+        "golf driver": []
+      }
+    },
+    "home_security": {
+      "name_en": "Smart security cameras & doorbells",
+      "seeds": [
+        "security camera",
+        "video doorbell"
+      ],
+      "suggestion_count": 31,
+      "commercial_count": 6,
+      "commercial_share": 0.194,
+      "top_keywords": [
+        "security camera system for home",
+        "security cameras for home",
+        "security camera for home",
+        "video doorbell review",
+        "security camera review",
+        "video doorbell comparison",
+        "security cameras that don't need wifi",
+        "video doorbell with monitor"
+      ],
+      "seed_notes": {
+        "security camera": [],
+        "video doorbell": []
+      }
+    },
+    "office_chairs": {
+      "name_en": "Ergonomic office chairs",
+      "seeds": [
+        "office chair",
+        "ergonomic chair"
+      ],
+      "suggestion_count": 34,
+      "commercial_count": 5,
+      "commercial_share": 0.147,
+      "top_keywords": [
+        "ergonomic chair for home office",
+        "ergonomic chair vs gaming chair",
+        "office chair vs gaming chair",
+        "office chair review",
+        "ergonomic chair review",
+        "ergonomic chair for back pain",
+        "ergonomic chair for gaming",
+        "ergonomic chair with footrest"
+      ],
+      "seed_notes": {
+        "office chair": [],
+        "ergonomic chair": []
+      }
+    },
+    "mixers_blenders": {
+      "name_en": "Stand mixers, blenders & premium kitchen appliances",
+      "seeds": [
+        "stand mixer",
+        "blender"
+      ],
+      "suggestion_count": 35,
+      "commercial_count": 3,
+      "commercial_share": 0.086,
+      "top_keywords": [
+        "blender tutorial for beginners",
+        "stand mixer review",
+        "stand mixer comparison",
+        "stand mixer paddle attachment",
+        "stand mixer pizza dough",
+        "stand mixers on sale",
+        "stand mixer bread recipe",
+        "stand mixer black friday"
+      ],
+      "seed_notes": {
+        "stand mixer": [],
+        "blender": []
       }
     }
   }

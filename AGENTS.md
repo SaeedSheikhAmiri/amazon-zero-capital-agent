@@ -56,5 +56,7 @@ python3 -m agent kpi report
 - `docs/06-high-ticket-niche-8k-week.md` — نیچ انتخابی (اسپرسوی خانگی)، ریاضیات ۸٬۰۰۰ دلار در هفته، شواهد ردیت، نقشهٔ P0 تا P4
 - `docs/07-bottleneck-analysis-and-realistic-path.md` — تحلیل گلوگاه با بنچمارک‌های ۲۰۲۶، مسیرهای A تا D، مسیر پیشنهادی «بروکر محتوایی» و نقشهٔ ۱۲–۱۸ ماهه
 - `research/data/benchmarks-2026.json` — بنچمارک‌های قیف، zero-click، توزیع درآمد افیلیت، قیمت‌گذاری آژانس
+- `docs/08-full-scan-routes-and-niches.md` — اسکن کامل ۱۶ مسیر و ۴۱ نیچ، حکم هر مسیر و جمع‌بندی (توصیه: عمودی قهوه/آشپزخانه + آژانس CC؛ تصمیم با کاربر)
+- `research/data/routes-dataset.json` — ارزیابی ساخت‌یافتهٔ ۱۶ مسیر (زمان، خودکارسازی، گلوگاه، شواهد، امتیاز)
 - `GOAL.md` — هدف ثبت‌شده و تعریف انجام‌شدن
 - `research/sources.md` — منابع
