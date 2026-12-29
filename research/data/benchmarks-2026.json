@@ -1,0 +1,99 @@
+{
+  "collected": "2026-12-29",
+  "purpose": "Real-world benchmarks used to calibrate the bottleneck model (docs/07). Numbers are third-party estimates; treat as ranges, not promises.",
+  "funnel": {
+    "content_to_amazon_ctr": {
+      "generic_affiliate_links_pct": [0.7, 1.2],
+      "buyer_intent_review_pages_pct": [3, 8],
+      "anecdotal_optimized_high_pct": 17,
+      "warm_audience_pct": "~15 (funn.to corrected first-party number, tiny sample, not a benchmark)",
+      "source": "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026 (updated 15 Sep 2026)"
+    },
+    "amazon_click_to_order": {
+      "Geniuslink_aggregate_pct": 11.1,
+      "geniuslink_sample": "400,000+ clicks, ~$40,000 commissions, Q1 2022, 40+ programs",
+      "amazon_onsite_conversion_estimate_pct": [9.5, 9.9],
+      "affiliate_click_to_sale_range_pct": [3, 10],
+      "cheap_consumables_example_pct": 14.6,
+      "electronics_example_pct": 6.4,
+      "calibrated_base_case_pct": 7.0,
+      "source": "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026"
+    },
+    "amazon_epc_usd": {
+      "blended_general_review_site": [0.42, 0.68],
+      "home_goods_vertical": [0.14, 0.22],
+      "most_product_review_verticals": [0.08, 0.18],
+      "mid_range_electronics_desktop": [0.18, 0.32],
+      "geniuslink_amazon_epc": 0.096,
+      "sources": [
+        "https://affiliate-times.com/amazon-associates-vs-ebay-partner-network-in-2026-which-pays-more-13",
+        "https://affiliate-times.com/amazon-associates-in-2026-is-the-worlds-biggest-affiliate-program-still-worth-your-traffic",
+        "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026"
+      ],
+      "note": "EPC here is for standard low-ticket Amazon percentages; high-ticket + Creator Connections bonuses can be several times higher per click."
+    }
+  },
+  "traffic_environment_2026": {
+    "zero_click_share_us_google_searches_pct": 68.01,
+    "zero_click_period": "Jan–Apr 2026 (SparkToro, modeled device mix)",
+    "ai_overviews_share_us_searches_pct": 25.8,
+    "ai_overviews_share_informational_pct": 39.4,
+    "google_referral_decline_yoy_pct": 40,
+    "google_referral_decline_note": "Chartbeat, by July 2026",
+    "google_clicks_to_10k_us_sites_decline_pct": 13.2,
+    "google_clicks_decline_period": "Aug 2024 → Aug 2026 (Contrary Research)",
+    "sources": [
+      "https://www.thegrowthsyndicate.com/benchmark/ai-search-statistics",
+      "https://markgrid.ai/resources/is-google-ai-mode-killing-website-traffic",
+      "https://affiliyo.com/blog/is-ai-killing-affiliate-marketing-2026",
+      "https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/"
+    ]
+  },
+  "seo_timeline": {
+    "first_impressions_months": [1, 3],
+    "meaningful_traffic_months": [4, 8],
+    "competitive_keywords_months": [6, 12],
+    "sources": [
+      "https://reddit.com/r/Agentic_SEO/comments/1sgk1jw/how_long_does_it_usually_take_to_rank_on_google",
+      "https://rctrl.com/blog/how-long-does-seo-take"
+    ]
+  },
+  "income_distribution": {
+    "under_10k_per_year_pct": 57.55,
+    "10k_to_50k_per_year_pct": 16.21,
+    "50k_to_100k_per_year_pct": 5.15,
+    "under_1k_per_month_pct": 41,
+    "reach_10k_per_month_pct": [1, 6],
+    "avg_time_to_pay_off_months": [18, 24],
+    "top_earners_hybrid_model_pct": 70,
+    "top_earners_focus_high_ticket_500plus_pct": 45,
+    "notes": "Influencer Marketing Hub 2022 benchmark via aliencpa; EarnifyHub / affiliatemarketingforsuccess / irev 2026 summaries; affiliatewp.",
+    "sources": [
+      "https://aliencpa.com/traffic/why-affiliates-never-scale-past-10k-month",
+      "https://earnifyhub.com/blog/affiliate/is-affiliate-marketing-still-worth-it-2026",
+      "https://irev.com/blog/affiliate-marketing-statistics-2026-industry-size-growth-and-benchmarks",
+      "https://affiliatemarketingforsuccess.com/affiliate-marketing/how-long-it-takes-for-affiliate-marketing-to-work"
+    ]
+  },
+  "agency_brokerage_pricing_2026": {
+    "amazon_influencer_marketing_services_per_month_usd": [500, 15000],
+    "small_influencer_agency_retainer_per_month_usd": [2000, 5000],
+    "creator_fee_markup_pct": [15, 25],
+    "amazon_agency_general_per_month_usd": [1500, 25000],
+    "creator_connections_management_entry_per_month_usd": 750,
+    "micro_influencer_post_cost_usd": 30,
+    "brand_referral_bonus_avg_pct": 10,
+    "brand_referral_bonus_range_pct": [6.5, 11.2],
+    "creator_connections_min_campaign_budget_usd": 5000,
+    "creator_connections_bonus_range_pct": [10, 50],
+    "sources": [
+      "https://yourselleragency.com/blog/amazon-influencer-marketing-services-cost",
+      "https://collabios.com/en/agencies/amazon-us",
+      "https://eva.guru/services/amazon-creator-connections-management",
+      "https://ainfluencer.com/amazon-influencer-marketing-agencies/",
+      "https://sellercentral.amazon.com/help/hub/reference/external/GL9HPJ34VBFP76HX",
+      "https://evolveamz.com/amazon-brand-referral-bonus-program",
+      "https://advertising.amazon.com/help/GPARAL6JVGFEJKG2"
+    ]
+  }
+}

@@ -54,5 +54,7 @@ python3 -m agent kpi report
 - `docs/04-publish-and-apply.md` — انتشار و درخواست Associates
 - `docs/05-autonomous-loop.md` — حلقهٔ خودکار، کلید LLM، توکن GitHub، cron
 - `docs/06-high-ticket-niche-8k-week.md` — نیچ انتخابی (اسپرسوی خانگی)، ریاضیات ۸٬۰۰۰ دلار در هفته، شواهد ردیت، نقشهٔ P0 تا P4
+- `docs/07-bottleneck-analysis-and-realistic-path.md` — تحلیل گلوگاه با بنچمارک‌های ۲۰۲۶، مسیرهای A تا D، مسیر پیشنهادی «بروکر محتوایی» و نقشهٔ ۱۲–۱۸ ماهه
+- `research/data/benchmarks-2026.json` — بنچمارک‌های قیف، zero-click، توزیع درآمد افیلیت، قیمت‌گذاری آژانس
 - `GOAL.md` — هدف ثبت‌شده و تعریف انجام‌شدن
 - `research/sources.md` — منابع
