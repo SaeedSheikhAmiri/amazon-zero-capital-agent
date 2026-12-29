@@ -1,0 +1,1060 @@
+{
+  "niches": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "amazon_category": "Kitchen",
+      "base_rate_pct": 4.5,
+      "cc_bonus_median_pct": 10.3,
+      "avg_order_usd": 700,
+      "commission_per_sale_cc_usd": 103.6,
+      "pageviews_needed_8k_week_cc": 95606,
+      "clicks_needed_cc": 4781,
+      "pageviews_quarter_coverage": 199996,
+      "pageviews_base_only": 314437,
+      "pageviews_stress": 699984,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P1"
+      ],
+      "score_1_to_5": 4
+    },
+    {
+      "id": "super_auto",
+      "name": "Super-automatic",
+      "amazon_category": "Kitchen",
+      "base_rate_pct": 4.5,
+      "cc_bonus_median_pct": 10.3,
+      "avg_order_usd": 1300,
+      "commission_per_sale_cc_usd": 192.4,
+      "pageviews_needed_8k_week_cc": 51481,
+      "clicks_needed_cc": 2575,
+      "pageviews_quarter_coverage": 107690,
+      "pageviews_base_only": 169313,
+      "pageviews_stress": 376915,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P2"
+      ],
+      "score_1_to_5": 4
+    },
+    {
+      "id": "golf",
+      "name": "Golf launch monitors",
+      "amazon_category": "Sports",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 600,
+      "commission_per_sale_cc_usd": 108,
+      "pageviews_needed_8k_week_cc": 91711,
+      "clicks_needed_cc": 4586,
+      "pageviews_quarter_coverage": 244563,
+      "pageviews_base_only": 550265,
+      "pageviews_stress": 855968,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P3"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "roof",
+      "name": "Roof boxes",
+      "amazon_category": "Automotive",
+      "base_rate_pct": 4.5,
+      "cc_bonus_median_pct": 13,
+      "avg_order_usd": 1100,
+      "commission_per_sale_cc_usd": 192.5,
+      "pageviews_needed_8k_week_cc": 51454,
+      "clicks_needed_cc": 2573,
+      "pageviews_quarter_coverage": 116185,
+      "pageviews_base_only": 200097,
+      "pageviews_stress": 406648,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P4"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "gym",
+      "name": "Home gym rack",
+      "amazon_category": "Sports",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 380,
+      "commission_per_sale_cc_usd": 68.4,
+      "pageviews_needed_8k_week_cc": 144807,
+      "clicks_needed_cc": 7241,
+      "pageviews_quarter_coverage": 386151,
+      "pageviews_base_only": 868839,
+      "pageviews_stress": 1351527,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P5"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "plunge",
+      "name": "Cold plunge",
+      "amazon_category": "Lawn & Garden",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 3499,
+      "commission_per_sale_cc_usd": 629.82,
+      "pageviews_needed_8k_week_cc": 15727,
+      "clicks_needed_cc": 787,
+      "pageviews_quarter_coverage": 41937,
+      "pageviews_base_only": 94359,
+      "pageviews_stress": 146780,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P6"
+      ],
+      "score_1_to_5": 1
+    },
+    {
+      "id": "sauna",
+      "name": "Sauna",
+      "amazon_category": "Lawn & Garden",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 4769,
+      "commission_per_sale_cc_usd": 858.42,
+      "pageviews_needed_8k_week_cc": 11539,
+      "clicks_needed_cc": 577,
+      "pageviews_quarter_coverage": 30769,
+      "pageviews_base_only": 69231,
+      "pageviews_stress": 107692,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P7"
+      ],
+      "score_1_to_5": 1
+    },
+    {
+      "id": "spa",
+      "name": "Inflatable hot tub",
+      "amazon_category": "Lawn & Garden",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 425,
+      "commission_per_sale_cc_usd": 76.5,
+      "pageviews_needed_8k_week_cc": 129475,
+      "clicks_needed_cc": 6474,
+      "pageviews_quarter_coverage": 345265,
+      "pageviews_base_only": 776845,
+      "pageviews_stress": 1208425,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P8"
+      ],
+      "score_1_to_5": 2
+    },
+    {
+      "id": "mower",
+      "name": "Zero-turn mower",
+      "amazon_category": "Lawn & Garden",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 2899,
+      "commission_per_sale_cc_usd": 521.82,
+      "pageviews_needed_8k_week_cc": 18982,
+      "clicks_needed_cc": 950,
+      "pageviews_quarter_coverage": 50617,
+      "pageviews_base_only": 113888,
+      "pageviews_stress": 177158,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P9"
+      ],
+      "score_1_to_5": 1
+    },
+    {
+      "id": "projector",
+      "name": "Projectors",
+      "amazon_category": "Other",
+      "base_rate_pct": 4,
+      "cc_bonus_median_pct": 12,
+      "avg_order_usd": 500,
+      "commission_per_sale_cc_usd": 80,
+      "pageviews_needed_8k_week_cc": 123810,
+      "clicks_needed_cc": 6191,
+      "pageviews_quarter_coverage": 282994,
+      "pageviews_base_only": 495239,
+      "pageviews_stress": 990477,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P10"
+      ],
+      "score_1_to_5": 2
+    },
+    {
+      "id": "laser",
+      "name": "Laser engravers",
+      "amazon_category": "Tools",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 12,
+      "avg_order_usd": 1300,
+      "commission_per_sale_cc_usd": 195,
+      "pageviews_needed_8k_week_cc": 50794,
+      "clicks_needed_cc": 2540,
+      "pageviews_quarter_coverage": 126985,
+      "pageviews_base_only": 253969,
+      "pageviews_stress": 444445,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P11"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "ebike",
+      "name": "E-bikes",
+      "amazon_category": "Sports",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 15,
+      "avg_order_usd": 799,
+      "commission_per_sale_cc_usd": 143.82,
+      "pageviews_needed_8k_week_cc": 68870,
+      "clicks_needed_cc": 3444,
+      "pageviews_quarter_coverage": 183652,
+      "pageviews_base_only": 413215,
+      "pageviews_stress": 642779,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P12"
+      ],
+      "score_1_to_5": 2
+    },
+    {
+      "id": "camera",
+      "name": "Camera bodies",
+      "amazon_category": "Other",
+      "base_rate_pct": 4,
+      "cc_bonus_median_pct": 12,
+      "avg_order_usd": 680,
+      "commission_per_sale_cc_usd": 108.8,
+      "pageviews_needed_8k_week_cc": 91037,
+      "clicks_needed_cc": 4552,
+      "pageviews_quarter_coverage": 208084,
+      "pageviews_base_only": 364146,
+      "pageviews_stress": 728292,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P13"
+      ],
+      "score_1_to_5": 2
+    },
+    {
+      "id": "lens",
+      "name": "Camera lenses",
+      "amazon_category": "Other",
+      "base_rate_pct": 4,
+      "cc_bonus_median_pct": 12,
+      "avg_order_usd": 200,
+      "commission_per_sale_cc_usd": 32,
+      "pageviews_needed_8k_week_cc": 309524,
+      "clicks_needed_cc": 15477,
+      "pageviews_quarter_coverage": 707483,
+      "pageviews_base_only": 1238096,
+      "pageviews_stress": 2476191,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P14"
+      ],
+      "score_1_to_5": 2
+    },
+    {
+      "id": "desk",
+      "name": "Standing desks",
+      "amazon_category": "Furniture",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 13,
+      "avg_order_usd": 370,
+      "commission_per_sale_cc_usd": 59.2,
+      "pageviews_needed_8k_week_cc": 167311,
+      "clicks_needed_cc": 8366,
+      "pageviews_quarter_coverage": 428315,
+      "pageviews_base_only": 892321,
+      "pageviews_stress": 1499100,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P15"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "chair",
+      "name": "Office chairs",
+      "amazon_category": "Furniture",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 13,
+      "avg_order_usd": 369,
+      "commission_per_sale_cc_usd": 59.04,
+      "pageviews_needed_8k_week_cc": 167764,
+      "clicks_needed_cc": 8389,
+      "pageviews_quarter_coverage": 429475,
+      "pageviews_base_only": 894740,
+      "pageviews_stress": 1503162,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P16"
+      ],
+      "score_1_to_5": 3
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza ovens",
+      "amazon_category": "Kitchen",
+      "base_rate_pct": 4.5,
+      "cc_bonus_median_pct": 10.3,
+      "avg_order_usd": 299,
+      "commission_per_sale_cc_usd": 44.252,
+      "pageviews_needed_8k_week_cc": 223827,
+      "clicks_needed_cc": 11192,
+      "pageviews_quarter_coverage": 468217,
+      "pageviews_base_only": 736140,
+      "pageviews_stress": 1638757,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P17"
+      ],
+      "score_1_to_5": 4
+    },
+    {
+      "id": "mask",
+      "name": "LED masks",
+      "amazon_category": "Beauty",
+      "base_rate_pct": 3,
+      "cc_bonus_median_pct": 20,
+      "avg_order_usd": 520,
+      "commission_per_sale_cc_usd": 119.6,
+      "pageviews_needed_8k_week_cc": 82816,
+      "clicks_needed_cc": 4141,
+      "pageviews_quarter_coverage": 238096,
+      "pageviews_base_only": 634921,
+      "pageviews_stress": 833334,
+      "confidence": "low",
+      "sources": [
+        "S1",
+        "S14",
+        "S35",
+        "S36",
+        "P18"
+      ],
+      "score_1_to_5": 2
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Amazon US",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ",
+      "claim": "Standard rates and eligible bounties, canonical table checked directly",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S2",
+      "name": "Amazon review",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM",
+      "claim": "Three qualifying sales in 180 days, personal purchases excluded",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S3",
+      "name": "Amazon policies",
+      "url": "https://affiliate-program.amazon.com/help/operating/policies/",
+      "claim": "Session, shipped purchases, solicited messages and agent terms",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S4",
+      "name": "Amazon payments",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/GKDG94FQSRXSJCGK",
+      "claim": "Approximately 60 days after month end",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S5",
+      "name": "Amazon agreement",
+      "url": "https://affiliate-program.amazon.com/help/operating/agreement/",
+      "claim": "Disclosure, termination and payment risk",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S6",
+      "name": "Amazon onsite",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/G4ARBJC7Z2NK48CA",
+      "claim": "Kitchen 1.25% and second schedule 2.25%",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S7",
+      "name": "Amazon Ads",
+      "url": "https://advertising.amazon.com/help/GPARAL6JVGFEJKG2",
+      "claim": "Brand eligibility, Bronze and no campaign service fee",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S8",
+      "name": "Amazon Ads setup",
+      "url": "https://advertising.amazon.com/help/GMANECFAFD49W23Y",
+      "claim": "Dec 7 2026 update, $5,000 minimum cap, 10% floor, exhaustion and editing window",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S9",
+      "name": "Amazon seller",
+      "url": "https://sell.amazon.com/blog/prime-day-tips",
+      "claim": "Brand Referral Bonus averages 10% on eligible sales",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S10",
+      "name": "FTC email",
+      "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+      "claim": "Commercial B2B rules, opt-out and sender duties",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S11",
+      "name": "FTC endorsements",
+      "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "claim": "Material connections and affiliate disclosure",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S12",
+      "name": "FTC reviews",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "claim": "2024 rule on fake and sentiment-conditioned reviews",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S13",
+      "name": "SEC",
+      "url": "https://www.sec.gov/files/ma-broker-withdrawal-03292023.pdf#page=4",
+      "claim": "2023 M&A broker exemption has a defined scope",
+      "confidence": "official",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S14",
+      "name": "Creator Lens",
+      "url": "https://getcreatorlens.com/creator-connections-commission-rates",
+      "claim": "Nov 7 2026, 88,753 observed campaigns, overlapping categories and sales incidence",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S15",
+      "name": "Miles Insights",
+      "url": "https://milesinsights.com/amazon-creator-stars-tiers-explained/",
+      "claim": "Creator Stars tier thresholds, secondary account",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S16",
+      "name": "MVP Affiliate",
+      "url": "https://www.mvpaffiliate.io/freeguide",
+      "claim": "Bronze eligibility and quarterly click cap, commercial guide",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S17",
+      "name": "Eva",
+      "url": "https://eva.guru/services/amazon-creator-connections-management/",
+      "claim": "US Creator Connections management from $750 per brand monthly",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S18",
+      "name": "CommerceKind",
+      "url": "https://www.commercekind.com/agency-faq",
+      "claim": "White-label fulfillment and partner support",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S19",
+      "name": "Levanta",
+      "url": "https://levanta.io/pricing/",
+      "claim": "Sampling, tracking, payments and reporting software",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S20",
+      "name": "Superdeal",
+      "url": "https://superdeal.io/pricing",
+      "claim": "$49 monthly Launch plus 3% funding fee, $5 floor",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S21",
+      "name": "Asleson",
+      "url": "https://www.aslesoncommunications.com/flexible-affiliate-support",
+      "claim": "Recruitment $1,000 and maintenance $2,000 monthly, three-month minimums",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S22",
+      "name": "Belkins",
+      "url": "https://belkins.io/blog/cold-email-response-rates",
+      "claim": "Jun 26 2026 update, 7.5M 2025 sends, 0.45% all replies per send",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S23",
+      "name": "AgencyAnalytics",
+      "url": "https://agencyanalytics.com/agency-benchmarks-2026",
+      "claim": "2026 survey, agency pitch wins and client tenure",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S24",
+      "name": "RSW/US",
+      "url": "https://www.rswus.com/average-length-of-time-to-close-business/",
+      "claim": "2024 survey context, 83% average close in one to six months",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S25",
+      "name": "impact.com Yamazaki",
+      "url": "https://impact.com/downloads/case-studies/Yamazaki-Home-case-study-0725.pdf#page=10",
+      "claim": "2025 case, prior publisher data and reactivation tactics",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S26",
+      "name": "impact.com Sweet Zzz",
+      "url": "https://impact.com/affiliate/sweet-zzz-triple-affiliate-revenue/",
+      "claim": "2026 vendor case, 80% more productive partners with multiple interventions",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S27",
+      "name": "impact.com Hill House",
+      "url": "https://impact.com/affiliate/hill-house-home-success-story/",
+      "claim": "2026 case, content-led partnership mix and 31% higher AOV",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S28",
+      "name": "Empire Flippers",
+      "url": "https://support.empireflippers.com/hc/en-us/articles/202530848-What-are-the-fees-to-list-my-site-with-you",
+      "claim": "Published broker fee tiers including 15% below $700k, check minimums",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S29",
+      "name": "LetterBid",
+      "url": "https://letterbid.com/pricing",
+      "claim": "25% platform share on paid sponsorships",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S30",
+      "name": "RepHunter",
+      "url": "https://www.rephunter.net/blog/determining-commissions-for-independent-sales-reps/comment-page-1/",
+      "claim": "Historical independent rep discussion, wide variation by product",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S31",
+      "name": "HubSpot",
+      "url": "https://www.hubspot.com/partners/affiliates",
+      "claim": "30% recurring affiliate headline subject to terms",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S32",
+      "name": "Upwork",
+      "url": "https://www.upwork.com/en-us/hire/appointment-setters/cost/",
+      "claim": "Appointment setters $10–20 per hour",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S33",
+      "name": "Zapier",
+      "url": "https://zapier.com/l/solution-partner",
+      "claim": "Solution partner referrals and implementation",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S34",
+      "name": "Shopify",
+      "url": "https://help.shopify.com/en/partners/help-support/faq/earnings",
+      "claim": "Conditional $2,500 upgrade example, eligibility varies",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S35",
+      "name": "Geniuslink",
+      "url": "https://geniuslink.com/blog/under-or-over-performing-epc-conversion-rates",
+      "claim": "Historical Amazon.com conversion 11.1% including basket effects",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S36",
+      "name": "funn.to",
+      "url": "https://funn.to/blog/amazon-affiliate-conversion-rate-benchmarks-2026",
+      "claim": "2026 review CTR self-reports 3–8%, methodological caveats",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S37",
+      "name": "SparkToro",
+      "url": "https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/",
+      "claim": "Jan–Apr 2026 panel, 68.01% searches without clicks",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S38",
+      "name": "juststart",
+      "url": "https://www.reddit.com/r/juststart/comments/j33rqa",
+      "claim": "Older diary, first Amazon sale around month 4.5",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S39",
+      "name": "Affiliatemarketing",
+      "url": "https://www.reddit.com/r/Affiliatemarketing/comments/1v5uscs/amazon_help/",
+      "claim": "New associate reports little distribution",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S40",
+      "name": "Amazon_Influencer",
+      "url": "https://www.reddit.com/r/Amazon_Influencer/comments/1t8t5ua",
+      "claim": "11 reported units with missing bonus at time of post",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S41",
+      "name": "AmazonFBA",
+      "url": "https://www.reddit.com/r/AmazonFBA/comments/1x8ikth/235k_ytd_in_home_improvement_creator_connection/",
+      "claim": "PPC and CC in same account, cannot isolate incrementality",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S42",
+      "name": "Amazonsellercentral",
+      "url": "https://www.reddit.com/r/Amazonsellercentral/comments/1pqqosj",
+      "claim": "Suspension discussion, no incidence estimate",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S43",
+      "name": "FulfillmentByAmazon",
+      "url": "https://www.reddit.com/r/FulfillmentByAmazon/comments/1xmuq22/stupid_creator_limit_in_creator_connections/",
+      "claim": "Reported 800 seats filled and only $250 recent sales",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S44",
+      "name": "Entrepreneur",
+      "url": "https://www.reddit.com/r/Entrepreneur/comments/1qbps27/how_do_i_get_my_first_client_whats_the_best_way/",
+      "claim": "First-client difficulty, no conversion denominator",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S45",
+      "name": "smallbusiness",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1w6el5j",
+      "claim": "Recipient objections to unsolicited pitches",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S46",
+      "name": "agency",
+      "url": "https://www.reddit.com/r/agency/comments/1hz6fuu",
+      "claim": "20-client retrospective mentions ghosting and business closure",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S47",
+      "name": "DigitalMarketing",
+      "url": "https://www.reddit.com/r/DigitalMarketing/comments/1q5osrd/how_did_you_land_your_first_few_clients/",
+      "claim": "First-client discussion, no cohort",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "S48",
+      "name": "SEO",
+      "url": "https://www.reddit.com/r/SEO/comments/1pn6c4k",
+      "claim": "Core update traffic complaint, industry specific",
+      "confidence": "anonymous self-report",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P1",
+      "name": "Breville Barista Express",
+      "url": "https://www.breville.com/en-us/product/bes870",
+      "claim": "US price anchor ≈ $700, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P2",
+      "name": "DeLonghi Dinamica Plus",
+      "url": "https://www.delonghi.com/en-us/p/dinamica-plus-dinamica-plus-espresso-machine/ECAM38085SB.html",
+      "claim": "US price anchor ≈ $1300, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P3",
+      "name": "Garmin R10 launch MSRP",
+      "url": "https://www.garmin.com/en-US/newsroom/press-release/outdoor/tee-up-from-home-or-the-driving-range-with-garmins-approach-r10-portable-golf-launch-monitor/",
+      "claim": "US price anchor ≈ $600, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P4",
+      "name": "Thule Motion 3 L",
+      "url": "https://www.thule.com/en-us/roof-box/roof-top-cargo-carriers/thule-motion-3-l-_-639750",
+      "claim": "US price anchor ≈ $1100, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P5",
+      "name": "REP PR-1100",
+      "url": "https://repfitness.com/products/pr-1100-power-rack",
+      "claim": "US price anchor ≈ $380, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P6",
+      "name": "Woodbridge 67 inch",
+      "url": "https://www.homedepot.com/p/332475388",
+      "claim": "US price anchor ≈ $3499, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P7",
+      "name": "Almost Heaven Hillsboro",
+      "url": "https://almostheaven.com/collections/saunas/products/hillsboro-2-person-indoor-sauna",
+      "claim": "US price anchor ≈ $4769, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P8",
+      "name": "Bestway inflatable range",
+      "url": "https://www.homedepot.com/b/Bestway/Inflatable/N-5yc1vZfojZ1z0lezm",
+      "claim": "US price anchor ≈ $425, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P9",
+      "name": "Toro SS5000 listing",
+      "url": "https://www.homedepot.com/p/205192748",
+      "claim": "US price anchor ≈ $2899, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P10",
+      "name": "Epson CO-FH02",
+      "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat256100050017&id=pcat17071&qp=verticalresolution_facet%3DResolution~Full+HD+%281080p%29%5Ecategory_facet%3DBusiness+Projectors~pcmcat1530204641996&st=pcmcat256100050017_categoryid%24pcmcat158900050018",
+      "claim": "US price anchor ≈ $500, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P11",
+      "name": "Micro Center S1 original list",
+      "url": "https://www.microcenter.com/product/697940/s1-enclosed-diode-laser-cutter",
+      "claim": "US price anchor ≈ $1300, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P12",
+      "name": "Lectric XP Lite",
+      "url": "https://lectricebikes.com/products/xp-lite-jw-black",
+      "claim": "US price anchor ≈ $799, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P13",
+      "name": "Canon R50 starting price",
+      "url": "https://www.usa.canon.com/shop/p/eos-r50",
+      "claim": "US price anchor ≈ $680, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P14",
+      "name": "Canon RF50mm",
+      "url": "https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm",
+      "claim": "US price anchor ≈ $200, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P15",
+      "name": "Vari Essential",
+      "url": "https://www.vari.com/essential-electric-standing-desk-split-top-48x24/FD-ESTSTESD4824.html",
+      "claim": "US price anchor ≈ $370, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P16",
+      "name": "Branch Ergonomic",
+      "url": "https://www.branchfurniture.com/collections/chairs/products/ergonomic-chair",
+      "claim": "US price anchor ≈ $369, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P17",
+      "name": "Ooni Koda 12",
+      "url": "https://ooni.com/products/ooni-koda",
+      "claim": "US price anchor ≈ $299, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "P18",
+      "name": "TheraFace Mask",
+      "url": "https://www.therabody.com/products/theraface-mask",
+      "claim": "US price anchor ≈ $520, not an Amazon mean",
+      "confidence": "third-party",
+      "date": "2026-12-29"
+    }
+  ],
+  "queries": [
+    "site:affiliate-program.amazon.com commission income statement kitchen prime trial Audible Standard business",
+    "site:affiliate-program.amazon.com 3 sales 180 review",
+    "site:affiliate-program.amazon.com program policies session cart 89 days AI",
+    "site:affiliate-program.amazon.com onsite rates creator ads Kitchen",
+    "site:affiliate-program.amazon.com creator stars bronze creator connections 100 clicks points",
+    "site:advertising.amazon.com creator connections minimum budget ASIN commission 2026",
+    "site:getcreatorlens.com campaigns 88753 median creator connections",
+    "site:ftc.gov CAN SPAM business guide",
+    "site:ftc.gov disclosures influencers affiliate commissions links",
+    "site:affiliate-program.amazon.com payment 60 days",
+    "site:sell.amazon.com referral bonus average 10 percent",
+    "site:affiliate-program.amazon.com operating agreement terminate disclosure associate",
+    "Creator Connections agency pricing $750 monthly Superdeal",
+    "CommerceKind creator connections white label agency pricing",
+    "site:levanta.io pricing creator connections management fees",
+    "DTC affiliate program management agency pricing monthly retainers published pricing affiliate manager",
+    "2025 cold email study reply rate Belkins 16 million",
+    "2025 agency retention churn client tenure survey agencyanalytics",
+    "2025 agency win rate proposals survey RSW agency sales cycle months",
+    "creator connections exact seller asin sales budget site:amazon.com",
+    "site:reddit.com/r/juststart/ amazon earnings traffic 2025 2026",
+    "site:reddit.com/r/Affiliatemarketing/ amazon conversion earnings 2025 2026",
+    "site:reddit.com/r/Amazon_Influencer/ creator connections commission sales 2025 2026",
+    "site:reddit.com/r/AmazonFBA/ creator connections results 2025 2026",
+    "site:reddit.com/r/Amazonsellercentral/ creator connections 2025 2026",
+    "site:reddit.com/r/FulfillmentByAmazon/ creator connections campaign sales 2025 2026",
+    "site:reddit.com/r/Entrepreneur/ first client cold emails agency 2025 2026",
+    "site:reddit.com/r/smallbusiness/ cold emails agency clients 2025 2026",
+    "site:reddit.com/r/agency/ first client cold outreach retainer churn 2025 2026",
+    "site:reddit.com/r/DigitalMarketing/ agency client churn cold email 2025 2026",
+    "site:reddit.com/r/SEO/ affiliate site traffic decline 2025 2026",
+    "site:empireflippers.com commission fees sale broker",
+    "newsletter sponsorship sales commission agency percentage pricing",
+    "newsletter ad sales rep commission 20% agency pricing sponsorship",
+    "site:rephunter.net commission rates independent sales rep wholesale",
+    "site:shopify.com partners referral commission plus merchants 2026",
+    "site:partnerstack.com affiliate recurring SaaS commissions report",
+    "site:hubspot.com affiliate 30 commission",
+    "site:upwork.com appointment setter hourly cost",
+    "site:impact.com agency affiliate program management case study recruitment",
+    "site:zapier.com solution partner referral commission agency",
+    "site:geniuslink.com Amazon conversion 11.1% electronics conversion",
+    "site:funn.to Amazon CTR 3 8 percent affiliate review",
+    "site:sparktoro.com zero click 68% 2026",
+    "site:chartbeat.com google traffic july 2026 decline",
+    "site:breville.com us barista express $ espresso",
+    "site:delonghi.com en-us magnifica evo $ espresso",
+    "site:garmin.com launch monitor approach R10 $599",
+    "site:thule.com en-us roof box motion 3 price $",
+    "site:repfitness.com home gym rack PR 1100 price $",
+    "site:plunge.com original cold plunge price $",
+    "site:almostheaven.com sauna price $ 2 person",
+    "site:homedepot.com inflatable hot tub price $ bestway",
+    "site:homedepot.com timecutter zero turn lawn mower price $",
+    "site:epson.com home cinema 1080 projector $ price",
+    "site:xtool.com S1 laser engraver $ price",
+    "site:lectricbikes.com xp lite price $",
+    "site:usa.canon.com EOS R50 price $ camera",
+    "site:usa.canon.com RF 50mm price $ lens",
+    "site:vari.com electric standing desk $ price",
+    "site:branchfurniture.com ergonomic chair $ price",
+    "site:ooni.com koda 12 price $ pizza oven",
+    "site:therabody.com LED mask price $ TheraFace",
+    "site:getcreatorlens.com category Home Kitchen 10.3% campaigns rates",
+    "site:getcreatorlens.com creator stars bronze points 49",
+    "Superdeal amazon creator connections brand service pricing superdeal",
+    "site:advertising.amazon.com \"seller\" creator connections ASIN purchased budget",
+    "site:affiliate-program.amazon.com \"Amazon Business\" \"Audible Standard\" bounty Prime $12",
+    "site:agencyanalytics.com clients stay 2 years client retention agency survey",
+    "cold email meeting booked rates study 2025 2026 meetings per emails Instantly",
+    "site:reddit.com \"Creator Connections\" \"sales\" Amazon sellers budget creators 2026",
+    "site:amazon.com creator connections bronze stars $1 clicks 100",
+    "site:partnerkin.com OR site:partnerstack.com OR site:impact.com affiliate manager agency case study revenue recruitment DTC brand affiliates",
+    "site:affiliate-program.amazon.com \"2.25%\" creator ads kitchen",
+    "site:superdeal.com creator connections amazon",
+    "site:shopify.com affiliate agency pricing $3000 month affiliate management agency DTC OR site:advertisepurple.com",
+    "affiliate agency pricing \"$3,000\" monthly affiliate management retainer agency pricing packages",
+    "\"Lectric\" XP lite 2.0 price $799 ebike 2025",
+    "epson home cinema 1080 projector $ price best buy",
+    "xtool S1 laser engraver 20W price $ US store best buy",
+    "site:reddit.com/r/Entrepreneur/comments/ \"first client\" agency cold outreach",
+    "site:reddit.com/r/smallbusiness/comments/ \"cold emails\" marketing",
+    "site:reddit.com/r/DigitalMarketing/comments/ \"first client\" agency",
+    "site:reddit.com/r/Affiliatemarketing/comments/ \"Amazon\" commission",
+    "site:reddit.com/r/Amazonsellercentral/comments/ seller",
+    "site:getcreatorlens.com \"10.3%\" \"Home\" rates campaigns",
+    "site:affiliate-program.amazon.com \"Creator Stars\" \"Bronze\" points 100",
+    "site:affiliate-program.amazon.com Amazon Associates \"Camera\" 4% Camera photo all other category commission",
+    "site:superdeal.ai creator connections OR \"Superdeal\" amazon creator management",
+    "site:help.shopify.com partners plus referrals recurring commission 2026",
+    "site:impact.com beauty brand case study affiliate partners revenue creators beauty brand",
+    "site:ftc.gov \"reviews\" fake reviews rule compensation positive",
+    "Amazon Creator Connections purchases \"same seller\" \"ASIN\" sales budget creator qualifying",
+    "Amazon creator stars 49 points Bronze 100 clicks 2026 creator stars points tiers",
+    "agency sales proposal win rate benchmark agencies survey 2025 proposals closed agencyanalytics 2026",
+    "xTool S1 20W $1,499 laser cutter price US $1,799 site:bhphotovideo.com OR site:xtool.com OR site:makerflo.com",
+    "site:ftc.gov CAN SPAM 10 business days B2B address opt out",
+    "site:affiliate-program.amazon.com Associates AI agent requirements automated agents declare",
+    "site:advertising.amazon.com \"Creator Connections\" \"budget\" stops campaign budget exhausted",
+    "site:affiliate-program.amazon.com \"email\" opt-in special links email SMS marketing",
+    "site:impact.com affiliate dormant reactivation partners case study reactivated partners",
+    "site:amazon.com creator connections FAQ \"ASIN\" only eligible seller sales budget",
+    "site:affiliate-program.amazon.com \"Agent\" \"automated\" agent terms Amazon Associates Program agent user agent",
+    "site:sec.gov M&A broker exemption business brokers private company conditions",
+    "site:agencyanalytics.com 2026 \"pitch\" rates retention survey number agencies",
+    "site:chartbeat.com \"40%\" Google referrals July 2026 publishers search decline",
+    "site:geniuslink.com consumables conversion electronics \"6.4%\"",
+    "site:ftc.gov CAN-SPAM \"10 business days\" \"30 days\" business-to-business",
+    "site:homedepot.com cold plunge tub chiller $ cold plunge tub price",
+    "site:delonghi.com/en-us/ Dinamica plus current price $ superautomatic"
+  ]
+}

@@ -4,3 +4,9 @@ __pycache__/
 .DS_Store
 .env
 workspace/
+
+# Local contact research and outbound drafts
+research/outreach/*
+!research/outreach/companies.csv
+
+research/brokerage-review.html
